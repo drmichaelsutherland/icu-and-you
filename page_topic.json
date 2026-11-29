@@ -2034,9 +2034,28 @@
    "badge": "ACRRM StAMPS",
    "link_label": "Open",
    "blurb": "A second examination joins Exam focus. The ACRRM Advanced Specialised Training StAMPS in Emergency Medicine: eight unfolding scenarios in three hours, online, set in a town the College gives you in advance. How the 280 marks are allocated and where the pass mark sat last time, why the stations people fail are the ones where the medicine is easy and the situation is not, and the 2027 dates — including a mock enrolment that closes in early December."
+  },
+  {
+   "file": "anecdote-city-09-a-brief-grasp-at-time.html",
+   "series": "anecdote",
+   "colour": "indigo striped",
+   "number": "9",
+   "title": "A Brief Grasp at Time",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "Anecdote City",
+   "link_label": "Open",
+   "blurb": "Time is the commonest noun in the English language — ahead of person, year, way and day — and nobody can tell you what it means. On starlight that takes a thousand years to arrive and no time at all to travel, on Gatsby and Pompeii and the limits of grasping, and on a present that turns out to be a point with no duration. With a drawing of the thing."
   }
  ],
  "latest": [
+  {
+   "file": "anecdote-city-09-a-brief-grasp-at-time.html",
+   "colour": "indigo striped",
+   "label": "Anecdote City · A Brief Grasp at Time"
+  },
   {
    "file": "exam-acrrm-stamps-01-eight-scenarios-and-a-town.html",
    "colour": "juniper",
@@ -2056,11 +2075,6 @@
    "file": "anecdote-city-08-wandering-river.html",
    "colour": "indigo striped",
    "label": "Anecdote City · Wandering River"
-  },
-  {
-   "file": "lebanon-01-the-woman-who-does-not-smoke.html",
-   "colour": "cedar",
-   "label": "Ahlan wa sahlan Lebanon · The woman who does not smoke"
   }
  ],
  "topten": [
