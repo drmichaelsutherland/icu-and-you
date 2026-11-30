@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICU AND YOU &middot; Your Presentations 5 &mdash; Aneurysmal subarachnoid haemorrhage</title>
+<meta name="description" content="Your Presentations 5: Molly Greenaway on aneurysmal subarachnoid haemorrhage and the neurocritical care approach &mdash; what actually kills these patients after the bleed, the grading scales and what each is for, preventing the re-bleed, the tiers of intracranial pressure management, delayed cerebral ischaemia and nimodipine, the sodium problem, and what to do on each day of the fortnight.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1B2A33">
+<meta property="og:site_name" content="ICU AND YOU">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ICU AND YOU &middot; Your Presentations 5 &mdash; Aneurysmal subarachnoid haemorrhage">
+<meta property="og:description" content="Surviving the bleed is the beginning. Almost everything that kills afterwards is a complication somebody has to go looking for.">
+<meta property="og:image" content="https://icuandyou.com/share-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --paper:#FDFBF7; --ink:#201B26; --muted:#6B6473; --rule:#E2DCE8;
+    --heather:#635574; --heathertint:#F1EEF6;
+    --deep:#473C56; --deeptint:#E9E5EF;
+    --alert:#A8442A; --alerttint:#F9EDE9;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#E8E4EE;color:var(--ink);
+    font:400 17px/1.66 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    -webkit-text-size-adjust:100%;}
+  .sheet{max-width:760px;margin:0 auto;background:var(--paper);
+    box-shadow:0 1px 40px rgba(32,27,38,.10);}
+
+  .flag{display:flex;height:5px}
+  .flag i{display:block}
+  .flag i:nth-child(1){flex:2;background:var(--deep)}
+  .flag i:nth-child(2){flex:3;background:var(--heather)}
+  .flag i:nth-child(3){flex:2;background:var(--alert)}
+
+  header.top{padding:42px 42px 28px;border-bottom:1px solid var(--rule)}
+  .eyebrow a.serlink,.eyebrow a.mast{color:inherit;text-decoration:none;
+    border-bottom:1px solid transparent}
+  .eyebrow a.serlink:hover,.eyebrow a.mast:hover{border-bottom-color:currentColor}
+  .toptopic,.topseries{display:inline-block;margin:0 0 16px 9px;padding:7px 16px;border-radius:20px;
+    border:1px solid currentColor;opacity:.62;text-decoration:none;color:inherit;
+    font:600 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.09em;
+    text-transform:uppercase;transition:opacity .12s ease}
+  .tophome{display:inline-block;margin:0 0 16px;padding:7px 16px;border-radius:20px;
+    border:1px solid currentColor;opacity:.62;text-decoration:none;color:inherit;
+    font:600 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.09em;
+    text-transform:uppercase;transition:opacity .12s ease}
+  .toptopic:hover,.topseries:hover,.tophome:hover{opacity:1}
+  .eyebrow{font:500 11.5px/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+  h1{font-size:34px;line-height:1.16;margin:0 0 8px;font-weight:400;letter-spacing:-.012em;
+    font-style:italic}
+  .kicker{color:var(--muted);margin:0 0 16px;font-size:16.5px}
+  .byline{margin:0;padding:14px 0 0;border-top:1px solid var(--rule);
+    font:400 15px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);line-height:1.6}
+  .byline b{color:var(--deep);font-weight:600}
+
+  .pad{padding:34px 42px}
+  p{margin:0 0 17px}
+  .lede{font-size:20px;line-height:1.5;margin:0 0 22px}
+
+  h2.sub{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--muted);margin:32px 0 14px;
+    padding-bottom:8px;border-bottom:1px solid var(--rule)}
+
+  .welcome{margin:0 0 24px;padding:20px 24px;background:var(--heathertint);
+    border-left:4px solid var(--heather);border-radius:0 8px 8px 0}
+  .welcome .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--deep);margin:0 0 9px}
+  .welcome p{margin:0 0 10px;font-size:16px}
+  .welcome p:last-child{margin:0}
+
+  .figs{display:flex;gap:14px;flex-wrap:wrap;margin:0 0 22px}
+  .fig{flex:1 1 150px;background:var(--deeptint);border:1px solid #D7D0E0;
+    border-radius:9px;padding:16px 18px}
+  .fig .big{font-size:27px;line-height:1.1;color:var(--deep);margin:0 0 5px}
+  .fig .lab{font:400 13.5px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);line-height:1.4}
+
+  .alert{margin:0 0 18px;padding:20px 24px;background:var(--alerttint);
+    border-left:4px solid var(--alert);border-radius:0 8px 8px 0}
+  .alert .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--alert);margin:0 0 9px}
+  .alert p:last-child{margin:0}
+
+  .gloss{margin:0 0 18px;padding:20px 24px;background:var(--heathertint);
+    border-left:4px solid var(--heather);border-radius:0 8px 8px 0;font-size:16px}
+  .gloss .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--deep);margin:0 0 9px}
+  .gloss p:last-child{margin:0}
+
+  ol.steps{margin:0 0 20px;padding:0 0 0 22px}
+  ol.steps li{margin:0 0 11px;padding-left:5px}
+  ul.plain{margin:0 0 18px;padding:0 0 0 22px}
+  ul.plain li{margin:0 0 9px;padding-left:4px}
+
+  .tscroll{overflow-x:auto;margin:0 0 22px;-webkit-overflow-scrolling:touch}
+  table{border-collapse:collapse;width:100%;min-width:520px;
+    font:400 15px/1.5 'Helvetica Neue',Arial,sans-serif}
+  caption{caption-side:top;text-align:left;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding:0 0 9px}
+  th,td{border:1px solid var(--rule);padding:9px 12px;vertical-align:top;text-align:left}
+  thead th{background:var(--deeptint);color:var(--deep);font-weight:600}
+  tbody th{background:var(--heathertint);font-weight:600;white-space:nowrap}
+  td ul{margin:0;padding-left:17px}
+  td li{margin:0 0 3px}
+
+  .phone{display:block;margin:0 0 20px;padding:18px 24px;background:var(--deep);
+    color:#FDFBF7;border-radius:9px;text-align:center;text-decoration:none}
+  .phone .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;opacity:.75;margin:0 0 7px}
+  .phone .num{font:600 29px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.04em}
+
+  .reply{margin:0;padding:28px 32px;background:var(--deeptint);border-left:5px solid var(--deep)}
+  .reply h2{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--deep);margin:0 0 13px}
+  .ask{font-size:19px;line-height:1.5;font-style:italic;margin:0 0 15px}
+  .btn{display:inline-block;margin:6px 0 12px;padding:15px 30px;background:var(--heather);
+    color:#FDFBF7;text-decoration:none;border-radius:30px;font-style:normal;
+    font:600 15px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.03em}
+  .btn:hover{background:var(--deep)}
+  .btn:focus-visible{outline:3px solid var(--alert);outline-offset:3px}
+  .fallback{font:400 13.5px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);margin:0}
+  .fallback a{color:var(--deep)}
+
+  .subline{margin:0 0 14px;padding:0 0 13px;border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 14.5px/1.55 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    max-width:56ch;margin-left:auto;margin-right:auto}
+  .subline a{font-weight:500;border-bottom:1px solid currentColor;
+    text-decoration:none;color:inherit}
+  .firstpub{display:block;margin:0 0 10px;padding-bottom:9px;
+    border-bottom:1px solid currentColor;border-color:rgba(0,0,0,.09);
+    font:400 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.06em;opacity:.72}
+
+  footer{padding:24px 42px 42px;border-top:1px solid var(--rule);
+    font:400 13px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);text-align:center;line-height:1.7}
+  .home{display:inline-block;margin:0 0 14px;padding:8px 18px;border-radius:20px;
+    border:1px solid var(--rule);background:#F2EFF6;color:var(--deep);text-decoration:none;
+    font:600 12.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.05em}
+  .home:hover{background:var(--deep);border-color:var(--deep);color:#FDFBF7}
+  .mine{display:inline-block;margin:9px 0 0;opacity:.78;font-size:.94em}
+  .srcs{font-size:12.5px;line-height:1.6}
+  .srcs a{color:inherit}
+
+  @media (max-width:620px){
+    header.top,.pad,footer{padding-left:20px;padding-right:20px}
+    .reply{padding:22px 20px}
+    h1{font-size:26px} body{font-size:16.5px} .lede{font-size:18px} .ask{font-size:17.5px}
+    .phone .num{font-size:25px}
+  }
+  @media print{ body{background:#fff} .sheet{box-shadow:none;max-width:none} }
+
+  /* The contributor's note. Four fields, the same four every time, so the next
+     person sending in a presentation can see exactly what is being asked of
+     them and fill it in without a conversation. The photograph is optional;
+     without one the block simply closes up around the text. */
+  .bio{display:flex;gap:22px;align-items:flex-start;margin:0 0 28px;
+    padding:24px 26px;background:var(--heathertint);
+    border-left:4px solid var(--heather);border-radius:0 9px 9px 0}
+  .bio img{width:132px;height:132px;flex:0 0 132px;border-radius:9px;
+    object-fit:cover;display:block}
+  .bio .who{flex:1 1 260px;min-width:0}
+  .bio .nm{margin:0 0 14px;font:600 19px 'Iowan Old Style',Palatino,Georgia,serif;
+    color:var(--deep)}
+  .bio dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 18px}
+  .bio dt{font:600 10.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--heather);padding-top:5px;white-space:nowrap}
+  .bio dd{margin:0;font-size:16px;line-height:1.5}
+  @media (max-width:620px){
+    .bio{flex-direction:column;padding:20px 20px;gap:18px}
+    .bio img{width:116px;height:116px;flex-basis:116px}
+    .bio dl{grid-template-columns:1fr;gap:1px 0}
+    .bio dt{padding-top:11px}
+  }
+</style>
+<style>
+  /* Carried over from the series stationery: the advantage/disadvantage shading
+     used by the comparison tables. */
+  table.cmp td.y{background:#F3F6F1}
+  table.cmp td.n{background:#FAF2EF}
+
+  /* Subarachnoid page additions. None of the three images in the source deck
+     could be used: two were unlicensed stock, one of them still carrying the
+     library's watermark, and the third was a screenshot. Everything visual
+     here is therefore rebuilt from the underlying facts. The two built figures
+     are laid out in HTML rather than drawn as SVG on purpose: a drawing has to
+     shrink whole on a phone and its lettering goes with it, where a grid can
+     reflow into a column and stay readable. */
+
+  /* The three tiers of intracranial pressure management. */
+  .tiers{margin:0 0 22px}
+  .tier{display:grid;grid-template-columns:44px 1fr;gap:0 16px;
+    padding:16px 20px;border-radius:0 9px 9px 0;margin:0 0 10px}
+  .tier.t1{background:var(--heathertint);border-left:4px solid var(--heather)}
+  .tier.t2{background:var(--deeptint);border-left:4px solid var(--deep)}
+  .tier.t3{background:var(--alerttint);border-left:4px solid var(--alert)}
+  /* The number holds column one for every row of the tier. Without this the
+     third text child wraps back into the 44px column and sets one word per
+     line -- the same fault as an unwrapped flex list item. */
+  .tier .n{grid-row:1 / -1;grid-column:1;font:600 25px 'Helvetica Neue',Arial,sans-serif;
+    line-height:1;padding-top:2px;opacity:.5}
+  .tier > *:not(.n){grid-column:2}
+  .tier.t1 .n{color:var(--heather)} .tier.t2 .n{color:var(--deep)}
+  .tier.t3 .n{color:var(--alert)}
+  .tier h3{margin:0 0 7px;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.17em;text-transform:uppercase}
+  .tier.t1 h3{color:var(--heather)} .tier.t2 h3{color:var(--deep)}
+  .tier.t3 h3{color:var(--alert)}
+  .tier p{margin:0;font-size:16px}
+  .tier p.note{margin:7px 0 0;font-size:14.5px;color:var(--muted);
+    font-family:'Helvetica Neue',Arial,sans-serif}
+
+  /* The fortnight, as four columns on a screen and four rows on a phone. */
+  .tl{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 10px}
+  .tl .seg{background:var(--deeptint);border:1px solid #D7D0E0;border-radius:9px;
+    padding:14px 16px}
+  .tl .when{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--deep);margin:0 0 9px;
+    padding-bottom:7px;border-bottom:1px solid #D7D0E0}
+  .tl ul{margin:0;padding:0;list-style:none}
+  .tl li{margin:0 0 7px;font:400 15px/1.45 'Helvetica Neue',Arial,sans-serif}
+  .tl li:last-child{margin:0}
+  .tl li::before{content:"\2014\00a0";color:var(--muted)}
+
+  /* The windows: when each complication is actually looked for. */
+  .win{margin:0 0 22px;padding:16px 20px;background:var(--heathertint);
+    border-radius:9px;font:400 15px/1.55 'Helvetica Neue',Arial,sans-serif}
+  .win .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.17em;text-transform:uppercase;color:var(--deep);margin:0 0 10px}
+  .win dl{display:grid;grid-template-columns:auto 1fr;gap:7px 16px;margin:0}
+  .win dt{font-weight:600;color:var(--deep);white-space:nowrap}
+  .win dd{margin:0}
+
+
+  @media (max-width:620px){
+    .tl{grid-template-columns:1fr}
+    .tier{grid-template-columns:32px 1fr;gap:0 12px;padding:14px 16px}
+    .tier .n{font-size:21px}
+    .win dl{grid-template-columns:1fr;gap:2px 0}
+    .win dd{margin:0 0 9px}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="flag"><i></i><i></i><i></i></div>
+
+  <header class="top">
+    <a class="tophome" href="./">&larr;&nbsp; Home</a>
+    <a class="topseries" href="./?s=registrars">More from Your Presentations</a>
+    <a class="toptopic" href="./?t=standing" title="Everything in Any time">All on this topic</a>
+    <p class="eyebrow"><a class="mast" href="./">ICU and You</a> &nbsp;&middot;&nbsp;
+      <a class="serlink" href="./?s=registrars">Your Presentations</a> &nbsp;&middot;&nbsp; Number 5</p>
+    <h1>Aneurysmal subarachnoid haemorrhage</h1>
+    <p class="kicker">Surviving the rupture is the beginning. Almost everything that kills afterwards
+      is a complication somebody has to go looking for</p>
+    <p class="byline">A teaching presentation given at Coffs Harbour Health Campus by
+      <b>Molly Greenaway</b>. Set for the web by ICU AND YOU with her permission; the clinical
+      content, its selection and its order are hers. Some details have been fact-checked
+      and modified; those are marked where they appear.</p>
+  </header>
+
+  <div class="pad">
+    <div class="bio">
+      <div class="who">
+        <p class="nm">Dr Molly Greenaway</p>
+        <dl>
+          <dt>Origin</dt>
+          <dd>A former British paramedic who became a doctor in Glasgow. Lucky to come to Coffs
+            Harbour for my elective, and from that point on counted the days until I could
+            return.</dd>
+          <dt>Now</dt>
+          <dd>Emergency Medicine trainee at Coffs Harbour Health Campus. Preparing to swap dolphins
+            for crocodiles in a move to Queensland.</dd>
+          <dt>Golden rule</dt>
+          <dd>Leave things a little better than you found them.</dd>
+          <dt>One lesson</dt>
+          <dd>Spend enough time in ICU and you stop waiting for the perfect moment &mdash; have the
+            adventures now.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="welcome">
+      <span class="lab">About this group</span>
+      <p><strong>Your Presentations</strong> publishes teaching that would otherwise be given once and filed.
+        If you have given a departmental talk and you are willing to have it read more widely, it can go up
+        here under your own name, properly credited, and you can put it on your CV as a publication rather
+        than as a line in a teaching log.</p>
+      <p>It began with Coffs Harbour and it is not limited to Coffs Harbour, or to registrars. Medical
+        students, nurses, doctors at any stage and any health professional at all &mdash; if you have made
+        something good, the invitation is open to you. The button at the foot of this page reaches me.</p>
+    </div>
+
+    <p class="lede">The aneurysm has already done its worst by the time the patient reaches you. What
+      happens over the next fortnight is a series of separate catastrophes, each with its own timing,
+      and the work of intensive care is to be waiting for each one.</p>
+
+    <p>Subarachnoid blood is usually traumatic &mdash; trauma accounts for the majority of all
+      subarachnoid haemorrhage. Of the spontaneous bleeds, a ruptured aneurysm is much the commonest
+      cause, and that is what this is about: aneurysmal subarachnoid haemorrhage, and specifically the
+      part that happens in an intensive care unit rather than in an operating theatre or an angiography
+      suite.</p>
+
+    <h2 class="sub">Who it happens to</h2>
+
+    <div class="figs">
+      <div class="fig"><p class="big">7.9</p><p class="lab">cases per 100&nbsp;000 person-years
+        worldwide</p></div>
+      <div class="fig"><p class="big">55</p><p class="lab">mean age at rupture &mdash; a working-age
+        disease</p></div>
+      <div class="fig"><p class="big">22&ndash;26%</p><p class="lab">die before reaching
+        hospital</p></div>
+      <div class="fig"><p class="big">1.3</p><p class="lab">risk ratio for women, with a confidence
+        interval that crosses one</p></div>
+    </div>
+
+    <p>Incidence varies enormously by country, and Japan sits at the top of the range at around
+      22.5 per 100&nbsp;000 person-years. Smoking and hypertension are the two risk factors that
+      matter most and the two you can do something about. Someone with two or more affected
+      first-degree relatives carries roughly a twelve per cent chance of harbouring an aneurysm, which
+      is high enough that radiological screening every five to seven years is worthwhile.</p>
+
+    <div class="gloss">
+      <span class="lab">A note on these numbers</span>
+      <p>The presentation gave a worldwide incidence of 6.1 per 100&nbsp;000 person-years and 28 per
+        100&nbsp;000 for Japan. The largest and most recent systematic review gives 7.9 and 22.5, so
+        those are the figures used here. The female risk ratio of 1.3 is from the same review and is
+        given with its confidence interval, 0.98 to 1.7, because that interval crosses one: the excess
+        risk in women is widely quoted and is not statistically secure.<sup class="vf" data-v="sah-incidence"></sup></p>
+    </div>
+
+    <p>Two things have not improved. Pre-hospital mortality remains between a fifth and a quarter, and
+      in-hospital mortality in the United States barely moved across a decade, from 13.7 per cent in
+      2006 to 13.1 per cent in 2018. The direct cost of an admission has been put at more than
+      half a million US dollars, and that figure stops at the hospital door &mdash; it counts nothing
+      of the long-term care that follows.</p>
+
+    <h2 class="sub">Two scales, two jobs</h2>
+
+    <p>There are a great many grading scales for subarachnoid haemorrhage and most of them are
+      ignored. Two are in common use, and they are not alternatives: one grades the patient and the
+      other grades the scan.</p>
+
+    <div class="tscroll">
+      <table>
+        <caption>WFNS, 1988 &mdash; the clinical scale<sup class="vf" data-v="sah-wfns-year"></sup></caption>
+        <thead><tr><th>Grade</th><th>Glasgow Coma Scale</th><th>Motor deficit</th></tr></thead>
+        <tbody>
+          <tr><th>I</th><td>15</td><td>Absent</td></tr>
+          <tr><th>II</th><td>13&ndash;14</td><td>Absent</td></tr>
+          <tr><th>III</th><td>13&ndash;14</td><td>Present</td></tr>
+          <tr><th>IV</th><td>7&ndash;12</td><td>Present or absent</td></tr>
+          <tr><th>V</th><td>3&ndash;6</td><td>Present or absent</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="tscroll">
+      <table>
+        <caption>Fisher, 1980 &mdash; the radiological scale</caption>
+        <thead><tr><th>Grade</th><th>What the CT shows</th></tr></thead>
+        <tbody>
+          <tr><th>I</th><td>No subarachnoid blood detected</td></tr>
+          <tr><th>II</th><td>Diffuse subarachnoid blood, no clots, and no layer thicker than 1&nbsp;mm</td></tr>
+          <tr><th>III</th><td>Localised clots, or vertical layers of blood 1&nbsp;mm or thicker</td></tr>
+          <tr><th>IV</th><td>Diffuse or no subarachnoid blood, but intracerebral or intraventricular clot</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>WFNS is the more objective of the two, and it is only as good as the Glasgow Coma Scale it rests
+      on. Fisher was built and validated for one purpose, which is predicting vasospasm, and it has the
+      useful property of very little disagreement between observers.</p>
+
+    <h2 class="sub">What actually kills these patients</h2>
+
+    <p>This is the question the rest of the talk answers, and it is worth stating plainly before any
+      of the management, because every section that follows is one item on this list.</p>
+
+    <ul class="plain">
+      <li>Re-bleeding from an aneurysm that has not yet been secured.</li>
+      <li>Acute hydrocephalus and raised intracranial pressure, ending in herniation.</li>
+      <li>Seizures.</li>
+      <li>Cardiopulmonary complications.</li>
+      <li>Secondary brain injury &mdash; delayed cerebral ischaemia.</li>
+    </ul>
+
+    <p>The mechanisms that drive early brain injury in the first seventy-two hours are the same ones
+      that go on to produce the later complications. They are not separate illnesses occurring in
+      sequence; they are one process presenting itself in instalments.</p>
+
+    <h2 class="sub">Preventing the re-bleed</h2>
+
+    <p>In a regional unit the aneurysm will usually still be unsecured, because securing it happens
+      somewhere else. That shapes everything about the first hours. Only obliteration of the ruptured
+      aneurysm is proven to reduce re-bleeding; everything done before that is holding the line.</p>
+
+    <ul class="plain">
+      <li><strong>Watch the blood pressure closely</strong>, and treat variability as seriously as any
+        single reading.</li>
+      <li><strong>Use short-acting, titratable agents</strong> &mdash; labetalol or esmolol &mdash; so
+        that a correction can be taken back.</li>
+      <li><strong>Reverse anticoagulation quickly.</strong> This has not been studied in aneurysmal
+        subarachnoid haemorrhage specifically, but it is established in other intracranial
+        haemorrhage.</li>
+      <li><strong>Antifibrinolytics are not useful.</strong></li>
+    </ul>
+
+    <p>There is no evidence good enough to name a single blood pressure target, and the honest
+      position is that the extremes are what harm: a sudden, profound fall compromises cerebral
+      perfusion and causes ischaemia, so a mean arterial pressure above 65 is the floor. There is some
+      suggestion of more re-bleeding above a systolic of 160 and none below 140.</p>
+
+    <p>On antifibrinolytics, the trial worth knowing is ULTRA, which found no difference in functional
+      outcome between patients given tranexamic acid and those not. Very early administration may
+      reduce re-bleeding, but that signal is not consistent across trials, and in ULTRA the median time
+      from symptom onset was fourteen hours &mdash; which is to say, not early.</p>
+
+    <h2 class="sub">Pressure</h2>
+
+    <p>The commonest cause of raised intracranial pressure here is hydrocephalus, which occurs in about
+      thirty per cent of patients. It can be acute, subacute or delayed, and it independently predicts
+      both poor functional outcome and death.</p>
+
+    <p>Whether to monitor intracranial pressure at all is still argued over. The usual indications are
+      a Glasgow Coma Scale below 8, acute hydrocephalus, developing cerebral oedema, the need for
+      monitoring around surgery, or the need to drain cerebrospinal fluid.</p>
+
+    <div class="tiers">
+      <div class="tier t1">
+        <span class="n">1</span>
+        <h3>First-line measures</h3>
+        <p>Head elevation, drainage of cerebrospinal fluid, sedation and analgesia, normocapnia.</p>
+        <p class="note">Thirty degrees of head elevation lowers intracranial pressure, probably by
+          displacing cerebrospinal fluid and easing venous outflow. Draining the fluid needs an
+          external ventricular drain, which a rural site cannot insert. Hyperventilation was once
+          recommended and is now a temporary measure only, to be used cautiously.</p>
+      </div>
+      <div class="tier t2">
+        <span class="n">2</span>
+        <h3>Medical and osmotic therapy</h3>
+        <p>Hypertonic saline, mannitol, fluid balance, temperature and glucose control.</p>
+        <p class="note">Which osmotic agent is best in subarachnoid haemorrhage is unsettled. The
+          mechanism is thought to be twofold: plasma expansion improving blood rheology and cerebral
+          microvascular flow, and an osmolar gradient across the blood&ndash;brain barrier that favours
+          reabsorption of oedema. Mannitol at doses up to 1&nbsp;g/kg reduces intracranial pressure
+          effectively, though the evidence for its use in this condition specifically is thin.</p>
+      </div>
+      <div class="tier t3">
+        <span class="n">3</span>
+        <h3>Refractory management</h3>
+        <p>Neuromuscular blockade, barbiturate coma, decompressive craniectomy.</p>
+        <p class="note">A genuine last resort. Barbiturate coma in particular carries a high rate of
+          adverse events &mdash; prolonged sedation because of the half-life, metabolic derangement,
+          respiratory and immunological suppression, cardiovascular events. Decompressive craniectomy
+          is rescue therapy once maximal medical treatment has been exhausted.</p>
+      </div>
+    </div>
+
+    <h2 class="sub">Seizures</h2>
+
+    <ul class="plain">
+      <li><strong>Prophylaxis is not recommended</strong> as a routine.</li>
+      <li>It can be <strong>considered in high-risk patients</strong>, and then for three days only
+        &mdash; a ruptured middle cerebral artery aneurysm, intraparenchymal haemorrhage, high-grade
+        disease, hydrocephalus or cortical infarction. Beyond three days, prophylaxis is associated
+        with worse clinical outcomes.</li>
+      <li>A <strong>new seizure is treated</strong>, for seven days, usually with levetiracetam.</li>
+      <li><strong>Avoid phenytoin</strong>, which carries excess morbidity in this population.</li>
+      <li><strong>Consider continuous EEG</strong> where consciousness is depressed or the neurological
+        examination fluctuates, because non-convulsive seizures will not otherwise be found.</li>
+    </ul>
+
+    <h2 class="sub">The heart and the lungs</h2>
+
+    <p>A sympathetic surge and the catecholamine release that goes with it make this a cardiac disease
+      as well as a neurological one. Four per cent of patients have an early cardiac arrest, and a
+      quarter of those still do well &mdash; there is no evidence base to guide either treatment or
+      prognostication in that group.</p>
+
+    <p>Neurogenic stunned myocardium resembles takotsubo cardiomyopathy: temporary left ventricular
+      dysfunction, often with apical ballooning. The ECG can show widespread ST elevation, deep T-wave
+      inversion or a long QT, and up to a third of patients have a raised troponin or creatine kinase
+      indicating microvascular damage and myocyte injury. Arrhythmias of every kind occur.</p>
+
+    <div class="alert">
+      <span class="lab">The trap</span>
+      <p>Neurogenic pulmonary oedema is driven by abrupt shifts in pulmonary capillary pressure from
+        autonomic imbalance, and it comes on fast. It does <strong>not</strong> behave like cardiogenic
+        pulmonary oedema and does not respond to the treatment for it. Diuresis is often ineffective
+        and can do harm. The management is supportive, and it usually settles within twenty-four to
+        seventy-two hours if the brain injury is improving.</p>
+    </div>
+
+    <p>Aspiration follows a depressed conscious state and mechanical ventilation. Acute respiratory
+      distress syndrome is independently associated with worse outcomes and has been observed in up to
+      3.6 per cent of patients within the first week. Ventilate protectively &mdash; low tidal volumes,
+      moderate positive end-expiratory pressure, and a systematic approach to extubation. Proning is
+      controversial because of the concern that it raises intracranial pressure. Feed enterally and
+      feed early.</p>
+
+    <h2 class="sub">Delayed cerebral ischaemia</h2>
+
+    <p>For everyone who survives the rupture, this is the thing to be afraid of. It peaks between six
+      and ten days after the bleed, which is long enough afterwards that attention has often moved on.</p>
+
+    <p>Angiographic vasospasm is a major predictor of death and disability, but it is not the whole
+      mechanism and treating it as though it were leads people astray. Delayed cerebral ischaemia is a
+      combination of vasospasm, blood&ndash;brain barrier disruption, microthrombosis, cortical
+      spreading depolarisation and the failure of cerebral autoregulation.</p>
+
+    <ul class="plain">
+      <li><strong>Start nimodipine early and do not interrupt it.</strong> Enteral nimodipine prevents
+        delayed cerebral ischaemia and improves functional outcome. The dose is 60&nbsp;mg every four
+        hours &mdash; six times a day &mdash; continued for twenty-one days, started as soon as
+        possible and within ninety-six hours of onset.<sup class="vf" data-v="sah-nimodipine"></sup> Interruptions are associated with a higher
+        incidence of delayed cerebral ischaemia, so it should be continued despite the hypotension it
+        causes. Exactly when to begin is still debated.</li>
+      <li><strong>Keep the patient euvolaemic.</strong> Up to sixty per cent of volume-deplete patients
+        develop delayed cerebral ischaemia, and deliberate hypervolaemia is associated with worse
+        outcomes and more complications. Crystalloid to euvolaemia is what the literature supports.</li>
+      <li><strong>Treat symptomatic vasospasm.</strong> Raising the systolic pressure can reduce the
+        progression and severity of delayed cerebral ischaemia. Where vasospasm is severe,
+        intra-arterial vasodilator therapy and angiographic techniques are reasonable.</li>
+      <li><strong>Routine statins are not recommended.</strong> A meta-analysis found that statins
+        reduced vasospasm without improving delayed cerebral ischaemia or mortality; one proposed
+        explanation is that long-term statin dosing predisposes these patients to bacteraemia.</li>
+      <li><strong>Intravenous magnesium is not recommended.</strong> Preclinical work suggested it
+        would improve cerebral blood flow and reduce vasospasm. Two meta-analyses of randomised trials
+        found no benefit for cerebral infarction or mortality.</li>
+    </ul>
+
+    <div class="alert">
+      <span class="lab">Never intravenously</span>
+      <p>Nimodipine is an oral and enteral drug. Its product information carries an explicit warning
+        against giving the capsules by any parenteral route: inadvertent intravenous administration
+        causes profound hypotension and may require vasopressor support.</p>
+    </div>
+
+    <h2 class="sub">Sodium</h2>
+
+    <p>Hyponatraemia is a prominent feature of this illness, occurring in up to thirty per cent of
+      patients and typically between day two and day fourteen. Its association with delayed cerebral
+      ischaemia and poor outcome is inconsistent, but significant hyponatraemia and uncontrolled
+      natriuresis cause real neurological and systemic deterioration.</p>
+
+    <p>There are three causes to separate, and separating them is the whole of the problem.</p>
+
+    <div class="tscroll">
+      <table class="cmp">
+        <caption>The two that matter most at the bedside</caption>
+        <thead><tr><th></th><th>Cerebral salt wasting</th><th>SIADH</th></tr></thead>
+        <tbody>
+          <tr><th>Mechanism</th>
+            <td>Renal sodium loss driven by brain injury and raised natriuretic peptides</td>
+            <td>Excess antidiuretic hormone causing water retention</td></tr>
+          <tr><th>Volume state</th>
+            <td class="n">Hypovolaemic &mdash; dry mucous membranes, hypotension</td>
+            <td class="y">Euvolaemic, or mildly hypervolaemic</td></tr>
+          <tr><th>What it needs</th>
+            <td>Salt and volume replacement</td>
+            <td>Not fluid restriction, in this illness</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>The third cause is cortisol deficiency: acute secondary adrenal insufficiency can mimic or
+      contribute to the picture, and it is missed if nobody thinks of it.</p>
+
+    <div class="alert">
+      <span class="lab">The one to remember</span>
+      <p>Fluid restriction is the standard treatment for SIADH and it is <strong>harmful</strong> in
+        aneurysmal subarachnoid haemorrhage. It worsens hypovolaemia and can precipitate cerebral
+        vasospasm. This is the point at which correct management of one condition becomes dangerous
+        management of another.</p>
+    </div>
+
+    <p>Mineralocorticoid is a reasonable way to treat natriuresis and hyponatraemia. Fludrocortisone
+      has been trialled and reduces sodium excretion, though it did not reduce delayed cerebral
+      ischaemia or change outcome. High-dose hydrocortisone does much the same to the sodium and, as
+      you would expect, brings more complications with it &mdash; hyperglycaemia, gastrointestinal
+      haemorrhage, heart failure. Tolvaptan can be used cautiously to excrete water without dropping
+      blood volume, with close monitoring of electrolytes.</p>
+
+    <h2 class="sub">The standard bundle</h2>
+
+    <p>None of what follows is specific to subarachnoid haemorrhage, and all of it still has to
+      happen: temperature control, glucose management, nutrition, stress ulcer prophylaxis,
+      thromboprophylaxis, pressure-area care, early mobilisation where appropriate, infection
+      prevention.</p>
+
+    <p>Three of them behave differently here. <strong>Fever</strong> is common, often refractory to
+      ordinary antipyretics, and associated with worse outcomes; surface and endovascular cooling
+      bring the temperature down reliably without improving outcome, and have been linked to longer
+      sedation, longer ventilation and longer stays. <strong>Glucose</strong> matters more than usual:
+      hyperglycaemia on admission, during surgery or within the first seventy-two hours is associated
+      with vasospasm, delayed cerebral ischaemia and worse functional outcome, short and long term,
+      and hypoglycaemia must be avoided while chasing it. <strong>Protein</strong> is the part of
+      nutrition to attend to, and high-protein supplementation may help selected patients, such as
+      those who develop infection.</p>
+
+    <p>Up to a quarter of these patients develop venous thromboembolism. A randomised trial of 40&nbsp;mg
+      of subcutaneous enoxaparin daily found no increase in bleeding and possibly a reduction, with no
+      overall effect on outcome.</p>
+
+    <h2 class="sub">The fortnight, in order</h2>
+
+    <div class="tl">
+      <div class="seg">
+        <span class="when">0&ndash;24 hours</span>
+        <ul>
+          <li>Prevent re&#8209;bleeding</li>
+          <li>Secure the aneurysm</li>
+          <li>Manage pressure and hydrocephalus</li>
+          <li>Hold the physiology</li>
+        </ul>
+      </div>
+      <div class="seg">
+        <span class="when">Day 1&ndash;3</span>
+        <ul>
+          <li>External ventricular drain and pressure management</li>
+          <li>Neurological monitoring</li>
+          <li>Cardiopulmonary complications</li>
+        </ul>
+      </div>
+      <div class="seg">
+        <span class="when">Day 4&ndash;14</span>
+        <ul>
+          <li>Surveillance for delayed cerebral ischaemia</li>
+          <li>Nimodipine, uninterrupted</li>
+          <li>Haemodynamic management</li>
+          <li>Rescue therapy</li>
+        </ul>
+      </div>
+      <div class="seg">
+        <span class="when">Beyond two weeks</span>
+        <ul>
+          <li>Hydrocephalus</li>
+          <li>Seizures</li>
+          <li>Rehabilitation</li>
+          <li>Cognitive and functional recovery</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="win">
+      <span class="lab">When to be looking for what</span>
+      <dl>
+        <dt>First 72 hours</dt><dd>Early brain injury, re-bleeding, the cardiac and pulmonary
+          complications of the catecholamine surge.</dd>
+        <dt>Day 2 to 14</dt><dd>Hyponatraemia.</dd>
+        <dt>Day 6 to 10</dt><dd>The peak of delayed cerebral ischaemia.</dd>
+        <dt>For 21 days</dt><dd>Nimodipine, without a missed dose.</dd>
+        <dt>Any time</dt><dd>Hydrocephalus, which can be acute, subacute or delayed.</dd>
+      </dl>
+    </div>
+
+    <p>That is the shape of it. The bleed is a single event and the fortnight after it is not, and
+      almost everything on this page is a way of being ready for something that has not happened
+      yet.</p>
+  </div>
+
+    <div class="reply">
+      <h2>This space is yours</h2>
+      <p class="ask">Have you given a talk that deserved a bigger room?</p>
+      <p><strong>If you work at Coffs Harbour</strong> &mdash; registrar, resident, student, nurse or
+        anything else &mdash; send it to me and I will set it for the web as this one has been set: your name
+        on it, your content, your structure. You keep the authorship entirely. It becomes something you can
+        point at rather than something in a folder.</p>
+      <p><strong>And if you are not at Coffs</strong>, the invitation still stands. Medical students, doctors
+        at any stage, nurses, paramedics, pharmacists, physiotherapists &mdash; any health professional at
+        all. Send me a message and your presentation and I will read it properly and come back to you. I
+        cannot promise everything will go up, but I can promise it will be looked at by someone who wants it
+        to work.</p>
+      <p>One practical thing worth knowing before you send: teaching slides are usually built from screenshots
+        of guidelines, textbooks and journals, which is fine in a tutorial room and not fine on a public
+        website. So the figures get rebuilt from the underlying facts rather than reproduced. That is part of
+        what I do with it, and it costs you nothing but a conversation.</p>
+      <p><a class="btn" href="mailto:icuandyou@icloud.com?subject=Your%20Presentations%20-%20I%20have%20a%20talk&body=The%20talk%3A%0D%0A%0D%0A%0D%0AWhen%20and%20where%20it%20was%20given%3A%0D%0A%0D%0A%0D%0AHow%20you%20would%20like%20to%20be%20credited%3A%0D%0A%0D%0A%0D%0A---%0D%0A%0D%0AName%3A%0D%0A%0D%0A---%0D%0A%0D%0AThinking%20about%20this%20ICU%20AND%20YOU%20post%20overall%20%E2%80%94%20was%20it%20useful%20to%20you%2C%20or%20would%20it%20be%20useful%20to%20others%3F%0D%0A">Send me your talk</a></p>
+      <p class="fallback" style="margin-bottom:9px">How you are credited is entirely your call &mdash; by name, by initials, or not at all &mdash; whether you write the piece or I do, and whether I quote you or simply say who sent something in; nothing of yours goes up with your name on it unless you have said yes.</p>
+      <p class="fallback">The button opens a reply straight to me. If your device blocks it, write to
+        <a href="mailto:icuandyou@icloud.com">icuandyou@icloud.com</a> instead.</p>
+    </div>
+
+  <footer>
+    <span class="firstpub">First published November 2026</span>
+    <p class="subline">Two emails a week &mdash; the Friday newsletter for all subscribers, and, for clinical subscribers,
+      the mind map and puzzles the moment they go up on Tuesday. Occasional announcements of new
+      features as they arrive. What went up and why it mattered, the best of your replies, and
+      original feature stories, news and views. <a href="https://joinlist.com/f/5adad2d6">Come and join us</a>.</p>
+    <a class="home" href="./">&larr; &nbsp;All of ICU AND YOU</a><br>
+    ICU AND YOU &nbsp;&middot;&nbsp; Your Presentations No. 5 &nbsp;&middot;&nbsp; Aneurysmal subarachnoid haemorrhage<br>
+    <span class="srcs">Every figure, table and panel on this page is built here from the underlying
+      facts; nothing visual is reproduced from the source deck. The guideline behind the management
+      throughout is the <em>2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid
+      Hemorrhage</em> from the American Heart Association and American Stroke Association, which the
+      presentation cites, read alongside Australian practice where the two differ. The incidence
+      figures are Etminan and colleagues, <em>Worldwide Incidence of Aneurysmal Subarachnoid
+      Hemorrhage</em>, <em>JAMA Neurology</em> 2019;76(5):588&ndash;597. The WFNS scale is the 1988
+      report of the World Federation of Neurological Surgeons committee and the Fisher scale is
+      Fisher, Kistler and Davis, 1980. The nimodipine regimen and the warning against parenteral
+      administration are from the approved product information. Claims carrying a tick have been
+      checked, and the tick names its source. Educational use only &mdash; not a prescribing guide.
+      Local policy, your own unit&rsquo;s protocols and current guidance always take precedence.</span>
+  <br>
+    <span class="mine">Views my own, not those of NSW Health or any other organisation. No identifiable patients &mdash; scenarios are constructed or combined for teaching. <a href="about.html">More</a>.</span>
+  </footer>
+
+</div>
+<script src="verification.js" defer></script>
+<script data-goatcounter="https://icuandyou.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+  <script src="glossary.js" defer></script>
+</body>
+</html>
