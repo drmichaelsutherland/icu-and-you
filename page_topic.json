@@ -2050,9 +2050,66 @@
    "badge": "Anecdote City",
    "link_label": "Open",
    "blurb": "Time is the commonest noun in the English language — ahead of person, year, way and day — and nobody can tell you what it means. On starlight that takes a thousand years to arrive and no time at all to travel, on Gatsby and Pompeii and the limits of grasping, and on a present that turns out to be a point with no duration. With a drawing of the thing."
+  },
+  {
+   "file": "registrars-05-aneurysmal-subarachnoid-haemorrhage.html",
+   "series": "registrars",
+   "colour": "heather striped",
+   "number": "5",
+   "title": "Aneurysmal subarachnoid haemorrhage",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "Your Presentations",
+   "link_label": "Open",
+   "blurb": "Molly Greenaway on aneurysmal subarachnoid haemorrhage in intensive care. Surviving the rupture is the beginning: what actually kills afterwards, in the order it arrives. The two grading scales and the different jobs they do, holding an unsecured aneurysm, the three tiers of intracranial pressure management, why neurogenic pulmonary oedema does not behave like the cardiogenic kind, nimodipine for twenty-one days without a missed dose, and the sodium problem — where fluid restriction, correct for SIADH anywhere else, does harm here. With the fortnight set out day by day."
+  },
+  {
+   "file": "registrars-06-thyroid-emergencies.html",
+   "series": "registrars",
+   "colour": "heather striped",
+   "number": "6",
+   "title": "Thyroid emergencies",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "Your Presentations",
+   "link_label": "Open",
+   "blurb": "Chamodi Hewage on thyroid storm and myxoedema coma — two emergencies that are mirror images of each other, both diagnosed clinically before the assay comes back. The precipitants, including the iatrogenic ones, and the drugs in the order they have to be given: why iodine waits an hour behind the antithyroid drug, why aspirin is contraindicated where paracetamol is not, and why the corticosteroid goes in before the thyroid hormone. With both emergencies set side by side."
+  },
+  {
+   "file": "anecdote-city-10-in-the-waiting-room-waiting.html",
+   "series": "anecdote",
+   "colour": "indigo striped",
+   "number": "10",
+   "title": "In the Waiting Room, Waiting",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "Anecdote City",
+   "link_label": "Open",
+   "blurb": "An elderly man walks into a country surgery for a repeat prescription and says, quite calmly, that he is ready to go. Years later the same question arrives every day in intensive care, wearing worse words. On Not For Resuscitation, DNR, DNAR and four other phrases for one decision — and the case for saying Allow Natural Death instead. With what the evidence actually shows, which is less than the idea deserves."
   }
  ],
  "latest": [
+  {
+   "file": "anecdote-city-10-in-the-waiting-room-waiting.html",
+   "colour": "indigo striped",
+   "label": "Anecdote City · In the Waiting Room, Waiting"
+  },
+  {
+   "file": "registrars-06-thyroid-emergencies.html",
+   "colour": "heather striped",
+   "label": "Your Presentations · Thyroid emergencies"
+  },
+  {
+   "file": "registrars-05-aneurysmal-subarachnoid-haemorrhage.html",
+   "colour": "heather striped",
+   "label": "Your Presentations · Aneurysmal subarachnoid haemorrhage"
+  },
   {
    "file": "anecdote-city-09-a-brief-grasp-at-time.html",
    "colour": "indigo striped",
@@ -2062,21 +2119,6 @@
    "file": "exam-acrrm-stamps-01-eight-scenarios-and-a-town.html",
    "colour": "juniper",
    "label": "ACRRM StAMPS · Eight scenarios and a town"
-  },
-  {
-   "file": "public-05-late-middle-age.html",
-   "colour": "ocean",
-   "label": "For the general public · The age it dawns on you"
-  },
-  {
-   "file": "drugstore-05-heparin.html",
-   "colour": "mulberry",
-   "label": "Drugstore 5 · Heparin"
-  },
-  {
-   "file": "anecdote-city-08-wandering-river.html",
-   "colour": "indigo striped",
-   "label": "Anecdote City · Wandering River"
   }
  ],
  "topten": [
