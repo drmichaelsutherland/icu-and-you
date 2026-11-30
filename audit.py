@@ -12,6 +12,7 @@ than a memory test.
 """
 
 import hashlib
+import itertools
 import json
 import html
 import re
@@ -606,6 +607,79 @@ def main():
             f'prose_baseline.json:  "{h}": {{"note": "...", '
             f'"opening": "{" ".join(t.split()[:9])}…"}}\n'
             f"             “{t[:120]}…”")
+
+    # ---- a sources block inherited from the page this one was built from --
+    # November 2026, and the reason for this one: the sources block has now
+    # survived a template build three times. Heparin went up carrying
+    # pantoprazole's sources — Protonix, clopidogrel, COGENT — and public-05
+    # carried public-04's blood pressure and SCAD. Every time, the guard I
+    # wrote searched the block for the name of the new subject and found
+    # nothing wrong, because a stale block does not mention the new subject;
+    # that is what makes it stale. A guard that looks for the spelling I
+    # expect is not a guard.
+    #
+    # The inherited-prose check above cannot see these either. It matches
+    # blocks word for word, and a half-edited sources line — two entries
+    # changed, three left behind — is not a word-for-word match with
+    # anything. So two checks here, aimed at the two ways it goes wrong.
+    #
+    # First: a drug profile whose sources name a drug that belongs to a
+    # different profile, where this page's own prose never mentions it. The
+    # manifest's "drugs" and "also" fields are the vocabulary, so this only
+    # sees names the manifest knows — a brand it has never been told about
+    # (Protonix, say) still gets through. The second check is the net for
+    # that.
+    srcs = {}
+    for f in content:
+        s = (HERE / f).read_text(encoding="utf-8")
+        mm = re.search(r'<span class="srcs">(.*?)</span>', s, re.S)
+        if not mm:
+            continue
+        blk = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", mm.group(1))).strip()
+        body = re.sub(r"<[^>]+>", " ", s[:mm.start()] + s[mm.end():])
+        srcs[f] = (blk, body)
+
+    owner = {}
+    for pg in m["pages"]:
+        if pg["series"] == "drugstore":
+            for d in (pg.get("drugs") or []) + (pg.get("also") or []):
+                owner.setdefault(d.lower(), (pg["file"], d))
+    for f, (blk, body) in sorted(srcs.items()):
+        for d, (own, shown) in sorted(owner.items()):
+            if own == f:
+                continue
+            w = r"\b" + re.escape(d) + r"\b"
+            if re.search(w, blk, re.I) and not re.search(w, body, re.I):
+                problems.append(
+                    f"inherited sources: {f} credits \"{shown}\", which belongs to "
+                    f"{own} and is never mentioned on this page — the sources "
+                    f"block looks like it came over with the template")
+
+    # Second, and the general case: two pages whose sources blocks are mostly
+    # the same words. Deliberate parallels exist — the anecdotes share a
+    # set-down-from-memory line with only the footnote clause differing — so
+    # this is suppressed the same way inherited prose is, by the hash of what
+    # the two blocks have in common. If the blocks are later rewritten the
+    # hash moves and the pair speaks up again, which is the behaviour wanted.
+    def stoks(b):
+        return {w.lower() for w in re.findall(r"[A-Za-z][A-Za-z0-9-]{3,}", b)}
+
+    for a, b in itertools.combinations(sorted(srcs), 2):
+        ta, tb = stoks(srcs[a][0]), stoks(srcs[b][0])
+        if len(ta) < 6 or len(tb) < 6:
+            continue
+        shared = ta & tb
+        if len(shared) / min(len(ta), len(tb)) < 0.70:
+            continue
+        h = hashlib.sha1(" ".join(sorted(shared)).encode()).hexdigest()[:16]
+        if h in baseline:
+            continue
+        problems.append(
+            f"inherited sources: {a} and {b} have sources blocks built from "
+            f"mostly the same words — if one was built from the other and not "
+            f"rewritten, fix the page; if the overlap is deliberate, add to "
+            f'prose_baseline.json:  "{h}": {{"note": "shared sources line, '
+            f'{a} and {b}"}}')
 
     # ---- a page's script must agree with the page's own markup ----------
     # October 2026, and this one would have shipped. Mnemonic 58 was built
