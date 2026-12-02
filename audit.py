@@ -531,6 +531,71 @@ def main():
         notes.append(f'class "{cls}" is used but never styled, on {len(fs)} '
                      f"page{'s' if len(fs) > 1 else ''}: {shown}")
 
+    # ---- a rule that cannot match the element it was written for ----------
+    # December 2026. The internal jugular sequence was marked up as
+    # <ol class="pts"> and the stylesheet only ever defined ul.pts. The class
+    # was not dead -- .pts exists -- so the never-styled check above was
+    # satisfied, and the rule still matched nothing. The list lost its
+    # two-column flex layout, <b>Position</b><span>Supine...</span> collapsed
+    # into inline text, and the page read "PositionSupine" for seven weeks
+    # until a reader's eye caught it. That afternoon I did it again on the
+    # anecdote page with class="ast" and no rule at all.
+    #
+    # The check above compares names and cannot see this: the name is fine and
+    # only the element qualifier is wrong. So compare the element too. For each
+    # tag that carries a class, ask whether any occurrence of that class in the
+    # page's own stylesheets could actually match THIS tag. An occurrence can,
+    # if it is unqualified (.pts, or #fig .pts, or .a.pts) or if it is
+    # qualified by this same tag (ol.pts). If every occurrence names some other
+    # element, the rule is unreachable and the markup is silently unstyled.
+    TAGCLASS = re.compile(r"<([a-zA-Z][\w-]*)\b[^>]*?\sclass=\"([^\"]*)\"")
+    HTMLTAG = {"a","b","i","p","em","strong","span","div","ul","ol","li","dl","dt","dd",
+               "h1","h2","h3","h4","h5","h6","table","thead","tbody","tr","th","td",
+               "section","article","aside","header","footer","nav","figure","figcaption",
+               "img","svg","text","g","rect","circle","path","line","sup","sub","cite",
+               "blockquote","pre","code","input","button","label","select","option",
+               "caption","small","hr","br","main","form","textarea","time","mark"}
+
+    def reachable(css, tag, cls):
+        """Can any occurrence of .cls in css match an element of this tag?"""
+        for m in re.finditer(r"\." + re.escape(cls) + r"(?![\w-])", css):
+            j = m.start()
+            k = j
+            while k > 0 and (css[k - 1].isalnum() or css[k - 1] in "_-"):
+                k -= 1
+            if k == j:
+                return True                      # nothing before the dot
+            ident = css[k:j]
+            if k > 0 and css[k - 1] in ".#":
+                return True                      # .a.cls or #id.cls
+            if ident.lower() not in HTMLTAG:
+                return True                      # not an element qualifier
+            if ident.lower() == tag:
+                return True                      # ol.pts on an <ol>
+        return False
+
+    for f in content:
+        s = (HERE / f).read_text(encoding="utf-8")
+        css = "\n".join(re.findall(r"<style[^>]*>(.*?)</style>", s, re.S))
+        if not css:
+            continue
+        markup = re.sub(r"<style[^>]*>.*?</style>", "", s, flags=re.S)
+        seen = set()
+        for tag, attr in TAGCLASS.findall(markup):
+            tag = tag.lower()
+            for cls in attr.split():
+                if (tag, cls) in seen:
+                    continue
+                seen.add((tag, cls))
+                if not re.search(r"\." + re.escape(cls) + r"(?![\w-])", css):
+                    continue                     # the check above owns this one
+                if not reachable(css, tag, cls):
+                    problems.append(
+                        "%s: <%s class=\"%s\"> cannot be matched by any rule on "
+                        "this page -- .%s is only ever written against a "
+                        "different element, so the markup renders unstyled"
+                        % (f, tag, cls, cls))
+
     # ---- prose inherited from the page a new page was built from ----------
     # October 2026, and the reason this check exists: Mind Map 36 went out
     # with Mind Map 35's entire opening — lede and two paragraphs, word for

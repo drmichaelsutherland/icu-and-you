@@ -176,6 +176,10 @@
   .endnote .reads p{margin:0 0 10px;font-size:14.5px}
   .endnote .reads p:last-child{margin:0}
   .endnote cite{font-style:italic}
+  .fig{margin:22px 0;padding:0}
+  .fig svg{display:block;width:100%;height:auto;border:1px solid var(--rule);
+    border-radius:3px;background:var(--paper)}
+  .fig figcaption{margin:9px 2px 0;font:italic 400 14px/1.6 var(--book);color:var(--muted)}
   .askbox{margin:28px 0 0;padding:20px 24px;background:var(--lamptint);
     border-left:3px solid var(--lamp)}
   .askbox .lab{display:block;margin:0 0 10px;font:400 11px var(--type);
@@ -262,6 +266,90 @@
         of the game for the captain and the vice-captain, nine months for Bancroft.
         Australia&rsquo;s prime minister called it a shocking disappointment and telephoned the
         chairman of the board.</p>
+
+      <figure class="fig">
+      <svg id="ballfig" viewBox="0 0 470 330"
+           role="img" aria-labelledby="bt bd">
+        <title id="bt">Why scuffing one side of a cricket ball makes it swing</title>
+        <desc id="bd">A cricket ball seen side-on, with the stitched seam running across it and dividing it
+          into two halves. The upper half is polished and shiny; the lower half is scuffed and rough. Air
+          flowing past the shiny half stays smooth and lets go of the surface early. Air flowing past the
+          rough half is churned up, clings to the surface much further round, and lets go late. The
+          pressure is lower on the rough side, so the ball is pulled that way.</desc>
+        <defs>
+          <style>
+            #ballfig .air{fill:none;stroke:#6E6354;stroke-width:1.6}
+            #ballfig .airr{fill:none;stroke:#B0601E;stroke-width:1.9}
+            #ballfig .swing{fill:none;stroke:#B0601E;stroke-width:3.2}
+            #ballfig .capi{font:italic 400 15px 'Hoefler Text',Baskerville,Georgia,serif;fill:#6E6354}
+            #ballfig .big{font:400 14px 'American Typewriter','Courier New',monospace;letter-spacing:.13em;
+              fill:#B0601E}
+            #ballfig .onball{font:400 14px 'American Typewriter','Courier New',monospace;letter-spacing:.2em;
+              fill:#F6EADA;paint-order:stroke;stroke:#5A2C0A;stroke-width:3;stroke-linejoin:round}
+            #ballfig .ho{paint-order:stroke;stroke:#FBF6EA;stroke-width:5;stroke-linejoin:round}
+          </style>
+          <clipPath id="bc"><circle cx="150" cy="150" r="72"/></clipPath>
+          <pattern id="scuff" width="7" height="7" patternUnits="userSpaceOnUse">
+            <rect width="7" height="7" fill="#90501A"/>
+            <circle cx="1.6" cy="1.6" r="1.15" fill="#5A2C0A"/>
+            <circle cx="5.2" cy="4.4" r="1" fill="#6B370F"/>
+          </pattern>
+          <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5"
+                  orient="auto-start-reverse">
+            <path d="M0 0 L10 5 L0 10 z" fill="#B0601E"/>
+          </marker>
+        </defs>
+
+        <rect width="470" height="330" fill="#FBF6EA"/>
+
+        <!-- the ball: the seam divides it, one half polished and one half scuffed -->
+        <circle cx="150" cy="150" r="72" fill="#B0601E"/>
+        <g clip-path="url(#bc)">
+          <rect x="60" y="150" width="190" height="115" fill="url(#scuff)"
+                transform="rotate(-15 150 150)"/>
+          <g transform="rotate(-15 150 150)">
+            <line x1="70" y1="150" x2="230" y2="150" stroke="#3A2A1C" stroke-width="3.4"/>
+            <g stroke="#F3E6D2" stroke-width="1.9" stroke-linecap="round">
+              <path d="M84 144v-7M100 143v-7M116 142v-7M132 142v-7M148 142v-7M164 142v-7M180 143v-7M196 144v-7"/>
+              <path d="M84 156v7M100 157v7M116 158v7M132 158v7M148 158v7M164 158v7M180 157v7M196 156v7"/>
+            </g>
+          </g>
+        </g>
+        <ellipse cx="108" cy="106" rx="24" ry="13" fill="#FFF" opacity=".30"
+                 transform="rotate(-32 108 106)"/>
+        <ellipse cx="101" cy="100" rx="11" ry="5.5" fill="#FFF" opacity=".34"
+                 transform="rotate(-32 101 100)"/>
+        <circle cx="150" cy="150" r="72" fill="none" stroke="#241E16" stroke-width="1.8"/>
+
+        <!-- air over the shiny half: smooth, and it lets go early -->
+        <path class="air" d="M6 98 C40 96 66 98 82.8 103"/>
+        <path class="air" d="M82.8 103 A82 82 0 0 1 202.7 87.2"/>
+        <path class="air" d="M202.7 87.2 C248 78 330 68 458 62"/>
+        <circle cx="202.7" cy="87.2" r="4.6" fill="#FBF6EA" stroke="#6E6354" stroke-width="1.7"/>
+
+        <!-- air over the scuffed half: churned up, clings on, lets go late -->
+        <path class="airr" d="M6 202 C40 204 66 202 82.8 197"/>
+        <path class="airr" d="M82.8 197 A82 82 0 0 0 222.4 188.5"/>
+        <path class="airr" d="M222.4 188.5 C262 198 340 206 458 210"/>
+        <circle cx="222.4" cy="188.5" r="4.6" fill="#FBF6EA" stroke="#B0601E" stroke-width="1.9"/>
+
+        <!-- which way it goes -->
+        <line class="swing" x1="150" y1="240" x2="150" y2="302" marker-end="url(#ah)"/>
+        <text class="big ho" x="168" y="288">the ball goes this way</text>
+
+        <!-- the two halves name themselves -->
+        <text class="onball" x="152" y="124" text-anchor="middle">SHINY</text>
+        <text class="onball" x="152" y="190" text-anchor="middle">ROUGH</text>
+
+        <text class="capi ho" x="238" y="52">lets go early</text>
+        <text class="capi ho" x="252" y="246">clings on, lets go late</text>
+      </svg>
+        <figcaption>The ball is pulled towards the side where the air lets go last, because the
+          pressure there is lower. Which is the entire point of polishing one half and roughing up the
+          other. On an old ball at real pace the effect inverts and it swings the other way instead
+          &mdash; that is reverse swing, and getting an old ball to do it is the usual reason anybody
+          interferes with one.</figcaption>
+      </figure>
 
       <p><b>A note on timing.</b> This piece was written before the whole thing came back to life.
         Usman Khawaja&rsquo;s autobiography, <cite>Sabr</cite>, was published this year, and chapter 17
