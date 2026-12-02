@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICU AND YOU &middot; Anecdote City No. 12 &mdash; First Timer</title>
+<meta name="description" content="Anecdote City 12: a fifth-year medical student on rotation in Darwin, a labour suite full of midwives who have seen everything, and a young woman the same age as him with no notes and no history. On a first delivery, a repair taken out and re-done over half a mole, and a cut that was routine then and is not routine now.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1B2A33">
+<meta property="og:site_name" content="ICU AND YOU">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ICU AND YOU &middot; Anecdote City No. 12 &mdash; First Timer">
+<meta property="og:description" content="A first delivery in Darwin, a formidable flock of midwives, and a repair taken out and re-done because half a mole would not line up.">
+<meta property="og:image" content="https://icuandyou.com/share-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  /* ANECDOTE CITY runs on its own stationery. Warm kraft rather than the
+     site's cool paper, a bookish Baskerville rather than Iowan Old Style,
+     and typewriter furniture — so that a story is visibly not a guideline
+     before a word of it has been read. */
+  :root{
+    --kraft:#DED3B8; --paper:#FBF6EA; --ink:#241E16; --muted:#6E6354; --rule:#E0D4BC;
+    --indigo:#1B3350; --indigotint:#EDEFF3; --deep:#0F1F33;
+    --lamp:#B0601E; --lamptint:#F8EFE3;
+    --book:'Hoefler Text',Baskerville,'Libre Baskerville',Constantia,'Times New Roman',Georgia,serif;
+    --type:'American Typewriter','Courier New',Courier,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--kraft);color:var(--ink);
+    font:400 18px/1.7 var(--book);-webkit-text-size-adjust:100%;}
+  .sheet{max-width:720px;margin:0 auto;background:var(--paper);
+    box-shadow:0 1px 40px rgba(36,30,22,.16);}
+
+  .flag{display:flex;height:6px}
+  .flag i{display:block}
+  .flag i:nth-child(1){flex:3;background:var(--deep)}
+  .flag i:nth-child(2){flex:1;background:var(--lamp)}
+  .flag i:nth-child(3){flex:3;background:var(--indigo)}
+
+  header.top{padding:44px 44px 30px;border-bottom:2px solid var(--indigo)}
+  .eyebrow a.serlink,.eyebrow a.mast{color:inherit;text-decoration:none;
+    border-bottom:1px solid transparent}
+  .eyebrow a.serlink:hover,.eyebrow a.mast:hover{border-bottom-color:currentColor}
+  .toptopic,.topseries,.tophome{display:inline-block;margin:0 0 16px;padding:7px 15px;
+    border-radius:3px;border:1px solid currentColor;opacity:.58;text-decoration:none;color:inherit;
+    font:400 11px var(--type);letter-spacing:.11em;text-transform:uppercase;
+    transition:opacity .12s ease}
+  .topseries,.toptopic{margin-left:8px}
+  .toptopic:hover,.topseries:hover,.tophome:hover{opacity:1}
+  .eyebrow{font:400 11.5px/1 var(--type);letter-spacing:.2em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 18px}
+
+  .addr{display:inline-block;margin:0 0 16px;padding:7px 14px;background:var(--indigo);
+    color:var(--paper);font:400 12px var(--type);letter-spacing:.17em;text-transform:uppercase}
+  h1{font:400 40px/1.1 var(--type);margin:0 0 14px;letter-spacing:-.018em}
+  .kicker{color:var(--muted);margin:0;font-size:17.5px;font-style:italic}
+
+  .pad{padding:38px 44px}
+  p{margin:0 0 19px}
+  .lede{font-size:21px;line-height:1.55;margin:0 0 24px}
+  .lede::first-letter{float:left;font:400 58px/0.82 var(--type);color:var(--indigo);
+    margin:5px 9px 0 0}
+
+  .beat{margin:30px 0;text-align:center;color:var(--indigo);font:400 22px/1 var(--type);
+    letter-spacing:.34em;opacity:.72}
+
+  /* the recurring footer box — what this place is, on every anecdote */
+  .cityline{margin:34px 0 0;padding:22px 26px;background:var(--indigotint);
+    border-top:2px solid var(--indigo)}
+  .cityline .lab{display:block;font:400 11px var(--type);letter-spacing:.17em;
+    text-transform:uppercase;color:var(--deep);margin:0 0 10px}
+  .cityline p{font-size:16px;margin:0 0 12px}
+  .cityline .acts{margin:0 0 11px}
+  .cityline .acts a{display:inline-block;margin:0 14px 0 0;padding:9px 17px;
+    background:var(--indigo);color:var(--paper);text-decoration:none;border-radius:3px;
+    font:400 12px var(--type);letter-spacing:.08em;text-transform:uppercase}
+  .cityline .acts a:hover{background:var(--lamp)}
+  .cityline .fine{font:400 12.5px/1.6 var(--book);font-style:italic;color:var(--muted);margin:0}
+
+  .subline{margin:0 0 14px;padding:0 0 13px;border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 14.5px/1.55 var(--book);max-width:56ch;margin-left:auto;margin-right:auto}
+  .subline a{font-weight:500;border-bottom:1px solid currentColor;
+    text-decoration:none;color:inherit}
+  .firstpub{display:block;margin:0 0 10px;padding-bottom:9px;
+    border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 11.5px var(--type);letter-spacing:.09em;opacity:.7}
+
+  footer{padding:26px 44px 44px;border-top:2px solid var(--indigo);
+    font:400 13px/1.7 var(--type);color:var(--muted);text-align:center}
+  .home{display:inline-block;margin:0 0 14px;padding:8px 18px;border-radius:3px;
+    border:1px solid var(--rule);background:#F3ECDC;color:var(--deep);text-decoration:none;
+    font:400 12px var(--type);letter-spacing:.08em;text-transform:uppercase}
+  .home:hover{background:var(--deep);border-color:var(--deep);color:#FBF6EA}
+  .mine{display:block;margin:12px 0 0;opacity:.78;font-size:.94em}
+  .rights{display:block;max-width:56ch;margin:14px auto 0;padding:12px 0 0;
+    border-top:1px solid rgba(0,0,0,.09);font:400 12.5px/1.6 var(--book);color:var(--muted)}
+  .srcs{display:block;max-width:56ch;margin:4px auto 0;font:400 13.5px/1.6 var(--book);
+    font-style:italic}
+  .srcs a{color:inherit}
+
+  @media (max-width:620px){
+    header.top,.pad,footer{padding-left:20px;padding-right:20px}
+    .cityline{padding:20px}
+    h1{font-size:29px} body{font-size:17px} .lede{font-size:19px}
+    .lede::first-letter{font-size:48px}
+    .cityline .acts a{display:block;margin:0 0 9px;text-align:center}
+  }
+  @media print{ body{background:#fff} .sheet{box-shadow:none;max-width:none} }
+
+/* ---- Anecdote City paper, added November 2026 ---- */
+  .sheet{position:relative;
+    box-shadow:0 2px 26px rgba(15,31,51,.22),0 18px 50px rgba(15,31,51,.10)}
+  /* grain stays in the margins and is gone before the measure, so no texture
+     ever sits under body text */
+  .sheet::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='160' height='160' filter='url(%23n)' opacity='0.45'/></svg>");background-repeat:repeat;
+    opacity:.055;mix-blend-mode:multiply;
+    -webkit-mask-image:linear-gradient(to right,#000 0,rgba(0,0,0,.35) 42px,
+      transparent 96px,transparent calc(100% - 96px),
+      rgba(0,0,0,.35) calc(100% - 42px),#000 100%);
+            mask-image:linear-gradient(to right,#000 0,rgba(0,0,0,.35) 42px,
+      transparent 96px,transparent calc(100% - 96px),
+      rgba(0,0,0,.35) calc(100% - 42px),#000 100%)}
+  /* z-index 5 puts the tear above the flag, so the flag is torn off at both
+     ends rather than printed over the edge */
+  .edge{position:absolute;top:0;bottom:0;width:18px;pointer-events:none;z-index:5}
+  .edge.l{left:0;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='18' height='460' viewBox='0 0 18 460'><defs><linearGradient id='g' x1='0' x2='1'><stop offset='0' stop-color='rgba(36,30,22,0)'/><stop offset='1' stop-color='rgba(36,30,22,0.20)'/></linearGradient></defs><g transform='scale(-1,1) translate(-18,0)'><path d='M 18,0 L 8.0,0 Q 8.0,17.0 9.53,34.0 Q 9.53,37.5 2.07,41.0 Q 2.07,48.0 6.17,55.0 Q 6.17,59.5 5.69,64.0 Q 5.69,73.0 5.71,82.0 Q 5.71,85.5 7.79,89.0 Q 7.79,92.5 8.83,96.0 Q 8.83,101.5 6.5,107.0 Q 6.5,110.5 8.49,114.0 Q 8.49,123.0 8.73,132.0 Q 8.73,141.0 7.22,150.0 Q 7.22,159.0 7.7,168.0 Q 7.7,177.0 11.69,186.0 Q 11.69,199.0 9.08,212.0 Q 9.08,225.0 6.4,238.0 Q 6.4,242.5 8.56,247.0 Q 8.56,256.0 8.18,265.0 Q 8.18,268.5 8.1,272.0 Q 8.1,281.0 8.19,290.0 Q 8.19,293.5 6.87,297.0 Q 6.87,302.5 7.6,308.0 Q 7.6,312.5 7.21,317.0 Q 7.21,334.0 12.49,351.0 Q 12.49,358.0 12.53,365.0 Q 12.53,378.0 9.76,391.0 Q 9.76,395.5 5.75,400.0 Q 5.75,413.0 5.7,426.0 Q 5.7,439.0 5.22,452 Q 5.22,456.0 8.0,460.0 L 18,460 Z' fill='%23DED3B8'/><path d='M 18,0 L 8.0,0 Q 8.0,17.0 9.53,34.0 Q 9.53,37.5 2.07,41.0 Q 2.07,48.0 6.17,55.0 Q 6.17,59.5 5.69,64.0 Q 5.69,73.0 5.71,82.0 Q 5.71,85.5 7.79,89.0 Q 7.79,92.5 8.83,96.0 Q 8.83,101.5 6.5,107.0 Q 6.5,110.5 8.49,114.0 Q 8.49,123.0 8.73,132.0 Q 8.73,141.0 7.22,150.0 Q 7.22,159.0 7.7,168.0 Q 7.7,177.0 11.69,186.0 Q 11.69,199.0 9.08,212.0 Q 9.08,225.0 6.4,238.0 Q 6.4,242.5 8.56,247.0 Q 8.56,256.0 8.18,265.0 Q 8.18,268.5 8.1,272.0 Q 8.1,281.0 8.19,290.0 Q 8.19,293.5 6.87,297.0 Q 6.87,302.5 7.6,308.0 Q 7.6,312.5 7.21,317.0 Q 7.21,334.0 12.49,351.0 Q 12.49,358.0 12.53,365.0 Q 12.53,378.0 9.76,391.0 Q 9.76,395.5 5.75,400.0 Q 5.75,413.0 5.7,426.0 Q 5.7,439.0 5.22,452 Q 5.22,456.0 8.0,460.0 L 18,460 Z' fill='none' stroke='url(%23g)' stroke-width='2.4'/></g></svg>") repeat-y left top}
+  .edge.r{right:0;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='18' height='460' viewBox='0 0 18 460'><defs><linearGradient id='g' x1='0' x2='1'><stop offset='0' stop-color='rgba(36,30,22,0)'/><stop offset='1' stop-color='rgba(36,30,22,0.20)'/></linearGradient></defs><g><path d='M 18,0 L 8.0,0 Q 8.0,7.0 9.37,14.0 Q 9.37,31.0 7.83,48.0 Q 7.83,57.0 8.14,66.0 Q 8.14,73.0 9.09,80.0 Q 9.09,83.5 6.22,87.0 Q 6.22,96.0 8.65,105.0 Q 8.65,108.5 7.34,112.0 Q 7.34,119.0 8.31,126.0 Q 8.31,130.5 9.26,135.0 Q 9.26,138.5 1.67,142.0 Q 1.67,146.5 9.02,151.0 Q 9.02,156.5 9.31,162.0 Q 9.31,171.0 9.1,180.0 Q 9.1,183.5 7.61,187.0 Q 7.61,192.5 8.03,198.0 Q 8.03,215.0 11.13,232.0 Q 11.13,249.0 10.92,266.0 Q 10.92,269.5 6.07,273.0 Q 6.07,276.5 7.3,280.0 Q 7.3,283.5 5.6,287.0 Q 5.6,291.5 5.83,296.0 Q 5.83,303.0 7.35,310.0 Q 7.35,313.5 6.47,317.0 Q 6.47,330.0 6.06,343.0 Q 6.06,348.5 2.44,354.0 Q 2.44,357.5 12.27,361.0 Q 12.27,364.5 3.79,368.0 Q 3.79,372.5 6.43,377.0 Q 6.43,386.0 6.66,395.0 Q 6.66,399.5 7.29,404.0 Q 7.29,411.0 6.54,418.0 Q 6.54,423.5 9.89,429.0 Q 9.89,438.0 10.27,447.0 Q 10.27,453.5 8.0,460.0 L 18,460 Z' fill='%23DED3B8'/><path d='M 18,0 L 8.0,0 Q 8.0,7.0 9.37,14.0 Q 9.37,31.0 7.83,48.0 Q 7.83,57.0 8.14,66.0 Q 8.14,73.0 9.09,80.0 Q 9.09,83.5 6.22,87.0 Q 6.22,96.0 8.65,105.0 Q 8.65,108.5 7.34,112.0 Q 7.34,119.0 8.31,126.0 Q 8.31,130.5 9.26,135.0 Q 9.26,138.5 1.67,142.0 Q 1.67,146.5 9.02,151.0 Q 9.02,156.5 9.31,162.0 Q 9.31,171.0 9.1,180.0 Q 9.1,183.5 7.61,187.0 Q 7.61,192.5 8.03,198.0 Q 8.03,215.0 11.13,232.0 Q 11.13,249.0 10.92,266.0 Q 10.92,269.5 6.07,273.0 Q 6.07,276.5 7.3,280.0 Q 7.3,283.5 5.6,287.0 Q 5.6,291.5 5.83,296.0 Q 5.83,303.0 7.35,310.0 Q 7.35,313.5 6.47,317.0 Q 6.47,330.0 6.06,343.0 Q 6.06,348.5 2.44,354.0 Q 2.44,357.5 12.27,361.0 Q 12.27,364.5 3.79,368.0 Q 3.79,372.5 6.43,377.0 Q 6.43,386.0 6.66,395.0 Q 6.66,399.5 7.29,404.0 Q 7.29,411.0 6.54,418.0 Q 6.54,423.5 9.89,429.0 Q 9.89,438.0 10.27,447.0 Q 10.27,453.5 8.0,460.0 L 18,460 Z' fill='none' stroke='url(%23g)' stroke-width='2.4'/></g></svg>") repeat-y right top}
+  /* the signature sits inside .pad, which already supplies 44px of right
+     padding, so it needs only 2 to line up with the one at the foot of the
+     sheet, which is a direct child and carries its own 46 */
+  .monogram.sign{margin:2px 0 34px;padding:0 2px 0 0}
+  .monogram{margin:0;padding:0 46px 30px 0;text-align:right;
+    font:italic 400 19px/1 var(--book);letter-spacing:.14em;
+    color:var(--muted);opacity:.42}
+
+/* ---- the footnote, No. 3 onwards. It sits below the signature so that the
+   story ends where he signed it, and is set small, grey and left so it reads
+   as apparatus rather than as a last paragraph. ---- */
+  .coda{margin:4px 0 0;padding:19px 0 0;border-top:1px solid rgba(0,0,0,.13)}
+  .coda .lab{display:block;margin:0 0 10px;font:400 10.5px var(--type);
+    letter-spacing:.17em;text-transform:uppercase;color:var(--muted);opacity:.85}
+  .coda p{margin:0 0 10px;font:400 13.5px/1.68 var(--book);color:var(--muted)}
+  .coda p:last-child{margin:0}
+  .coda a{color:inherit;border-bottom:1px solid rgba(0,0,0,.22);text-decoration:none}
+  .coda a:hover{border-bottom-color:currentColor}
+  .coda .cite{font-size:12.5px;font-style:italic;opacity:.9}
+
+/* ---- the reader challenge, No. 5 onwards. It wears the warm accent so the
+   foot of the page steps apparatus (plain rule), question (lamp), then the
+   standing furniture (indigo). Everything here is this stationery's own;
+   nothing is borrowed from another series. ---- */
+  .support{margin:30px 0 0;padding:14px 0 0 17px;border-left:2px solid rgba(0,0,0,.16)}
+  .support .lab{display:block;margin:0 0 8px;font:400 10.5px var(--type);
+    letter-spacing:.17em;text-transform:uppercase;color:var(--muted);opacity:.85}
+  .support p{margin:0;font:400 13.5px/1.7 var(--book);color:var(--muted)}
+  .support b{font-weight:600;color:var(--ink)}
+  .endnote{margin:36px 0 0;padding:20px 0 0;border-top:1px solid var(--rule)}
+  .endnote .lab{display:block;margin:0 0 12px;font:400 11px var(--type);
+    letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .endnote p{margin:0 0 12px;font:400 15px/1.72 var(--book);color:var(--muted)}
+  .endnote .reads{margin:16px 0 0;padding:16px 18px;background:var(--indigotint);
+    border-radius:3px}
+  .endnote .reads .lab{margin:0 0 10px}
+  .endnote .reads p{margin:0 0 10px;font-size:14.5px}
+  .endnote .reads p:last-child{margin:0}
+  .endnote cite{font-style:italic}
+  .fig{margin:22px 0;padding:0}
+  .fig svg{display:block;width:100%;height:auto;border:1px solid var(--rule);
+    border-radius:3px;background:var(--paper)}
+  .fig figcaption{margin:9px 2px 0;font:italic 400 14px/1.6 var(--book);color:var(--muted)}
+  .askbox{margin:28px 0 0;padding:20px 24px;background:var(--lamptint);
+    border-left:3px solid var(--lamp)}
+  .askbox .lab{display:block;margin:0 0 10px;font:400 11px var(--type);
+    letter-spacing:.17em;text-transform:uppercase;color:var(--lamp)}
+  .askbox .q{margin:0 0 11px;font:400 19px/1.45 var(--book);color:var(--ink)}
+  .askbox p{margin:0 0 12px;font:400 15.5px/1.68 var(--book);color:var(--muted)}
+  .askbox .acts{margin:0 0 11px}
+  .askbox .acts a{display:inline-block;padding:9px 17px;background:var(--lamp);
+    color:var(--paper);text-decoration:none;border-radius:3px;
+    font:400 12px var(--type);letter-spacing:.08em;text-transform:uppercase}
+  .askbox .acts a:hover{background:var(--indigo)}
+  .askbox .fine{margin:0;font:400 12.5px/1.6 var(--book);font-style:italic}
+  .askbox .fine a{color:inherit}
+  @media (max-width:620px){
+    .edge{width:12px}
+    .monogram{padding-right:34px;font-size:17px}
+  }
+</style>
+</head>
+<body>
+<div class="sheet"><span class="edge l" aria-hidden="true"></span><span class="edge r" aria-hidden="true"></span>
+  <div class="flag"><i></i><i></i><i></i></div>
+
+  <header class="top">
+    <a class="tophome" href="./">&larr;&nbsp; Home</a>
+    <a class="topseries" href="./?s=anecdote">All of Anecdote City</a>
+    <a class="toptopic" href="./?t=standing" title="Everything in Any time">All on this topic</a>
+    <p class="eyebrow"><a class="mast" href="./">ICU and You</a> &nbsp;&#183;&nbsp; <a class="serlink" href="./?s=anecdote">Anecdote City</a></p>
+    <span class="addr">No. 12</span>
+    <h1>First Timer</h1>
+    <p class="kicker">A first delivery, a formidable flock of midwives, and nearly a world record</p>
+  </header>
+
+  <div class="pad">
+    <p class="lede">I was in Darwin. A fifth-year medical student, still very much in the mode of
+      &ldquo;I&rsquo;m only a student&rdquo; before I answered any question or suggestion. I was on
+      rotation from Adelaide for a few weeks, and pretty much a fish out of water.</p>
+
+    <p>I was what we called at the time &ldquo;an ectopic&rdquo;. Which is to say nestled
+      uncomfortably in the wrong time and space.</p>
+
+    <p>The air hung hot and tense, and wet and sticky. Darwin is an acquired taste for southerners,
+      and I was as much a southerner as you can get.</p>
+
+    <p>I was hoping for a gentle clinical introduction. Which is why my heart went very fast, very
+      quickly when I was ushered into the labour suite. A young woman, who had just arrived as a
+      &ldquo;boat person&rdquo; from Vietnam, was about to have a baby.</p>
+
+    <p>I stood at the back of the room, mentally donning a cloak of invisibility.</p>
+
+    <p>That didn&rsquo;t work out too well when the chief midwife asked: &ldquo;How many deliveries
+      have you done, young fellow?&rdquo;</p>
+
+    <p>After a pregnant pause, I replied, &ldquo;In fact, none,&rdquo; adding for good measure,
+      &ldquo;I&rsquo;m only a medical student.&rdquo;</p>
+
+    <p>She smiled slightly before turning to her fellow midwives and saying, &ldquo;Ladies, we have a
+      first timer.&rdquo;</p>
+
+    <p>There was a kind of hush around the room before they all started smiling, and one of them, a
+      big lady with hips like battleships, approached me, pinched my chin, and said: &ldquo;Oh good, a
+      virgin.&rdquo;</p>
+
+    <p>The midwife group seemed like a formidable flock of feisty <em>sage-femmes</em>. And then there
+      was me.</p>
+
+    <p>The patient, the same age as me, looked no less frightened, and also no more frightened, than
+      me.</p>
+
+    <p>I asked for the clinical notes and the history.</p>
+
+    <p>&ldquo;That&rsquo;s easy,&rdquo; said Battleships, &ldquo;there are no files.&rdquo;</p>
+
+    <p>&ldquo;Come on, don&rsquo;t worry,&rdquo; said Chief, &ldquo;we&rsquo;ll take you through
+      everything.&rdquo;</p>
+
+    <p>And so they did. There was the assessment, the abdominal palpation, the vaginal examination,
+      the contraction counting.</p>
+
+    <p>It was only a couple of hours before we came to the key moment. At full dilatation of the
+      cervix, the time had come for the delivery.</p>
+
+    <p>The noise in the room suddenly became loud and bizarre, as though the hinges had come unhinged.
+      And I am not talking about the patient, whose cries were considerable. I am talking about the
+      flock of midwives, with their &ldquo;push push push&rdquo; and their &ldquo;pant pant
+      pant&rdquo;. It reminded me of a football crowd.</p>
+
+    <p>Finally the head arrived, and the delivery happened. Chief helped me make the opening a bit
+      wider with an episiotomy cut, something I know is necessary, but still feel is a bit unkind.
+      Darwin doesn&rsquo;t have an autumn, but when the baby fell into my hands, they were shaking
+      like leaves.</p>
+
+    <p>A perfect new life arrived that night. It was a girl. I was the one who touched her first.</p>
+
+    <p>I managed clumsily to deal with the cord and placenta before I was able to stop my puffing and
+      panting and take a normal breath.</p>
+
+    <p>My task then was to repair the episiotomy.</p>
+
+    <p>I set the patient up in the unflattering position for the repair and got to work. Local
+      anaesthetic, repair in layers, deal with any bleeding. I had read it up beforehand and wanted to
+      be sure that everything was done precisely.</p>
+
+    <p>At one point, a mole the cut had divided was not quite lining up with its other half. I took
+      the stitch out again and re-did it.</p>
+
+    <p>&ldquo;Are we there yet?&rdquo; asked Battleships, with a small frown on her bushy brow.</p>
+
+    <p>&ldquo;Nearly,&rdquo; I replied.</p>
+
+    <p>&ldquo;Yeah, nearly a world record,&rdquo; she said, as I put the final stitch in.</p>
+
+    <p>This new young mother, like me a first-timer, smiled gently at me and said something in
+      Vietnamese. I answered, &ldquo;Yes, it is all OK.&rdquo; She replied simply,
+      &ldquo;OK.&rdquo;</p>
+
+    <p>I took a moment to review my work. Many would not regard the perineum as the most beautiful
+      thing in nature, but I swear, to me the result here was a masterpiece. It looked absolutely
+      perfect. And basically, no one would ever know.</p>
+
+    <p>Looking back, with that sort of involuntary attention to detail, Intensive Care was probably
+      always where I was headed.</p>
+
+    <p class="monogram sign">mjs</p>
+
+    <div class="endnote">
+      <span class="lab">A note on the cut</span>
+
+      <p><b>What was standard then.</b> When this happened, an episiotomy for a first baby was close
+        to routine in a great many units. The reasoning was tidy and it sounded right: a clean
+        surgical incision, made in a controlled way at a moment of your choosing, must surely be
+        better than an unpredictable tear, and it would spare the pelvic floor besides. It was taught
+        that way with confidence, and I learnt it that way.</p>
+
+      <p><b>What is standard now.</b> It is not taught that way any more. The Cochrane review of
+        selective versus routine episiotomy &mdash; twelve trials, 6,177 women &mdash; found that
+        cutting only where there is a reason to cut <em>reduced</em> severe perineal trauma by around
+        thirty per cent, with no clear harm to mother or baby. Note what that does and does not say.
+        The episiotomy has not been abolished; there are still sound reasons to make one, and Chief
+        had hers that night. What has gone is the assumption that it should be the default.</p>
+
+      <p><b>Why this is the part worth keeping.</b> I did not change my mind about episiotomy. The
+        ground moved under me, mid-career, while I was standing on it &mdash; as it has since done
+        with steroids, with tidal volumes, with transfusion thresholds, with how much fluid to give
+        and how fast, and with a long list of other things I was taught as settled. A paradigm can
+        turn over completely, sometimes twice, inside one working life. The uncomfortable part is not
+        that we were wrong. It is that at the time it felt exactly like being right, and there is no
+        reason to suppose that feeling is any more reliable today.</p>
+    </div>
+
+    <div class="askbox">
+      <span class="lab">Challenge for you</span>
+      <p class="q">What was your first experience of childbirth?</p>
+      <p>Not necessarily as a student, and not necessarily as a clinician at all. It might have been
+        your own child. It might have been a sister, a friend, a stranger, or a long night on a ward
+        where you turned out to be the most junior person in the room and nobody had mentioned it.</p>
+      <p>Mine was a room in which everybody was a first-timer except the midwives, who had seen all of
+        it before and were therefore free to be funny about it.</p>
+      <p>What was yours? What do you still remember, and what did you not understand at the time that
+        you understand now?</p>
+      <p>I am interested in your stories. Anonymously is fine.</p>
+      <p class="acts"><a href="mailto:icuandyou@icloud.com?subject=Anecdote%20City%2012%20-%20first%20timer&body=My%20first%20experience%20of%20childbirth%3A%0D%0A%0D%0A%0D%0AWhat%20I%20still%20remember%20about%20it%3A%0D%0A%0D%0A%0D%0AWhat%20I%20did%20not%20understand%20at%20the%20time%20and%20do%20now%3A%0D%0A%0D%0A%0D%0AName%20%28optional%20%E2%80%94%20anonymous%20is%20fine%29%3A%0D%0A%0D%0A---%0D%0A%0D%0AThinking%20about%20this%20ICU%20AND%20YOU%20post%20overall%20%E2%80%94%20was%20it%20useful%20to%20you%2C%20or%20would%20it%20be%20useful%20to%20others%3F%0D%0A">Tell me yours</a></p>
+      <p class="fine">The button opens a reply straight to me. If your device blocks it, write to
+        <a href="mailto:icuandyou@icloud.com">icuandyou@icloud.com</a> instead.</p>
+    </div>
+    <div class="cityline">
+      <span class="lab">Anecdote City</span>
+      <p>Short pieces from a working life &mdash; more than a hundred of them, going up
+        here a few at a time. Most come out of intensive care; some have nothing to do with
+        medicine at all. They happened. Nobody in them is identifiable. And there is room for
+        yours, whoever you are, whatever you do and wherever you do it.</p>
+      <p class="acts"><a href="anecdote-city-00-welcome.html">What this is</a><a href="mailto:icuandyou@icloud.com?subject=Anecdote%20City%20-%20one%20from%20me&body=The%20story%3A%0D%0A%0D%0A%0D%0A%0D%0AAnything%20that%20needs%20changing%20to%20keep%20people%20unidentifiable%3A%0D%0A%0D%0A%0D%0AHow%20you%20would%20like%20to%20be%20credited%3A%0D%0A%0D%0A%0D%0A---%0D%0A%0D%0AName%3A%0D%0A%0D%0A---%0D%0A%0D%0AThinking%20about%20this%20ICU%20AND%20YOU%20post%20overall%20%E2%80%94%20was%20it%20useful%20to%20you%2C%20or%20would%20it%20be%20useful%20to%20others%3F%0D%0A">Send me one of yours</a></p>
+      <p class="fine">How you are credited is entirely your call &mdash; by name, by initials, or not at all &mdash; whether you write the piece or I do, and whether I quote you or simply say who sent something in; nothing of yours goes up with your name on it unless you have said yes. And the story stays yours: sending it gives me permission to publish it here, with the credit you choose. If it were ever to appear anywhere else &mdash; a collection, or print &mdash; I would come back and ask you separately first.</p>
+    </div>
+  </div>
+
+  <footer>
+    <span class="firstpub">First published December 2026</span>
+    <p class="subline">Two emails a week &mdash; the Friday newsletter for all subscribers, and, for clinical subscribers,
+      the mind map and puzzles the moment they go up on Tuesday. Occasional announcements of new
+      features as they arrive. What went up and why it mattered, the best of your replies, and
+      original feature stories, news and views. <a href="https://joinlist.com/f/5adad2d6">Come and join us</a>.</p>
+    <a class="home" href="./">&larr; &nbsp;All of ICU AND YOU</a><br>
+    ICU AND YOU &nbsp;&#183;&nbsp; Anecdote City No. 12<br>
+    <span class="srcs">The evidence on the cut is Hong Jiang, Xu Qian, Guillermo Carroli and Paul
+      Garner, <cite>Selective versus routine use of episiotomy for vaginal birth</cite>,
+      <cite>Cochrane Database of Systematic Reviews</cite> 2017, Issue 2, CD000081. The labour suite
+      is mine. Nobody in it is identifiable, and the mother&rsquo;s name was never written down
+      anywhere I could have read it.</span>
+
+    <span class="rights">&copy; Michael Sutherland. The stories in Anecdote City are original work and sit <em>outside</em> the site&rsquo;s Creative Commons licence, which covers everything else here. Republication is welcome with permission &mdash; write to me, and the answer is usually yes.</span>
+    <span class="mine">Michael Sutherland</span>
+  </footer>
+
+</div>
+<script data-goatcounter="https://icuandyou.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

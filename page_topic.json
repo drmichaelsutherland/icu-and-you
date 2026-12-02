@@ -2120,9 +2120,29 @@
    "badge": "Anecdote City",
    "link_label": "Open",
    "blurb": "Australian cricketers took sandpaper to a cricket ball, were caught on film, and the rest of the world agreed that it would never have done such a thing. On the claim everybody makes about themselves and nobody should believe — with the research showing we judge other people reasonably well and ourselves badly, always in our own favour, because when we predict somebody else we allow for their situation and when we predict ourselves we consult our values instead. Then the question: in a committee reviewing something that went wrong, would you say so out loud?"
+  },
+  {
+   "file": "anecdote-city-12-first-timer.html",
+   "keywords": "baby birth childbirth obstetrics midwife sage-femme perineum suture",
+   "series": "anecdote",
+   "colour": "indigo striped",
+   "number": "12",
+   "title": "First Timer",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "Anecdote City",
+   "link_label": "Open",
+   "blurb": "A fifth-year medical student on rotation from Adelaide, a city that is an acquired taste, and a labour suite containing a formidable flock of midwives who have seen all of it before and are therefore free to be funny about it. A young woman the same age as him, just arrived by boat from Vietnam, with no notes and no history. His first delivery — and then a repair taken out and re-done because the two halves of a mole would not line up. With a note on what the piece quietly records: that a cut which was close to routine when he was taught it is not routine now, and that a paradigm can turn over completely inside a single working life."
   }
  ],
  "latest": [
+  {
+   "file": "anecdote-city-12-first-timer.html",
+   "colour": "indigo striped",
+   "label": "Anecdote City · First Timer"
+  },
   {
    "file": "anecdote-city-11-a-million-years.html",
    "colour": "indigo striped",
@@ -2142,11 +2162,6 @@
    "file": "registrars-06-thyroid-emergencies.html",
    "colour": "heather striped",
    "label": "Your Presentations · Thyroid emergencies"
-  },
-  {
-   "file": "registrars-05-aneurysmal-subarachnoid-haemorrhage.html",
-   "colour": "heather striped",
-   "label": "Your Presentations · Aneurysmal subarachnoid haemorrhage"
   }
  ],
  "topten": [
