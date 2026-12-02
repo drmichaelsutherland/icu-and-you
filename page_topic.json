@@ -2092,9 +2092,28 @@
    "badge": "Anecdote City",
    "link_label": "Open",
    "blurb": "An elderly man walks into a country surgery for a repeat prescription and says, quite calmly, that he is ready to go. Years later the same question arrives every day in intensive care, wearing worse words. On Not For Resuscitation, DNR, DNAR and four other phrases for one decision — and the case for saying Allow Natural Death instead. With what the evidence actually shows, which is less than the idea deserves."
+  },
+  {
+   "file": "procedures-07-femoral-lines.html",
+   "series": "procedures",
+   "colour": "amethyst",
+   "number": "7",
+   "title": "Femoral lines",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "Procedures",
+   "link_label": "Open",
+   "blurb": "The central line that gets put in when things are bad, by whoever is there — and then carries the blame for that rather than for the site. The sequence, the manoeuvres that actually enlarge the vein (head-down tilt is not one of them), and what the evidence against the groin really says: no difference in infection against the jugular in the largest randomised trial, a real and consistent excess of thrombosis, and the fewest mechanical complications of any site. Plus the one centimetre that separates a compressible puncture from a retroperitoneal bleed nobody sees coming."
   }
  ],
  "latest": [
+  {
+   "file": "procedures-07-femoral-lines.html",
+   "colour": "amethyst",
+   "label": "Procedures · Femoral lines"
+  },
   {
    "file": "anecdote-city-10-in-the-waiting-room-waiting.html",
    "colour": "indigo striped",
@@ -2114,11 +2133,6 @@
    "file": "anecdote-city-09-a-brief-grasp-at-time.html",
    "colour": "indigo striped",
    "label": "Anecdote City · A Brief Grasp at Time"
-  },
-  {
-   "file": "exam-acrrm-stamps-01-eight-scenarios-and-a-town.html",
-   "colour": "juniper",
-   "label": "ACRRM StAMPS · Eight scenarios and a town"
   }
  ],
  "topten": [

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICU AND YOU &middot; Procedures 7 &mdash; Femoral lines</title>
+<meta name="description" content="Procedures 7: femoral central venous lines. The sequence, the anatomy that decides where the needle goes, and the evidence behind the site everybody apologises for &mdash; what the infection reputation is actually built on, where the real cost sits, and the one complication that kills quietly.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1B2A33">
+<meta property="og:site_name" content="ICU AND YOU">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ICU AND YOU &middot; Procedures 7 &mdash; Femoral lines">
+<meta property="og:description" content="The site everybody apologises for, and what the evidence actually says about it.">
+<meta property="og:image" content="https://icuandyou.com/share-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --paper:#FBF9FC; --ink:#241F2B; --muted:#6B6377; --rule:#DFD6E6;
+    --amethyst:#7A4FA3; --amethysttint:#F1EBF7;
+    --rust:#A8442A; --rusttint:#F9EDE7;
+    --moss:#4C6B4A; --mosstint:#EAF1E9;
+    --gold:#A8721E; --goldtint:#FBF1DC;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#EAE3EF;color:var(--ink);
+    font:400 17px/1.64 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    -webkit-text-size-adjust:100%;}
+  .sheet{max-width:800px;margin:0 auto;background:var(--paper);
+    box-shadow:0 1px 40px rgba(36,26,44,.11);}
+
+  header.top{padding:42px 40px 28px;border-bottom:1px solid var(--rule)}
+  .topseries,.tophome{display:inline-block;margin:0 0 16px 9px;padding:7px 16px;border-radius:20px;
+    border:1px solid currentColor;opacity:.62;text-decoration:none;color:inherit;
+    font:600 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.09em;
+    text-transform:uppercase;transition:opacity .12s ease}
+  .tophome{margin-left:0}
+  .topseries:hover,.tophome:hover{opacity:1}
+  .eyebrow{font:500 11.5px/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+  .eyebrow a.mast,.eyebrow a.serlink{color:inherit;text-decoration:none;
+    border-bottom:1px solid transparent}
+  .eyebrow a.mast:hover,.eyebrow a.serlink:hover{border-bottom-color:currentColor}
+  h1{font-size:35px;line-height:1.14;margin:0 0 8px;font-weight:400;letter-spacing:-.012em}
+  .kicker{color:var(--muted);margin:0;font-size:16.5px}
+
+  .pad{padding:34px 40px}
+  p{margin:0 0 17px}
+  .lede{font-size:20px;line-height:1.5;margin:0 0 22px}
+  b.term{font-weight:600;color:var(--amethyst)}
+
+  h2.sub{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--amethyst);margin:32px 0 15px;
+    padding-bottom:8px;border-bottom:1px solid var(--rule)}
+
+  ul.pts{list-style:none;margin:0 0 18px;padding:0}
+  ul.pts li{display:flex;gap:13px;padding:11px 0;border-bottom:1px solid #EFE9F4;
+    font-size:16.5px;line-height:1.5}
+  ul.pts li:last-child{border-bottom:0}
+  ul.pts b{flex:0 0 182px;font:600 14.5px 'Helvetica Neue',Arial,sans-serif;
+    color:var(--amethyst);line-height:1.4}
+
+  .box{margin:0 0 18px;padding:20px 24px;border-radius:0 8px 8px 0}
+  .box .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;margin:0 0 9px}
+  .box p:last-child{margin:0}
+  .red{background:var(--rusttint);border-left:4px solid var(--rust)} .red .lab{color:var(--rust)}
+  .grn{background:var(--mosstint);border-left:4px solid var(--moss)} .grn .lab{color:var(--moss)}
+  .amb{background:var(--goldtint);border-left:4px solid var(--gold)} .amb .lab{color:var(--gold)}
+
+  .stepnum{margin:0 0 22px;padding:0;list-style:none;counter-reset:sn}
+  .stepnum li{position:relative;padding:12px 0 12px 44px;border-bottom:1px solid #EFEAF1;line-height:1.55}
+  .stepnum li:last-child{border-bottom:0}
+  .stepnum li::before{counter-increment:sn;content:counter(sn);position:absolute;left:0;top:10px;
+    width:28px;height:28px;border-radius:50%;background:#7A4FA3;color:#fff;text-align:center;
+    font:600 14px/28px 'Helvetica Neue',Arial,sans-serif}
+
+  .tbl{width:100%;border-collapse:collapse;margin:0 0 22px;
+    font:400 15px 'Helvetica Neue',Arial,sans-serif}
+  .tbl th{text-align:left;padding:9px 10px;border-bottom:2px solid #7A4FA3;
+    font:600 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;
+    color:#57365B}
+  .tbl td{padding:10px;border-bottom:1px solid #EFEAF1;vertical-align:top;line-height:1.5}
+  .tbl tr:last-child td{border-bottom:0}
+  .tbl td:first-child{width:26%;font-weight:600;color:#3B2C40}
+
+  .sites{display:flex;gap:13px;flex-wrap:wrap;margin:0 0 20px}
+  .site{flex:1 1 226px;background:#fff;border:1px solid var(--rule);border-radius:9px;
+    padding:16px 18px;border-top:4px solid var(--amethyst)}
+  .site h3{margin:0 0 7px;font:600 13px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.07em;text-transform:uppercase;color:var(--amethyst)}
+  .site p{margin:0;font-size:15.5px;line-height:1.5;color:#3B3345}
+
+  .challenge{margin:0;padding:28px 32px;background:var(--rusttint);border-left:5px solid var(--rust)}
+  .challenge h2{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--rust);margin:0 0 13px}
+  .ask{font-size:19.5px;line-height:1.5;margin:0 0 12px;font-style:italic}
+  .btn{display:inline-block;margin:6px 0 12px;padding:15px 30px;background:var(--rust);
+    color:#FDF8F5;text-decoration:none;border-radius:30px;font-style:normal;
+    font:600 15px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.03em}
+  .btn:hover{background:#8A3620}
+  .btn:focus-visible{outline:3px solid var(--amethyst);outline-offset:3px}
+  .fallback{font:400 13.5px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);margin:0}
+  .fallback a{color:var(--rust)}
+
+  footer{padding:24px 40px 42px;border-top:1px solid var(--rule);
+    font:400 13px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);text-align:center;line-height:1.7}
+  .subline{margin:0 0 14px;padding:0 0 13px;border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 14.5px/1.55 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    max-width:56ch;margin-left:auto;margin-right:auto}
+  .subline a{font-weight:500;border-bottom:1px solid currentColor;
+    text-decoration:none;color:inherit}
+  .firstpub{display:block;margin:0 0 10px;padding-bottom:9px;
+    border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.06em;opacity:.72}
+  .home{display:inline-block;margin:0 0 14px;padding:8px 18px;border-radius:20px;
+    border:1px solid var(--rule);background:#F3EFF7;color:var(--amethyst);text-decoration:none;
+    font:600 12.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.05em}
+  .home:hover{background:var(--amethyst);border-color:var(--amethyst);color:#F8F5FB}
+  .mine{display:inline-block;margin:9px 0 0;opacity:.78;font-size:.94em}
+  .srcs{font-size:12.5px;line-height:1.6}
+  .srcs a{color:inherit}
+
+  @media (max-width:640px){
+    header.top,.pad,footer{padding-left:20px;padding-right:20px}
+    .challenge{padding:22px 20px}
+    h1{font-size:27px} body{font-size:16.5px} .lede{font-size:18.5px} .ask{font-size:18px}
+    ul.pts li{flex-direction:column;gap:3px} ul.pts b{flex:none}
+    .tbl{font-size:14px} .tbl td:first-child{width:34%}
+  }
+  @media print{ body{background:#fff} .sheet{box-shadow:none;max-width:none} }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="top">
+    <a class="tophome" href="./">&larr;&nbsp; Home</a>
+    <a class="topseries" href="./?s=procedures">All procedures</a>
+    <p class="eyebrow"><a class="mast" href="./">ICU and You</a> &nbsp;&#183;&nbsp;
+      <a class="serlink" href="./?s=procedures">Procedures</a> &nbsp;&#183;&nbsp; Number 7</p>
+    <h1>Femoral lines</h1>
+    <p class="kicker">The site everybody apologises for &mdash; the sequence, the one centimetre that
+      matters most, and what the evidence against it actually says</p>
+  </header>
+
+  <div class="pad">
+    <p class="lede">This is the line that gets put in when things are bad, by whoever is there, often
+      while somebody else is doing compressions. Which means it is frequently the least carefully
+      placed line in the hospital, and then it carries the blame for that rather than for the
+      site.</p>
+
+    <p>It also arrives with a reputation. Most of us were taught that femoral is the dirty option, to
+      be swapped out for something above the diaphragm as soon as the patient can tolerate it. Some of
+      that is right. A good deal of it is inherited from studies that predate ultrasound, modern
+      insertion bundles and chlorhexidine, and the largest randomised trial we have does not support
+      the part everybody remembers.</p>
+
+    <p>So: the sequence first, then the evidence, then the anatomy &mdash; because the anatomy is
+      where the serious harm comes from, and it comes down to about one centimetre.</p>
+
+    <h2 class="sub">Doing it</h2>
+
+    <p>What follows assumes an adult, right side by default, with real-time ultrasound.</p>
+
+    <div class="box amb">
+      <span class="lab">Before you are sterile</span>
+      <p><strong>Scan first, undraped.</strong> Find the vein, confirm it compresses, and look at where
+        the artery sits relative to it <em>in this patient at this level</em>. Then slide the probe
+        down the leg and watch what happens: the artery creeps across the vein as you go distal. That
+        is the whole anatomical argument of this page, and it takes ten seconds to see for
+        yourself.</p>
+      <p><strong>Check the other side too</strong>, and check for an old clot. A previously
+        catheterised femoral vein is often scarred, narrowed or thrombosed, and the history will not
+        always tell you.</p>
+      <p><strong>Set up as though it will go badly.</strong> Everything opened before you scrub. Flush
+        and check every lumen. Know which one the wire comes out of. If this is a cardiac arrest, say
+        out loud who is watching the monitor, because it will not be you.</p>
+    </div>
+
+    <ol class="pts">
+      <li><b>Position</b><span>Supine, leg slightly abducted and externally rotated. Tape back a pannus
+        or a urinary catheter rather than working around it. Head-down tilt does almost nothing here
+        &mdash; this is the opposite of the jugular, where it is the single most useful positioning
+        move. What does work is below.</span></li>
+      <li><b>Make the vein bigger</b><span>In a patient who can cooperate, a Valsalva roughly doubles
+        the cross-sectional area of the common femoral vein. In one who cannot &mdash; sedated,
+        ventilated, arrested &mdash; steady abdominal compression by an assistant gets you about half
+        of that, and a slight head-up tilt adds a little more again. The compression is the one that
+        still works when the patient is doing nothing for you, which is most of the time.</span></li>
+      <li><b>Prepare</b><span>Hat, mask, eye protection, nothing on the hands or wrists. Surgical
+        scrub, gown, gloves. Chlorhexidine in alcohol, allowed to dry &mdash; the drying is the
+        antisepsis, not a delay. Full-body drape with only the puncture site exposed, sterile probe
+        cover with gel inside and out. The groin is harder to keep clean than the neck and the drape
+        is doing more work here, not less.</span></li>
+      <li><b>Find the level, not just the vein</b><span>Put the probe transversely at the inguinal
+        ligament, between the anterior superior iliac spine and the pubic tubercle, and come down from
+        there. You want the highest point at which the vein still sits clear and medial to the artery
+        rather than underneath it. That is usually within a centimetre or two of the ligament. Going
+        lower feels easier and is where posterior arterial punctures come from.</span></li>
+      <li><b>Puncture</b><span>Needle in about 1 to 2&nbsp;cm below the inguinal ligament, a
+        finger&rsquo;s breadth medial to the arterial pulse, angled 45 degrees and aimed at the
+        umbilicus, with the vein in view the whole way. Below the ligament the vessels can be
+        compressed against the femoral head if this goes wrong. Above it, they cannot.</span></li>
+      <li><b>Wire</b><span>Free passage, no resistance, no ectopics to tell you about it &mdash; this
+        is one of the few advantages of being a long way from the heart. Confirm the wire is in the
+        vein in both planes before you dilate. The dilator is what turns an arterial puncture into a
+        vascular surgical problem.</span></li>
+      <li><b>Catheter</b><span>Length matters more here than anywhere else. A femoral catheter needs to
+        be at least 24&nbsp;cm in an adult, and a line cut or chosen too short sits in the external
+        iliac vein with its tip against a wall. Secure it, dress it, and document the length at the
+        skin.</span></li>
+      <li><b>Stop</b><span>Two or three passes, then hand over or move site. The complication rate
+        climbs with attempts, not with operators, and the person who takes over is not judging
+        you.</span></li>
+    </ol>
+
+    <h2 class="sub">The reputation, and what the trial actually showed</h2>
+
+    <p>3SITES is the study to know. Ten French intensive care units randomised 3,027 patients and
+      3,471 catheters between subclavian, jugular and femoral, with experienced operators. The headline
+      everyone quotes is that subclavian won: major catheter-related complications per 1,000
+      catheter-days were 1.5 for subclavian, 3.6 for jugular and 4.6 for femoral.</p>
+
+    <p>The part that does not get quoted is the comparison most of us are actually choosing between.</p>
+
+    <div class="sites">
+      <div class="site">
+        <h3>Infection, femoral vs jugular</h3>
+        <p>Hazard ratio <strong>0.9</strong> (0.5 to 1.8), p&nbsp;=&nbsp;0.81. No difference. Fifteen
+          infections against twenty-one, the other way round from the teaching.</p>
+      </div>
+      <div class="site">
+        <h3>Thrombosis, femoral vs jugular</h3>
+        <p>Hazard ratio <strong>2.4</strong> (1.1 to 5.4), p&nbsp;=&nbsp;0.04. This one is real, and it
+          is the honest cost of the site.</p>
+      </div>
+      <div class="site">
+        <h3>Mechanical complications</h3>
+        <p>Eighteen with subclavian, twelve with jugular, <strong>six</strong> with femoral. Nobody
+          gets a pneumothorax from a groin.</p>
+      </div>
+    </div>
+
+    <p>Put those together and the composite of serious complications of every kind came out at 3.1 per
+      cent for subclavian, 3.7 for jugular and 3.3 for femoral. Three sites, one difference worth
+      three decimal points.</p>
+
+    <p>The older meta-analysis points the same way. Pooling two randomised trials and eight cohorts,
+      femoral against subclavian showed no significant difference in bloodstream infection at all;
+      femoral against jugular gave a relative risk of 1.90, which looks damning until you notice that
+      two studies were statistical outliers and that removing them abolished the difference
+      entirely.</p>
+
+    <div class="box grn">
+      <span class="lab">What this does and does not license</span>
+      <p>It does not make femoral the first choice. Subclavian beat both other sites on the primary
+        outcome and the thrombosis signal against femoral is consistent and plausible.</p>
+      <p>It does mean that <strong>choosing femoral because it is the safe thing to do right now is a
+        defensible decision, not a compromise to be apologised for</strong> &mdash; and that the
+        reflex to swap a working, clean femoral line for a fresh jugular one, purely because of where
+        it is, is a second procedure in search of a justification.</p>
+    </div>
+
+    <h2 class="sub">When it is the right line</h2>
+
+    <ul class="pts">
+      <li><b>Cardiac arrest</b><span>It is nowhere near the chest, so it does not compete with
+        compressions, airway or defibrillation. The usual caution applies: circulation from below the
+        diaphragm during CPR is poor, so this is access for after the rhythm comes back as much as
+        during.</span></li>
+      <li><b>Coagulopathy</b><span>The site is compressible, if &mdash; and only if &mdash; you stay
+        below the inguinal ligament. That is the single biggest argument for the groin in a patient
+        with platelets of 20, and it evaporates if you puncture high.</span></li>
+      <li><b>The neck and chest are unavailable</b><span>Cervical collar, burns, trauma, surgical
+        field, tracheostomy, a hostile anatomy on both sides, or a patient who simply cannot lie
+        flat.</span></li>
+      <li><b>Urgent renal replacement</b><span>A femoral vascath is quick, and in an unstable patient
+        it avoids the one access procedure most likely to go badly in a hurry.</span></li>
+      <li><b>You are not practised at the others</b><span>An unhurried femoral line by someone who
+        knows how to do one beats a hurried jugular by somebody who does not. Say so out loud if it is
+        the reason.</span></li>
+    </ul>
+
+    <h2 class="sub">The one centimetre</h2>
+
+    <p>Lateral to medial, at the inguinal ligament: nerve, artery, vein, empty space, lymphatics. The
+      vein sits about a finger&rsquo;s breadth medial to the maximal arterial pulse.</p>
+
+    <p>That arrangement does not hold as you go down the leg. Below the inguinal ligament the artery
+      moves progressively across and over the vein, so the further distal you puncture, the more likely
+      the artery is sitting between your needle and your target &mdash; or directly on top of it. This
+      is why a low approach produces through-and-through arterial punctures in people who thought they
+      were nowhere near the artery.</p>
+
+    <div class="box red">
+      <span class="lab">The one that kills quietly</span>
+      <p>Puncture <strong>above</strong> the inguinal ligament and you are in the external iliac vessels,
+        in the retroperitoneum, where nothing can be compressed against anything. Bleeding there does
+        not announce itself. There is no expanding groin haematoma to look at. What there is instead is
+        a patient who becomes unexplainedly hypotensive over the next few hours with a falling
+        haemoglobin and a soft abdomen, and a team looking everywhere else.</p>
+      <p>If that is the picture after a femoral attempt, however easy the line seemed, the diagnosis is
+        retroperitoneal haemorrhage until a CT says otherwise.</p>
+    </div>
+
+    <h2 class="sub">When not to</h2>
+
+    <ul class="pts">
+      <li><b>Abdominal or pelvic trauma</b><span>The nearest thing to an absolute contraindication. If
+        the inferior vena cava or the iliac veins may be disrupted, everything you infuse goes into the
+        injured compartment rather than to the heart. Use a site draining to the superior vena
+        cava.</span></li>
+      <li><b>Known femoral or iliac thrombosis</b><span>Including the thrombosis caused by the last
+        femoral line. Scan before you commit.</span></li>
+      <li><b>Infection or breached skin over the site</b><span>Groins get soiled. Look before you
+        drape.</span></li>
+      <li><b>A patient who needs to walk</b><span>A femoral line is a reason somebody stays in bed, and
+        staying in bed has its own mortality.</span></li>
+    </ul>
+
+    <p>Coagulopathy, thrombocytopenia, obesity, previous catheterisation and an uncooperative patient
+      are relative rather than absolute, and the first two are often arguments <em>for</em> the site
+      rather than against it.</p>
+
+    <h2 class="sub">Afterwards</h2>
+
+    <p>Document the catheter length at the skin, so that the next person can tell whether it has
+      migrated. Check the line works in both directions before you need it to.</p>
+
+    <p>Do not replace a clean, functioning femoral line on a schedule, or because of where it is. Change
+      it for a reason: it is not working, the site looks wrong, the patient is septic and nobody can
+      find the source, or the clinical situation that made the groin the right answer has resolved and a
+      planned line can now be put in properly and unhurriedly. That last one is a real indication. It is
+      just not the same thing as swapping a good line out of embarrassment.</p>
+
+    <p>On removal: lie the patient flat, firm pressure for a full ten minutes by the clock rather than
+      by feel, longer if they are coagulopathic, and then look at the groin again twenty minutes later.
+      A haematoma that is going to happen has usually declared itself by then.</p>
+  </div>
+
+    <div class="challenge">
+      <h2>Challenge for you</h2>
+      <p class="ask">Have you ever talked yourself out of a femoral line and regretted it?</p>
+      <p>Or the reverse &mdash; put one in because it was the right call at the time, and then found
+        yourself explaining it afterwards to somebody who was not in the room.</p>
+      <p>I am interested in this one because the decision is so rarely made on the evidence. It gets
+        made on what we were taught, on who is watching, and on how the note will read later. If you
+        have an example either way, or a rule of your own for when the groin is the right answer, I
+        would like to hear it.</p>
+      <p><a class="btn" href="mailto:icuandyou@icloud.com?subject=Procedures%207%20-%20femoral%20lines&body=The%20situation%3A%0D%0A%0D%0A%0D%0AWhat%20I%20decided%2C%20and%20why%3A%0D%0A%0D%0A%0D%0AWhat%20I%20would%20do%20now%3A%0D%0A%0D%0A%0D%0AName%20%28optional%29%3A%0D%0A%0D%0A---%0D%0A%0D%0AThinking%20about%20this%20ICU%20AND%20YOU%20post%20overall%20%E2%80%94%20was%20it%20useful%20to%20you%2C%20or%20would%20it%20be%20useful%20to%20others%3F%0D%0A">Tell me what you think</a></p>
+      <p class="fallback" style="margin-bottom:9px">How you are credited is entirely your call &mdash; by name, by initials, or not at all &mdash; whether you write the piece or I do, and whether I quote you or simply say who sent something in; nothing of yours goes up with your name on it unless you have said yes.</p>
+      <p class="fallback">The button opens a reply straight to me. If your device blocks it, write to
+        <a href="mailto:icuandyou@icloud.com">icuandyou@icloud.com</a> instead.</p>
+    </div>
+
+  <footer>
+    <span class="firstpub">First published December 2026</span>
+    <p class="subline">Two emails a week &mdash; the Friday newsletter for all subscribers, and, for clinical subscribers,
+      the mind map and puzzles the moment they go up on Tuesday. Occasional announcements of new
+      features as they arrive. What went up and why it mattered, the best of your replies, and
+      original feature stories, news and views. <a href="https://joinlist.com/f/5adad2d6">Come and join us</a>.</p>
+    <a class="home" href="./">&larr; &nbsp;All of ICU AND YOU</a><br>
+    ICU AND YOU &nbsp;&#183;&nbsp; Procedures No. 7 &nbsp;&#183;&nbsp; Femoral lines<br>
+    <span class="srcs">The randomised comparison of the three sites is Parienti and colleagues,
+      <em>Intravascular Complications of Central Venous Catheterization by Insertion Site</em>,
+      <em>New England Journal of Medicine</em> 2015;373:1220&ndash;29 &mdash; the 3SITES trial, 3,027
+      patients in ten French intensive care units. The pooled analysis is Marik, Flemmer and Harrison,
+      <em>Critical Care Medicine</em> 2012. The manoeuvres that enlarge the common femoral vein are
+      Rippey, Pascu and Jacobs, <em>Annals of Emergency Medicine</em> 2008;52(4):446&ndash;52, fifty
+      emergency department patients from Western Australia. The anatomy, the puncture level and the
+      retroperitoneal warning follow the MSD and Merck Manuals&rsquo; professional account of femoral
+      vein cannulation. Educational use only &mdash; not a substitute for supervised training or for
+      your own unit&rsquo;s policy, which takes precedence.</span>
+  <br>
+    <span class="mine">Views my own, not those of NSW Health or any other organisation. No identifiable patients &mdash; scenarios are constructed or combined for teaching. <a href="about.html">More</a>.</span>
+  </footer>
+
+</div>
+<script data-goatcounter="https://icuandyou.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+  <script src="glossary.js" defer></script>
+</body>
+</html>
