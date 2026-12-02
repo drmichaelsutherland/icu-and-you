@@ -2106,9 +2106,28 @@
    "badge": "Procedures",
    "link_label": "Open",
    "blurb": "The central line that gets put in when things are bad, by whoever is there — and then carries the blame for that rather than for the site. The sequence, the manoeuvres that actually enlarge the vein (head-down tilt is not one of them), and what the evidence against the groin really says: no difference in infection against the jugular in the largest randomised trial, a real and consistent excess of thrombosis, and the fewest mechanical complications of any site. Plus the one centimetre that separates a compressible puncture from a retroperitoneal bleed nobody sees coming."
+  },
+  {
+   "file": "anecdote-city-11-a-million-years.html",
+   "series": "anecdote",
+   "colour": "indigo striped",
+   "number": "11",
+   "title": "A Million Years",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "Anecdote City",
+   "link_label": "Open",
+   "blurb": "Australian cricketers took sandpaper to a cricket ball, were caught on film, and the rest of the world agreed that it would never have done such a thing. On the claim everybody makes about themselves and nobody should believe — with the research showing we judge other people reasonably well and ourselves badly, always in our own favour, because when we predict somebody else we allow for their situation and when we predict ourselves we consult our values instead. Then the question: in a committee reviewing something that went wrong, would you say so out loud?"
   }
  ],
  "latest": [
+  {
+   "file": "anecdote-city-11-a-million-years.html",
+   "colour": "indigo striped",
+   "label": "Anecdote City · A Million Years"
+  },
   {
    "file": "procedures-07-femoral-lines.html",
    "colour": "amethyst",
@@ -2128,11 +2147,6 @@
    "file": "registrars-05-aneurysmal-subarachnoid-haemorrhage.html",
    "colour": "heather striped",
    "label": "Your Presentations · Aneurysmal subarachnoid haemorrhage"
-  },
-  {
-   "file": "anecdote-city-09-a-brief-grasp-at-time.html",
-   "colour": "indigo striped",
-   "label": "Anecdote City · A Brief Grasp at Time"
   }
  ],
  "topten": [
