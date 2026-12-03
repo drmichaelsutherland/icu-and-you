@@ -1362,6 +1362,111 @@ def main():
             notes.append(f"{len(overdue)} verification item(s) DUE FOR REVIEW: "
                          + ", ".join(sorted(overdue)))
 
+    # ---- quotation marks ---------------------------------------------------
+    # December 2026, and the reason this check exists: seven consecutive
+    # anecdotes arrived with straight and curly quote marks mixed inside the
+    # same sentence — a straight opener closed by a curly, or the reverse.
+    # It is not a discipline problem. On a Mac the two kinds come off the same
+    # key and which one you get depends on whether the app you typed in honours
+    # the system smart-quotes setting; drafting in Pages and correcting in a
+    # browser field or a plain-text editor produces exactly this. So it is a
+    # detection problem, and detection is cheap.
+    #
+    # Three things are faults with no judgement needed. A straight mark in
+    # rendered prose is always wrong here. Curly marks that do not balance mean
+    # a pair was left open. A space on the inside of a quote mark, or between a
+    # closing mark and the punctuation after it, is never right.
+    #
+    # Straight APOSTROPHES are a different matter: they are on a hundred of the
+    # hundred and seventy content pages, which is a sweep of its own rather than
+    # something to fix in a page build, so they are counted and left alone.
+    #
+    # Note that the markup is not what is judged — the rendered text is, with
+    # entities resolved, because &quot; and a typed " are the same character to
+    # a reader and only one of them is visible in the source.
+    OPENQ, CLOSEQ = "\u201c", "\u201d"
+    SAY = (r"(?:said|says|replied|replies|asked|asks|answered|answers|added"
+           r"|adds|continued|told|tells|murmured|whispered|shouted|explained"
+           r"|observed|remarked)")
+    SAYTAIL = re.compile(r"^\s*,\s+(?:\w+\s+){0,2}" + SAY + r"\b", re.I)
+    STRAYQ = re.compile(OPENQ + r"\s|\s" + CLOSEQ + r"|" + CLOSEQ + r"\s+[,.]")
+
+    def rendered_prose(s):
+        """What the reader actually sees: no head, no style, script, svg or
+        comment, tags removed and entities resolved."""
+        s = re.sub(r"<head\b.*?</head>", "", s, flags=re.S)
+        s = re.sub(r"<style>.*?</style>|<script.*?</script>|<svg.*?</svg>"
+                   r"|<!--.*?-->", "", s, flags=re.S)
+        return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", s)))
+
+    def quote_pairs(t):
+        """(open, close) index of each well-formed curly pair, left to right.
+        A linear scan, not a regex: a regex for 'quoted span of n words' nests
+        quantifiers and backtracks catastrophically on a long page."""
+        out, i = [], 0
+        while True:
+            a = t.find(OPENQ, i)
+            if a < 0:
+                break
+            b = t.find(CLOSEQ, a + 1)
+            if b < 0:
+                break
+            out.append((a, b))
+            i = b + 1
+        return out
+
+    apostrophe_pages, dialogue = [], []
+    for f in content:
+        t = rendered_prose((HERE / f).read_text(encoding="utf-8"))
+
+        if "'" in t:
+            apostrophe_pages.append(f)
+
+        for mm in re.finditer('"', t):
+            i = mm.start()
+            problems.append(
+                "%s: straight quotation mark in the prose — should be a curly "
+                "pair\n             \u2026%s\u2026"
+                % (f, t[max(0, i - 55):i + 55].strip()))
+
+        o, c = t.count(OPENQ), t.count(CLOSEQ)
+        if o != c:
+            problems.append(
+                "%s: curly quotation marks do not balance \u2014 %d opening, "
+                "%d closing, so a pair was left open" % (f, o, c))
+
+        for mm in STRAYQ.finditer(t):
+            problems.append(
+                "%s: stray space beside a quotation mark\n             "
+                "\u2026%s\u2026"
+                % (f, t[max(0, mm.start() - 45):mm.end() + 32].strip()))
+
+        # House convention, settled December 2026: punctuation belonging to
+        # the speech goes INSIDE the closing mark. Only flagged where it is
+        # plainly dialogue — a quoted span of three words or more, followed by
+        # a comma and a reporting clause. A one-word quoted TERM followed by a
+        # comma is correct as it stands, and a full stop starting a new
+        # sentence is not a reporting clause, so both are left alone.
+        for a, b in quote_pairs(t):
+            if len(t[a + 1:b].split()) < 3:
+                continue
+            if SAYTAIL.match(t[b + 1:b + 40]):
+                dialogue.append((f, t[max(0, a - 5):b + 28].strip()))
+
+    if dialogue:
+        notes.append(
+            "%d place(s) where the comma after a line of dialogue sits outside "
+            "the closing quote, where the house convention puts it inside "
+            "\u2014 worth your eye rather than a blind fix:" % len(dialogue)
+            + "".join("\n             %s  \u2026%s\u2026" % (f, s)
+                      for f, s in dialogue))
+    if apostrophe_pages:
+        notes.append(
+            "straight apostrophes in the prose on %d of %d content pages "
+            "\u2014 counted, not listed, because this is a sweep of its own "
+            "and not something to fix inside a page build"
+            % (len(apostrophe_pages), len(content)))
+
     # ---- report -----------------------------------------------------------
     print()
     if notes and not quiet:
