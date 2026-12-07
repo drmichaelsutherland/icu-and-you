@@ -366,6 +366,41 @@ def build_donate(m):
   </section>'''
 
 
+def build_christmas(m):
+    """The seasonal panel, December 2026 on.
+
+    Present only while the manifest carries a "christmas" key with at least one
+    item; without it the region collapses to a comment, so taking the panel
+    down in January is deleting one key rather than editing index.html.
+
+    An item with a "file" renders as a link. An item without one renders as a
+    dashed placeholder, so something can be announced in the panel a day or two
+    before it exists. "colour" is the usual series colour, and may be striped.
+    """
+    x = m.get("christmas")
+    if not x or not x.get("items"):
+        return "  <!-- no seasonal panel -->"
+    out = ['  <section class="xmas" id="christmas">',
+           f'    <h2 class="xz">{e(x["label"])}</h2>']
+    if x.get("intro"):
+        out.append(f'    <p class="xintro">{e(x["intro"])}</p>')
+    out.append('    <div class="xitems">')
+    for it in x["items"]:
+        dot = f'<i class="md {it["colour"]}"></i>' if it.get("colour") else ""
+        inner = (f'{dot}<b>{e(it["badge"])}</b>'
+                 f'<span class="xt">{e(it["title"])}</span>'
+                 f'<span class="xn">{e(it.get("note", ""))}</span>')
+        if it.get("file"):
+            out.append(f'      <a class="xi" href="{e(it["file"])}">{inner}</a>')
+        else:
+            out.append(f'      <span class="xi soon">{inner}</span>')
+    out.append('    </div>')
+    if x.get("foot"):
+        out.append(f'    <p class="xfoot">{e(x["foot"])}</p>')
+    out.append('  </section>')
+    return "\n".join(out)
+
+
 def build_teaser(m):
     """The 'Coming next' strip. Hand-edited until Aug 2026, and the thing most
     likely to go stale; generated from the manifest now."""
@@ -521,6 +556,7 @@ def build_topics(m):
 
 REGIONS = {
     "TEASER": build_teaser,
+    "CHRISTMAS": build_christmas,
     "DONATE-LINE": build_donate_line,
     "DONATE": build_donate,
     "PROCEDURES": build_procedures,

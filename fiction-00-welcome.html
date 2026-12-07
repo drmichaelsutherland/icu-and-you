@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICU AND YOU &middot; Fiction &mdash; what this is</title>
+<meta name="description" content="A place on the site for made-up things. Short fiction about medicine and about everything else, some of it mine and some of it yours — what belongs here, what the rules are, and how to send me something.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1B2A33">
+<meta property="og:site_name" content="ICU AND YOU">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ICU AND YOU &middot; Fiction &mdash; what this is">
+<meta property="og:description" content="A place on the site for made-up things. What belongs here, and how to send me something of yours.">
+<meta property="og:image" content="https://icuandyou.com/share-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --paper:#FBF8F4; --ink:#241C18; --muted:#6E655E; --rule:#E0D6CC;
+    --falu:#6C2618; --falutint:#F6EBE8; --faluink:#4F1A0F;
+    --type:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#E9E0D7;color:var(--ink);
+    font:400 18px/1.68 var(--type);-webkit-text-size-adjust:100%;}
+  .sheet{max-width:720px;margin:0 auto;background:var(--paper);
+    box-shadow:0 1px 40px rgba(36,28,24,.13);}
+
+  header.top{padding:44px 44px 28px;border-bottom:1px solid var(--rule)}
+  .topseries,.tophome{display:inline-block;margin:0 0 16px 9px;padding:7px 16px;border-radius:20px;
+    border:1px solid currentColor;opacity:.58;text-decoration:none;color:inherit;
+    font:600 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.09em;
+    text-transform:uppercase;transition:opacity .12s ease}
+  .tophome{margin-left:0}
+  .topseries:hover,.tophome:hover{opacity:1}
+  .eyebrow{font:500 11.5px/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+  .eyebrow a.mast,.eyebrow a.serlink{color:inherit;text-decoration:none;
+    border-bottom:1px solid transparent}
+  .eyebrow a.mast:hover,.eyebrow a.serlink:hover{border-bottom-color:currentColor}
+  h1{font-size:36px;line-height:1.12;margin:0 0 8px;font-weight:400;letter-spacing:-.013em}
+  .kicker{color:var(--muted);margin:0;font-size:16.5px}
+
+  .pad{padding:36px 44px}
+  p{margin:0 0 18px}
+  .lede{font-size:20px;line-height:1.55;margin:0 0 22px}
+  b.term{font-weight:600;color:var(--falu)}
+
+  h2.sub{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--falu);margin:34px 0 14px;
+    padding-bottom:8px;border-bottom:1px solid var(--rule)}
+
+  ul.pts{list-style:none;margin:0 0 18px;padding:0}
+  ul.pts li{display:flex;gap:14px;padding:11px 0;border-bottom:1px solid #EEE6DE;
+    font-size:16.5px;line-height:1.52}
+  ul.pts li:last-child{border-bottom:0}
+  ul.pts b{flex:0 0 150px;font:600 14.5px 'Helvetica Neue',Arial,sans-serif;
+    color:var(--falu);line-height:1.4}
+
+  .shelf{margin:0 0 20px;padding:20px 24px;background:#F5EFEA;
+    border:1px solid var(--rule);border-radius:9px}
+  .shelf .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;margin:0 0 12px;color:var(--falu)}
+  .shelf a.pc{display:block;text-decoration:none;color:inherit;padding:9px 0;
+    border-bottom:1px solid rgba(0,0,0,.07)}
+  .shelf a.pc:last-of-type{border-bottom:0}
+  .shelf a.pc b{display:block;font:600 17px var(--type);color:var(--faluink)}
+  .shelf a.pc span{display:block;font-size:15.5px;color:#5A524B;line-height:1.5}
+  .shelf a.pc:hover b{text-decoration:underline}
+
+  .reply{margin:0;padding:30px 44px;background:var(--falutint);
+    border-top:4px solid var(--falu)}
+  .reply h2{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--falu);margin:0 0 13px}
+  .ask{font-size:19.5px;line-height:1.5;margin:0 0 13px;font-style:italic}
+  .reply p{font-size:16.5px}
+  .btn{display:inline-block;margin:8px 0 14px;padding:14px 30px;background:var(--falu);
+    color:#FBF6F3;text-decoration:none;border-radius:30px;font-style:normal;
+    font:600 15px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.03em}
+  .btn:hover{background:#561E12}
+  .btn:focus-visible{outline:3px solid var(--faluink);outline-offset:3px}
+  .fallback{font:400 13.5px/1.6 'Helvetica Neue',Arial,sans-serif;color:var(--muted);margin:0}
+  .fallback a{color:var(--falu)}
+
+  footer{padding:24px 44px 42px;border-top:1px solid var(--rule);
+    font:400 13px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);text-align:center;line-height:1.7}
+  .subline{margin:0 0 14px;padding:0 0 13px;border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 14.5px/1.55 var(--type);max-width:56ch;margin-left:auto;margin-right:auto}
+  .subline a{font-weight:500;border-bottom:1px solid currentColor;
+    text-decoration:none;color:inherit}
+  .firstpub{display:block;margin:0 0 10px;padding-bottom:9px;
+    border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.06em;opacity:.72}
+  .home{display:inline-block;margin:0 0 14px;padding:8px 18px;border-radius:20px;
+    border:1px solid var(--rule);background:#F5EFEA;color:var(--falu);text-decoration:none;
+    font:600 12.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.05em}
+  .home:hover{background:var(--falu);border-color:var(--falu);color:#FBF6F3}
+  .mine{display:inline-block;margin:9px 0 0;opacity:.78;font-size:.94em}
+  .rights{display:block;max-width:62ch;margin:13px auto 0;padding-top:12px;
+    border-top:1px solid rgba(0,0,0,.09);font-size:12px;line-height:1.6;opacity:.86}
+  .rights a{color:inherit}
+
+  @media (max-width:640px){
+    header.top,.pad,footer,.reply{padding-left:21px;padding-right:21px}
+    h1{font-size:28px} body{font-size:17px} .lede{font-size:18.5px} .ask{font-size:18px}
+    ul.pts li{flex-direction:column;gap:3px} ul.pts b{flex:none}
+    .shelf{padding:17px 18px}
+  }
+  @media print{ body{background:#fff} .sheet{box-shadow:none;max-width:none} }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="top">
+    <a class="tophome" href="./">&larr;&nbsp; Home</a>
+    <a class="topseries" href="./?s=fiction">All fiction</a>
+    <p class="eyebrow"><a class="mast" href="./">ICU and You</a> &nbsp;&#183;&nbsp; <a class="serlink" href="./?s=fiction">Fiction</a></p>
+    <h1>Fiction &mdash; what this is</h1>
+    <p class="kicker">A place on the site for made-up things</p>
+  </header>
+
+  <div class="pad">
+    <p class="lede">Everything else here is true. This part is not, and that is the point of it.</p>
+
+    <p>Anecdote City holds short pieces from a working life, and the promise it makes to you is
+      that they happened. I take that promise seriously enough that when a piece of mine turned
+      out to be fiction &mdash; real events, invented names, rearranged for the sake of the
+      story &mdash; it could not go in there without quietly weakening every anecdote around it.</p>
+
+    <p>So it comes here instead, and so will the others. There are more in the pipeline for next
+      year.</p>
+
+    <h2 class="sub">What belongs here</h2>
+
+    <ul class="pts">
+      <li><b>Short fiction</b><span>Stories, not essays. Something happens to somebody.</span></li>
+      <li><b>Medical or not</b><span>Most of it will come out of hospitals, because that is where
+        most of us have spent our lives. It does not have to.</span></li>
+      <li><b>Drawn from life is fine</b><span>Most fiction is. What makes it fiction is that it
+        has been shaped, and that nobody in it is a real person you could go and find.</span></li>
+      <li><b>Nobody identifiable</b><span>The same rule as everywhere else on this site, and it
+        does not relax because the piece is made up. If a colleague would recognise themselves,
+        it needs more work.</span></li>
+    </ul>
+
+    <div class="shelf">
+      <span class="lab">On the shelf so far</span>
+      <a class="pc" href="the-first-child.html">
+        <b>The first child</b>
+        <span>A Christmas story. Christmas Eve, 1960, a father with his head in his hands, and an
+          appointment nobody should have scheduled for Christmas Eve. First published in
+          <cite>Medical Observer</cite> in 1997 and not seen anywhere since.</span>
+      </a>
+    </div>
+
+    <h2 class="sub">A word about the licence</h2>
+
+    <p>Nearly everything on this site is published under a Creative Commons licence &mdash; take
+      it, change it, use it in your teaching, just say where it came from. <b class="term">Fiction
+      is not.</b> Stories here stay All Rights Reserved, the same as Anecdote City, and the same
+      will be true of anything of yours that appears. That is for your protection as much as mine:
+      a story you may want to place somewhere else one day should not have been given away by a
+      licence you did not think about.</p>
+  </div>
+
+  <div class="reply">
+    <h2>Send me one</h2>
+    <p class="ask">Have you written something?</p>
+    <p>A lot of people in medicine write fiction and almost nobody shows it to anybody. If you have
+      a story in a drawer, I would like to read it.</p>
+    <p><b>Under 800 words.</b> That is a real limit rather than a polite one &mdash; it is about
+      what a reader will finish on a phone between other things, and it is about what I can give
+      proper attention to. If the piece is longer, send me the first 800 words and tell me how long
+      the whole thing is.</p>
+    <p>I should be honest that <b>I will not be able to publish everything</b>. I read everything
+      that arrives and I reply to everything that arrives, but a story going up here is my
+      judgement and sometimes the answer will be no. That is not a comment on you; it is a comment
+      on one reader on one day.</p>
+    <p><a class="btn" href="mailto:icuandyou@icloud.com?subject=Fiction%20-%20a%20story%20of%20mine&body=The%20story%20%28under%20800%20words%2C%20or%20the%20first%20800%29%3A%0D%0A%0D%0A%0D%0A%0D%0A%0D%0AIf%20it%20is%20longer%2C%20how%20long%20is%20the%20whole%20thing%3F%0D%0A%0D%0A%0D%0AAnything%20that%20needs%20changing%20to%20keep%20people%20unidentifiable%3A%0D%0A%0D%0A%0D%0AHow%20you%20would%20like%20to%20be%20credited%3A%0D%0A%0D%0A%0D%0A---%0D%0A%0D%0AName%3A%0D%0A%0D%0A---%0D%0A%0D%0AThinking%20about%20this%20ICU%20AND%20YOU%20page%20overall%20%E2%80%94%20was%20it%20useful%20to%20you%2C%20or%20would%20it%20be%20useful%20to%20others%3F%0D%0A">Send me a story</a></p>
+    <p class="fallback" style="margin-bottom:9px">How you are credited is entirely your call &mdash; by name, by initials, or not at all &mdash; whether you write the piece or I do, and whether I quote you or simply say who sent something in; nothing of yours goes up with your name on it unless you have said yes.</p>
+    <p class="fallback">The button opens a reply straight to me. If your device blocks it, write to
+      <a href="mailto:icuandyou@icloud.com">icuandyou@icloud.com</a> instead. The story stays yours
+      &mdash; sending it gives me permission to publish it here, with the credit you choose, and
+      nothing more. If it were ever to appear anywhere else, I would come back and ask you first.</p>
+  </div>
+
+  <footer>
+    <span class="firstpub">First published December 2026 &nbsp;&#183;&nbsp; a standing page</span>
+    <p class="subline">Two emails a week &mdash; the Friday newsletter for all subscribers, and, for clinical subscribers,
+      the mind map and puzzles the moment they go up on Tuesday. Occasional announcements of new
+      features as they arrive. What went up and why it mattered, the best of your replies, and
+      original feature stories, news and views. <a href="https://joinlist.com/f/5adad2d6">Come and join us</a>.</p>
+    <a class="home" href="./">&larr; &nbsp;All of ICU AND YOU</a><br>
+    ICU AND YOU &nbsp;&#183;&nbsp; Fiction &nbsp;&#183;&nbsp; What this is<br>
+
+    <span class="rights">This page is licensed CC BY-NC-SA 4.0 like the rest of the site. The
+      stories it points to are not &mdash; they are All Rights Reserved, and so is anything of
+      yours that appears here.</span>
+    <span class="mine">Michael Sutherland</span>
+  </footer>
+
+</div>
+<script data-goatcounter="https://icuandyou.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

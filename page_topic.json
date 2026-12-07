@@ -2190,9 +2190,29 @@
    "link_label": "Read",
    "keywords": "fiction story christmas cerebral palsy perthes disability wheelchair father family 1960 medical observer reprint",
    "blurb": "A Christmas story, written for Christmas 1997 and set at Christmas 1960, first published in Medical Observer and not seen anywhere since. A father home from the night shift sits on the edge of his bed with his head in his hands, because the officials have decided to assess every handicapped child individually and have scheduled his daughter for Christmas Eve. Lizzie is eleven, has cerebral palsy, and is about to be assessed out of the only school that will teach her — by the same paediatrician who told her father, ten years earlier, that absolutely nothing could be done. Fiction, drawn from life, with the names altered."
+  },
+  {
+   "file": "fiction-00-welcome.html",
+   "series": "fiction",
+   "colour": "falu striped",
+   "number": "0",
+   "title": "Fiction \u2014 what this is",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "Fiction",
+   "link_label": "Open",
+   "keywords": "fiction stories writing contribute submit short story",
+   "blurb": "What the fiction shelf is for, and why a fictionalised piece cannot sit in Anecdote City without quietly weakening the promise that series makes \u2014 that the pieces in it happened. What belongs here, why the stories stay All Rights Reserved while the rest of the site is Creative Commons, and an invitation: a lot of people in medicine write fiction and almost nobody shows it to anybody. Under 800 words, and an honest warning that not everything can go up."
   }
  ],
  "latest": [
+  {
+   "file": "fiction-00-welcome.html",
+   "colour": "falu striped",
+   "label": "Fiction · what this is"
+  },
   {
    "file": "the-first-child.html",
    "colour": "falu striped",
@@ -2212,11 +2232,6 @@
    "file": "anecdote-city-12-first-timer.html",
    "colour": "indigo striped",
    "label": "Anecdote City · First Timer"
-  },
-  {
-   "file": "anecdote-city-11-a-million-years.html",
-   "colour": "indigo striped",
-   "label": "Anecdote City · A Million Years"
   }
  ],
  "topten": [
@@ -2261,6 +2276,27 @@
   ],
   "note_lead": "Holiday pace from 6 November.",
   "note": "New material keeps arriving, just further apart \u2014 the full fortnightly programme resumes at the end of January."
+ },
+ "christmas": {
+  "label": "Christmas and ICU",
+  "intro": "A few things for the season, going up over the next fortnight. Some of it is proper work in a party hat, some of it is not work at all.",
+  "items": [
+   {
+    "file": "the-first-child.html",
+    "colour": "falu striped",
+    "badge": "Fiction",
+    "title": "The first child",
+    "note": "A Christmas story. Christmas Eve 1960, a father with his head in his hands, and an appointment nobody should have scheduled for Christmas Eve."
+   },
+   {
+    "file": "anecdote-city-07-the-kids-were-kings.html",
+    "colour": "indigo striped",
+    "badge": "Anecdote City",
+    "title": "The Kids Were Kings",
+    "note": "A Port Adelaide factory shuts for a day and hands itself over to the workers\u2019 children. Humphrey B Bear, the Twist, and Santa at dusk."
+   }
+  ],
+  "foot": "More arriving through the week."
  },
  "donation_promo": true,
  "donation": {

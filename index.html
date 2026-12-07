@@ -143,6 +143,32 @@
   .chip.gloss{color:var(--brass);border-color:#E3D4B4;background:#FDFAF2;text-decoration:none}
   .chip.gloss span{border-bottom:1px dotted currentColor;padding-bottom:1px}
   .chip.gloss:hover{border-color:var(--brass);background:#F8F1E0}
+  /* The seasonal panel. Styled here, populated from the manifest. The
+     cards use the same .md colour dot as every other listing, so a piece keeps
+     its own series colour inside the panel. */
+  .xmas{max-width:1180px;margin:0 auto 6px;padding:22px 26px 24px;
+    background:linear-gradient(180deg,#F7EFE9 0%,#FBF8F5 100%);
+    border:1px solid #E3D2C8;border-radius:12px}
+  .xz{display:block;font:600 12px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.2em;text-transform:uppercase;color:#6C2618;margin:0 0 8px}
+  .xintro{margin:0 0 16px;font-size:15.5px;line-height:1.55;color:#4A423C;max-width:72ch}
+  .xitems{display:grid;grid-template-columns:repeat(auto-fit,minmax(248px,1fr));gap:12px}
+  a.xi,span.xi{display:block;padding:13px 15px;background:#fff;border:1px solid #E6DAD1;
+    border-radius:9px;text-decoration:none;color:inherit}
+  a.xi:hover{border-color:#6C2618;box-shadow:0 1px 10px rgba(108,38,24,.10)}
+  a.xi:focus-visible{outline:3px solid #6C2618;outline-offset:2px}
+  .xi b{display:block;font:600 10.5px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.14em;text-transform:uppercase;color:#8A7F76;margin:0 0 4px}
+  .xi .xt{display:block;font:500 17px/1.3 'Iowan Old Style',Palatino,Georgia,serif;
+    color:#241C18;margin:0 0 5px}
+  .xi .xn{display:block;font-size:14px;line-height:1.5;color:#5E564F}
+  .xi i.md{float:right;margin:5px 0 0 9px}
+  span.xi.soon{opacity:.66;background:#FAF6F2;border-style:dashed}
+  .xfoot{margin:15px 0 0;font-size:13.5px;line-height:1.5;color:#7A7068;font-style:italic}
+  @media (max-width:640px){
+    .xmas{margin-left:12px;margin-right:12px;padding:18px 16px}
+    .xitems{grid-template-columns:1fr}
+  }
   .chip.aibtn{color:var(--graphite);border-color:#C9D2DA;background:#F4F7F9;
     text-decoration:none}
   .chip.aibtn span{border-bottom:1px dotted currentColor;padding-bottom:1px}
@@ -468,7 +494,7 @@
   .arab{font-family:'SF Arabic','Geeza Pro','Noto Naskh Arabic','Traditional Arabic','Segoe UI',serif;
     font-size:1.08em;unicode-bidi:isolate;direction:rtl}
 </style>
-<!-- BUILD-STAMP 2026-12-07 02:06 UTC | pages:157 -->
+<!-- BUILD-STAMP 2026-12-07 02:28 UTC | pages:158 -->
 </head>
 <body>
 <div class="sheet" id="top">
@@ -510,6 +536,18 @@
     </div>
   </div>
 
+<!-- BUILD:CHRISTMAS -->
+  <section class="xmas" id="christmas">
+    <h2 class="xz">Christmas and ICU</h2>
+    <p class="xintro">A few things for the season, going up over the next fortnight. Some of it is proper work in a party hat, some of it is not work at all.</p>
+    <div class="xitems">
+      <a class="xi" href="the-first-child.html"><i class="md falu striped"></i><b>Fiction</b><span class="xt">The first child</span><span class="xn">A Christmas story. Christmas Eve 1960, a father with his head in his hands, and an appointment nobody should have scheduled for Christmas Eve.</span></a>
+      <a class="xi" href="anecdote-city-07-the-kids-were-kings.html"><i class="md indigo striped"></i><b>Anecdote City</b><span class="xt">The Kids Were Kings</span><span class="xn">A Port Adelaide factory shuts for a day and hands itself over to the workers’ children. Humphrey B Bear, the Twist, and Santa at dusk.</span></a>
+    </div>
+    <p class="xfoot">More arriving through the week.</p>
+  </section>
+<!-- /BUILD:CHRISTMAS -->
+
   <div class="controls">
     <div class="crow">
       <input id="q" type="search" placeholder="Search topics and titles" aria-label="Search">
@@ -531,11 +569,11 @@
         <summary class="chip newbtn">Latest posts</summary>
 <!-- BUILD:LATEST -->
         <div class="menu">
+          <a class="mi newitem" href="fiction-00-welcome.html"><span class="newtag">New</span><i class="md falu striped"></i>Fiction · what this is</a>
           <a class="mi newitem" href="the-first-child.html"><span class="newtag">New</span><i class="md falu striped"></i>Fiction · The first child</a>
           <a class="mi newitem" href="ai-and-you.html"><span class="newtag">New</span><i class="md graphite striped"></i>AI and You · for clinicians</a>
           <a class="mi newitem" href="ai-and-you-everyone.html"><span class="newtag">New</span><i class="md graphite striped"></i>AI and You · for everyone</a>
           <a class="mi newitem" href="anecdote-city-12-first-timer.html"><span class="newtag">New</span><i class="md indigo striped"></i>Anecdote City · First Timer</a>
-          <a class="mi newitem" href="anecdote-city-11-a-million-years.html"><span class="newtag">New</span><i class="md indigo striped"></i>Anecdote City · A Million Years</a>
         </div>
 <!-- /BUILD:LATEST -->
       </details>
@@ -553,7 +591,7 @@
           <button class="mi" data-t="neonatology"><i class="md topic"></i>Neonatology<span class="tcount">10</span></button>
           <button class="mi" data-t="transplantation"><i class="md topic"></i>Transplantation<span class="tcount">4</span></button>
           <button class="mi" data-t="organ-donation"><i class="md topic"></i>Organ donation<span class="tcount">6</span></button>
-          <button class="mi" data-t="standing"><i class="md topic"></i>Any time<span class="tcount">41</span></button>
+          <button class="mi" data-t="standing"><i class="md topic"></i>Any time<span class="tcount">42</span></button>
         </div>
 <!-- /BUILD:TOPICS -->
       </details>
@@ -882,7 +920,7 @@
             <li class="row sepia" data-series="journal" data-k="and antibodies antiphospholipid archives asia bronchial bronchoscopy cast chest confounders dense deteriorated deterioration developed disproportionate east emboli explained far filling film haemophilus his immune intermittent intracardiac kim korea macrolide mononuclear more mycoplasma nine-year-old not once one organism overshot park pediatric previously pulmonary recurrent response sceptically seoul severance sohn summarised systems than that the three thrombus was well what with yonsei you"><span class="rs">Journal club</span><span class="rn">99</span><a class="rt" href="journal-club-99-mycoplasma.html">When the child is worse than the film</a></li>
             <li class="row violet" data-series="students" data-k="adenotonsillar agreed almost-adult and are beginnings brave call chance child diabetic expected first from growth handlebar has hip history knee learned localise mycoplasma nights not passive poiseuille referred roughly science self-harm six someone streptococcus students&#x27; taking that the this three tiers twelve undress what who will you your"><span class="rs">Medical Students</span><span class="rn">4</span><a class="rt" href="med-students-04-school-age.html">The school-age child</a></li>
             <li class="row peppermint striped" data-series="dental" data-k="airway amoxicillin and are arf australians avulsed avulsion before blade change clindamycin closes dental dentist dentistry dentition disease doxycycline endocarditis everybody files fluoride fluorosis fools for has heart hour incisor incisors laryngoscopy loose milk mixed molar molars mouth nations new not permanent phenytoin poisons prophylaxis replant rheumatic root series six-year teeth that the tooth toothpaste which you"><span class="rs">The Dental Files</span><span class="rn">1</span><a class="rt" href="dental-01-school-age.html">Open wide</a></li>
-            <li class="row ledger striped" data-series="admin" data-k="about accreditation actually administration administrators and are avenue averaged can can&#x27;t cannot changed comes commission commonwealth communication credentialing delineating delineation deterioration disclosure district excellence filed flags for form framework from garling get happened has honestly hospital hospitals how incident inquiry june money new not privileges proposal role sac scope series something standards that the thing trainees what where why you your"><span class="rs">Administrators&#x27; Avenue</span><span class="rn">1</span><a class="rt" href="admin-01-school-age.html">Who decided that?</a></li>
+            <li class="row ledger striped" data-series="admin" data-k="about accreditation actually administration administrators and are avenue averaged can can&#x27;t cannot changed comes commission commonwealth communication credentialing delineating delineation deterioration disclosure district excellence filed flags for form framework from garling get happened has honestly hospital how incident inquiry june money new not privileges proposal recognising role sac scope series something standards that the thing trainees what where why you your"><span class="rs">Administrators&#x27; Avenue</span><span class="rn">1</span><a class="rt" href="admin-01-school-age.html">Who decided that?</a></li>
             <li class="row bleu" data-series="coin" data-k="age ambulance ami and answers arabic blue brand c&#x27;est call chennai coin costs differently doctor does doliprane dublin emergency faux for france français gets gumbaynggirr injured intoxication lyon matters medicalised médecin nine-year-old not panadol paracetamol poisoning pour prehospital qui regulating régulateur régulation réguler scene superdiversity system tagalog that the this triage une what who you"><span class="rs">Le coin français</span><span class="rn">3</span><a class="rt" href="coin-francais-03-medecin-regulateur.html">Le médecin régulateur</a></li>
             <li class="row neva striped" data-series="russia" data-k="alexandra alexei alfonso alice anastasia and anna approved april arabic aspirin asturias bleed boy column europe famous from gene gilliard god had haemophilia have hemgenix hip infante massie medicine most new not nowhere out ras rasputin retroperitoneal rogaev russia russian secret sequencing settled show source spa story telegram that the tsarevich turns victoria vyrubova was with you"><span class="rs">Russia House</span><span class="rn">1</span><a class="rt" href="russia-house-01-tsarevich.html">The boy who was a state secret</a></li>
             <li class="row nero" data-series="literary" data-k="afternoon amendment and barrie barrie&#x27;s boy boys britain brother century children copyright david davies designs died ending english family for gift got grow his irony james kingdom kirriemuir later law literary llewelyn margaret memoir mother never not ogilvy ormond over pan parliament patents pays perpetuity peter recovered still strangest street that the thirteen this wendy west who winter would you"><span class="rs">The Literary Edge</span><span class="rn">2</span><a class="rt" href="literary-edge-02-peter-pan.html">The boy who would not grow up</a></li>
@@ -991,7 +1029,7 @@
         <summary>
           <span class="tname">Any time. Not tied to a particular topic grouping</span>
           <span class="tdots"><i class="dot terracotta" title="ICU Book Club"></i><i class="dot claret striped" title="Senior Intensivists&#x27; Salon"></i><i class="dot amethyst" title="Procedures"></i><i class="dot falu" title="Swedeside"></i><i class="dot laurel" title="Notable Doctors"></i><i class="dot graphite striped" title="AI and You"></i><i class="dot falu striped" title="Fiction"></i><i class="dot pine" title="CICM First Part"></i><i class="dot juniper" title="ACRRM StAMPS"></i><i class="dot heather striped" title="Your Presentations"></i><i class="dot indigo striped" title="Anecdote City"></i></span>
-          <span class="tcount">41 pieces</span>
+          <span class="tcount">42 pieces</span>
         </summary>
         <ul class="rows">
             <li class="row terracotta" data-series="bookclub" data-k="access almost and around bbc body book brains built cape column culture decoration draw every forming fringe has have instrument interiors jonathan london lying machinery metaphor miller miller&#x27;s new not our out own rigoletto that the thirteen-part was what whatever you"><span class="rs">ICU Book Club</span><span class="rn">1</span><a class="rt" href="book-club-01-the-body-in-question.html">The Body in Question</a></li>
@@ -1011,6 +1049,7 @@
             <li class="row laurel" data-series="doctors" data-k="accompaniment after all and ansel anyway boat bus butaro called cange cost cost-effective death developing duke farmer found frontières grove haiti harvard health herz imagination kim lake later mitnick multidrug-resistant médecins nations nominate nominated north not notable objection one orange organization outcomes partners patient paul peru properly published put péligre ran reader sentence somebody sum that the them thirteen treated treating tuberculosis virtual was who with world years"><span class="rs">Notable Doctors</span><span class="rn">2</span><a class="rt" href="doctors-02-farmer.html">A failure of imagination</a></li>
             <li class="row graphite striped" data-series="ai" data-k="about administration ago and are asks assembled assistant australian between blind builder catch chain chatbot citation confident consultant decision diagnosis difference disagreement dose exactly exams fabrication families feature feedback figure five foot for framer hallucination has here incident-report interpreter-ready interrogation inversion learning like line literature llm machine maker marker’s methods moment more not note nothing one other out papers parts patient plain-language plausible probe problem prompt prompts put puts rather reading reference regulation rehearsal rewrite seen sits socratic spot stale-knowledge starting study talking teaching ten than that the there thing this thousand times together tone tools translate tutorial twenty twenty-five viva what where which why with worth writes you"><span class="rs">AI and You</span><span class="rn">1</span><a class="rt" href="ai-and-you.html">AI and You — for clinicians</a></li>
             <li class="row graphite striped" data-series="ai" data-k="almost already and appointment appointments are ask asking being calm carer catches chatbot consent conversation conversations decoder disagreement eleven family five for forget forgot four fourteen genuinely get good hardest have having healthdirect instead into jargon keep knowing letter letters licensed machine medical mentions messily minutes monday never news-story nobody not numbers one ones parts patient prescribed probably prompt prompts put question ring seen simplicity something symptom symptoms ten tend that the these they things thorough tools typed uncertain understood victoria what which with words worth you your"><span class="rs">AI and You</span><span class="rn">2</span><a class="rt" href="ai-and-you-everyone.html">AI and You — for everyone</a></li>
+            <li class="row falu striped" data-series="fiction" data-k="all almost and anecdote anybody belongs can cannot christmas city comment commons contribute creative eve everything fiction fictionalised for happened have here honest invitation lot makes medicine nobody not observer people piece pieces promise quietly reserved rest rights series shelf short shows sit site stay stories story submit that the under warning weakening what while why without words write writing you"><span class="rs">Fiction</span><span class="rn">0</span><a class="rt" href="fiction-00-welcome.html">Fiction — what this is</a></li>
             <li class="row falu striped" data-series="fiction" data-k="about absolutely altered and anywhere assess assessed because bed bobby buick calhoun carmel cerebral child christmas christmases cornwell could crutches cry dad daughter decided despite didn’t disability done drawn earlier edge eleven eve every family father fiction first for from grandma had handicapped hands has have head her his home individually jack jill john life lizabeth lizzie lizzie’s margie medical mrs mum names night not nothing observer officials only out paediatrician palsy park perthes published reprint robert same scheduled school seat seen set shift since sits story stringer teach ten that the told was wheelchair who will with written years you"><span class="rs">Fiction</span><span class="rn">1</span><a class="rt" href="the-first-child.html">The first child</a></li>
             <li class="row pine" data-series="cicm-first" data-k="accredited and application are avoided axes breadth candidates chance cicm component diagrams discover eligibility examining fee focus for format gate graphs handwriting heroic marker multiple not organised pen recall rewarding sane sittings that the they vague venues you"><span class="rs">CICM First Part</span><span class="rn">1</span><a class="rt" href="exam-cicm-first-01-the-shape-of-the-thing.html">The shape of the thing</a></li>
             <li class="row pine" data-series="cicm-first" data-k="anaesthesia anaesthetist anatomy and antidotes are birkett boron boulpaep breadth calculate candidates cicm classify compare concepts contexts define entries flagged for gastrointestinal haematological immunology multiplies not objectives online outline pharmacokinetics relate subsections texts that the verbs what you"><span class="rs">CICM First Part</span><span class="rn">2</span><a class="rt" href="exam-cicm-first-02-the-syllabus.html">The syllabus, in one sitting</a></li>
