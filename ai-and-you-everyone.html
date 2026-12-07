@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICU AND YOU &middot; AI and You &mdash; for everyone</title>
+<meta name="description" content="What these tools are genuinely good for when you are the patient, the parent or the person in the waiting room &mdash; fourteen things worth asking, five things worth knowing, and the one question you should never put to a machine.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1B2A33">
+<meta property="og:site_name" content="ICU AND YOU">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ICU AND YOU &middot; AI and You &mdash; for everyone">
+<meta property="og:description" content="These tools are good at helping you prepare, understand and remember. They are no good at all at telling you whether to go to hospital. Here is the difference.">
+<meta property="og:image" content="https://icuandyou.com/share-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --paper:#FBF9F5; --ink:#1B2A33; --muted:#6B6E73; --rule:#D9DDE2;
+    --graphite:#44505C; --graphitetint:#EDF0F3; --graphiteink:#2E3842;
+    --rust:#A8442A; --rusttint:#F9EDE7;
+    --moss:#4C6B4A; --mosstint:#EAF1E9;
+    --gold:#A8721E; --goldtint:#FBF1DC;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#E4E8EC;color:var(--ink);
+    font:400 18px/1.68 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    -webkit-text-size-adjust:100%;}
+  .sheet{max-width:760px;margin:0 auto;background:var(--paper);
+    box-shadow:0 1px 40px rgba(27,42,51,.11);}
+
+  header.top{padding:42px 40px 28px;border-bottom:1px solid var(--rule)}
+  .topseries,.tophome{display:inline-block;margin:0 0 16px 9px;padding:7px 16px;border-radius:20px;
+    border:1px solid currentColor;opacity:.62;text-decoration:none;color:inherit;
+    font:600 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.09em;
+    text-transform:uppercase;transition:opacity .12s ease}
+  .tophome{margin-left:0}
+  .topseries:hover,.tophome:hover{opacity:1}
+  .eyebrow{font:500 11.5px/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+  .eyebrow a.mast,.eyebrow a.serlink{color:inherit;text-decoration:none;
+    border-bottom:1px solid transparent}
+  .eyebrow a.mast:hover,.eyebrow a.serlink:hover{border-bottom-color:currentColor}
+  h1{font-size:35px;line-height:1.14;margin:0 0 8px;font-weight:400;letter-spacing:-.012em}
+  .kicker{color:var(--muted);margin:0;font-size:17px}
+
+  .pad{padding:34px 40px}
+  p{margin:0 0 18px}
+  .lede{font-size:21px;line-height:1.5;margin:0 0 22px}
+  b.term{font-weight:600;color:var(--graphite)}
+
+  h2.sub{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--graphite);margin:38px 0 8px;
+    padding-bottom:8px;border-bottom:1px solid var(--rule)}
+  p.intro{color:#3B4450;font-size:17px;margin:0 0 22px}
+
+  /* Same prompt component as the clinical page, a shade larger here. */
+  .pr{margin:0 0 24px;padding:0 0 22px;border-bottom:1px solid #E7EBEF}
+  .pr:last-child{border-bottom:0;padding-bottom:0;margin-bottom:0}
+  .pr h3{margin:0 0 7px;font:600 17px 'Helvetica Neue',Arial,sans-serif;
+    color:var(--graphiteink);line-height:1.35}
+  .pr h3 .n{display:inline-block;min-width:25px;color:var(--graphite);font-weight:700}
+  .pr .why{margin:0 0 11px;font-size:16.5px;line-height:1.58;color:#3B4450}
+  .pt{margin:0;padding:15px 18px;background:#F2F5F7;border-left:3px solid var(--graphite);
+    border-radius:0 6px 6px 0;white-space:pre-wrap;word-break:break-word;
+    font:400 15px/1.62 'Helvetica Neue',Arial,sans-serif;color:#2B3540}
+  .pt + .after{margin:9px 0 0;font:400 15px/1.55 'Helvetica Neue',Arial,sans-serif;
+    color:var(--muted)}
+
+  ul.know{list-style:none;margin:0 0 20px;padding:0}
+  ul.know li{position:relative;padding:11px 0 11px 30px;border-bottom:1px solid #E7EBEF;
+    font-size:17px;line-height:1.56}
+  ul.know li:last-child{border-bottom:0}
+  ul.know li::before{content:"";position:absolute;left:4px;top:19px;width:9px;height:9px;
+    border-radius:50%;background:var(--graphite);opacity:.55}
+  ul.know b{font-weight:600;color:var(--graphiteink)}
+
+  .box{margin:0 0 20px;padding:22px 26px;border-radius:0 8px 8px 0}
+  .box .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;margin:0 0 9px}
+  .box p:last-child{margin:0}
+  .red{background:var(--rusttint);border-left:4px solid var(--rust)} .red .lab{color:var(--rust)}
+  .grn{background:var(--mosstint);border-left:4px solid var(--moss)} .grn .lab{color:var(--moss)}
+  .amb{background:var(--goldtint);border-left:4px solid var(--gold)} .amb .lab{color:var(--gold)}
+  .box.red .big{font-size:20px;line-height:1.45;margin:0 0 14px;font-weight:600}
+  ul.ring{list-style:none;margin:14px 0 0;padding:0}
+  ul.ring li{padding:7px 0;border-top:1px solid rgba(168,68,42,.2);font-size:17px;line-height:1.5}
+  ul.ring b{font-weight:700;color:var(--rust)}
+
+  .crosslink{margin:30px 0 0;padding:19px 22px;background:#F2F5F7;
+    border:1px solid var(--rule);border-radius:9px;font-size:16.5px;line-height:1.55}
+  .crosslink p{margin:0}
+  .crosslink a{color:var(--graphite);font-weight:600;
+    border-bottom:1px solid currentColor;text-decoration:none}
+
+  .challenge{margin:0;padding:28px 32px;background:var(--rusttint);border-left:5px solid var(--rust)}
+  .challenge h2{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--rust);margin:0 0 13px}
+  .ask{font-size:20px;line-height:1.5;margin:0 0 12px;font-style:italic}
+  .btn{display:inline-block;margin:6px 0 12px;padding:15px 30px;background:var(--rust);
+    color:#FDF8F5;text-decoration:none;border-radius:30px;font-style:normal;
+    font:600 15px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.03em}
+  .btn:hover{background:#8A3620}
+  .btn:focus-visible{outline:3px solid var(--graphite);outline-offset:3px}
+  .fallback{font:400 14px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);margin:0}
+  .fallback a{color:var(--rust)}
+
+  footer{padding:24px 40px 42px;border-top:1px solid var(--rule);
+    font:400 13px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);text-align:center;line-height:1.7}
+  .subline{margin:0 0 14px;padding:0 0 13px;border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 14.5px/1.55 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    max-width:56ch;margin-left:auto;margin-right:auto}
+  .subline a{font-weight:500;border-bottom:1px solid currentColor;
+    text-decoration:none;color:inherit}
+  .firstpub{display:block;margin:0 0 10px;padding-bottom:9px;
+    border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.06em;opacity:.72}
+  .home{display:inline-block;margin:0 0 14px;padding:8px 18px;border-radius:20px;
+    border:1px solid var(--rule);background:#EFF2F5;color:var(--graphite);text-decoration:none;
+    font:600 12.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.05em}
+  .home:hover{background:var(--graphite);border-color:var(--graphite);color:#F6F8FA}
+  .mine{display:inline-block;margin:9px 0 0;opacity:.78;font-size:.94em}
+  .srcs{font-size:12.5px;line-height:1.6}
+  .srcs a{color:inherit}
+  .rights{display:block;max-width:62ch;margin:13px auto 0;padding-top:12px;
+    border-top:1px solid rgba(0,0,0,.09);font-size:12px;line-height:1.6;opacity:.82}
+  .rights a{color:inherit}
+
+  @media (max-width:640px){
+    header.top,.pad,footer{padding-left:20px;padding-right:20px}
+    .challenge{padding:22px 20px} .box{padding:18px 20px}
+    h1{font-size:27px} body{font-size:17px} .lede{font-size:19px} .ask{font-size:18.5px}
+    .box.red .big{font-size:18.5px}
+    .pt{font-size:14.5px;padding:13px 15px}
+    .pr h3{font-size:16.5px}
+  }
+  @media print{ body{background:#fff} .sheet{box-shadow:none;max-width:none} }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="top">
+    <a class="tophome" href="./">&larr;&nbsp; Home</a>
+    <a class="topseries" href="ai-and-you.html">The version for clinicians</a>
+    <p class="eyebrow"><a class="mast" href="./">ICU and You</a> &nbsp;&#183;&nbsp; <a class="serlink" href="./?s=ai">AI and You</a></p>
+    <h1>AI and You</h1>
+    <p class="kicker">What these tools are good for when you are the patient &mdash; and the one thing never to ask</p>
+  </header>
+
+  <div class="pad">
+    <p class="lede">You have probably already typed something into one of these. Almost everybody has,
+      and almost nobody mentions it at the appointment.</p>
+
+    <p>I am not going to tell you not to. These tools are genuinely useful for some of the hardest
+      parts of being a patient, and the hardest parts are not the medical ones. They are the ten
+      minutes you get with a doctor and the four things you wanted to ask and forgot. The letter that
+      arrives with eleven words in it you have never seen. The conversation with your family that you
+      keep not having.</p>
+
+    <p>Those are the things on this page. But there is one thing to get out of the way first, because
+      it is the only one on here that could hurt you.</p>
+
+    <div class="box red">
+      <span class="lab">Never ask it this</span>
+      <p class="big">&ldquo;Should I go to hospital?&rdquo;</p>
+      <p>Nor &ldquo;is this serious?&rdquo;, nor &ldquo;can this wait until Monday?&rdquo;. Not because
+        it will refuse &mdash; it will answer, and the answer will sound calm and reasonable and
+        thorough.</p>
+      <p>That calm, reasonable, thorough voice is a writing style. It is not a measure of how right
+        the thing is, and it reads exactly the same when it is wrong. Meanwhile it cannot take your
+        pulse, cannot look at your colour, cannot feel your abdomen, and cannot see the thing an
+        experienced nurse notices in the first four seconds and cannot quite put into words. The
+        whole business of deciding how sick somebody is happens through a door the machine cannot
+        get through.</p>
+      <p>If you want to know whether to be seen, ask someone who can be held responsible for the
+        answer:</p>
+      <ul class="ring">
+        <li><b>000</b> &mdash; if someone is struggling to breathe, unresponsive, having a fit,
+          bleeding badly, or you think this might be a heart attack or a stroke. Do not look anything
+          up first.</li>
+        <li><b>healthdirect, 1800 022 222</b> &mdash; a registered nurse, any hour of the day or
+          night, anywhere in Australia. In Victoria the same number answers as NURSE-ON-CALL.</li>
+        <li><b>Your general practice</b> &mdash; including after hours, when most have an
+          arrangement that will get you to somebody.</li>
+      </ul>
+    </div>
+
+    <p>With that said, here is what these tools are actually good at.</p>
+
+    <h2 class="sub">Five things worth knowing first</h2>
+
+    <ul class="know">
+      <li><b>It cannot examine you.</b> Everything it says is based on your description, and your
+        description is the weakest part of the chain.</li>
+      <li><b>It does not know your history.</b> Not your medicines, not your allergies, not your
+        results, not the operation you had in 1998 &mdash; unless you tell it, and it has no way of
+        checking anything you tell it.</li>
+      <li><b>It will agree with you if you push.</b> Press it twice and it will often soften or
+        reverse. That is a feature of how it is built, not a sign that you were right.</li>
+      <li><b>It is confident in exactly the same way whether it is right or wrong.</b> There is no
+        change in tone. This is the single most important thing on this page.</li>
+      <li><b>It may be out of date.</b> These systems are trained up to a point in time, and medicine
+        keeps moving after that point.</li>
+    </ul>
+
+    <h2 class="sub">Before you see someone</h2>
+    <p class="intro">This is where these tools earn their keep. Walking in prepared changes the
+      appointment more than anything else you can control.</p>
+
+    <div class="pr">
+      <h3><span class="n">1.</span> Three questions, in the right order</h3>
+      <p class="why">The commonest thing that goes wrong in a short appointment is that the most
+        important question gets asked last, or not at all. Write everything down messily and let the
+        machine do the sorting.</p>
+      <p class="pt">I have an appointment with [who] about [what]. Here is everything I am worried about, in no particular order: [write it all out, messily, as it comes]. Help me turn this into the three questions I most need answered, in the order I should ask them. Keep each one short enough to say out loud.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">2.</span> Describe it properly</h3>
+      <p class="why">Doctors are trained to ask a particular set of questions about a symptom. If you
+        have thought about those answers beforehand you will give a far better account, and a better
+        account genuinely leads to better care. Insist it asks you one question at a time.</p>
+      <p class="pt">Help me describe this symptom accurately for a doctor. Ask me questions one at a time &mdash; when it started, what it feels like, where exactly it is, what makes it better or worse, anything that goes with it, and anything else a doctor would want to know. Wait for each answer. At the end, give me one short paragraph I can read out.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">3.</span> What to ask about a new medicine</h3>
+      <p class="why">Note what this asks for: the questions, not the answers. Whether to take a
+        medicine is between you and the person who prescribed it.</p>
+      <p class="pt">I have been prescribed [medicine] for [condition]. What questions should I ask my pharmacist or my GP about it? Do not tell me whether to take it &mdash; just give me the questions, including the ones people usually forget.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">4.</span> Taking someone else to an appointment</h3>
+      <p class="why">If you are the person who drives your mother to her appointments, you already
+        know the particular difficulty: her questions and your questions are not the same, and yours
+        tend to win.</p>
+      <p class="pt">I am taking my [relative] to an appointment about [what]. They find these appointments hard and tend to go quiet. Help me prepare: what to bring, what to write down beforehand, and how to make sure their questions get asked rather than mine.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">5.</span> Before you agree to a procedure</h3>
+      <p class="why">The question almost nobody asks is the first one in this list: what happens if I
+        do nothing. It is a reasonable question and a good doctor will welcome it.</p>
+      <p class="pt">I have been offered [procedure]. What should I ask before I agree to it? Include the questions people usually forget &mdash; what happens if I do nothing, what the recovery actually involves, what the alternatives are, and who will be doing it.</p>
+    </div>
+
+    <h2 class="sub">After you have seen someone</h2>
+    <p class="intro">Just as useful, and much less used. Most of what goes wrong in a consultation
+      goes wrong in the remembering.</p>
+
+    <div class="pr">
+      <h3><span class="n">6.</span> Explain this letter</h3>
+      <p class="why">Specialists&rsquo; letters are written to other doctors, which is why they read the way
+        they do. There is nothing wrong with needing them translated.</p>
+      <p class="pt">Here is a letter from my specialist. Explain it in plain English, paragraph by paragraph. Then list every word in it that I should probably ask about, with a one-sentence explanation of each.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">7.</span> Write down what you understood</h3>
+      <p class="why">This one catches real misunderstandings, and it catches them while there is still
+        time to fix them. Take the result back and check it.</p>
+      <p class="pt">I have just been told the following, as best I remember it: [what you remember]. Help me write it down clearly so I can take it back and check I have it right. Mark anything where my version sounds like it might be a misunderstanding rather than what was actually said.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">8.</span> The jargon decoder</h3>
+      <p class="why">Keep it going over weeks. A list of your own words, in your own file, is worth
+        more than looking each one up and forgetting it.</p>
+      <p class="pt">Here are some words from my notes and letters: [list]. Explain each one in a sentence, in plain English. I will keep adding to this list as more turn up.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">9.</span> What a test actually measures</h3>
+      <p class="why">Read the instruction at the end carefully. What a test is <em>for</em> is general
+        knowledge. What <em>your</em> result means depends on everything about you, and that is a
+        conversation with a person.</p>
+      <p class="pt">What does a [test name] measure, and why would a doctor order one? What should I ask about my result when I get it? Do not tell me what my own numbers mean.</p>
+    </div>
+
+    <h2 class="sub">The harder conversations</h2>
+    <p class="intro">This is the part of the page I care most about, and the part people are most
+      surprised to find useful.</p>
+
+    <div class="pr">
+      <h3><span class="n">10.</span> Before a family meeting</h3>
+      <p class="why">If you have been asked to a meeting with an intensive care team, you are about to
+        have one of the more important conversations of your life, probably exhausted, and almost
+        certainly without knowing what the words mean. An hour beforehand with this is worth having.</p>
+      <p class="pt">My family has been asked to a meeting with the intensive care team about my [relative]. What is likely to be discussed at a meeting like this? What do the terms they might use mean? And help me work out what I want to say and what I want to ask.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">11.</span> Working out what you would want</h3>
+      <p class="why">Most people have never put this into words, and the reason is almost always that
+        they do not know where to start rather than that they do not want to. Being asked one question
+        at a time is what makes this possible. Then tell your family &mdash; that is the part that
+        matters, not the document.</p>
+      <p class="pt">Help me think through what I would want if I became seriously ill and could not speak for myself. Ask me one question at a time rather than giving me a list, and do not rush me. At the end, help me put it into words I could actually say to my family.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">12.</span> Explaining it to an older relative</h3>
+      <p class="why">The hard part is not simplicity. It is simplicity that does not condescend, which
+        is a writing problem, and writing problems are what these tools are for.</p>
+      <p class="pt">Here is something I need to explain to my mother, who is 84, sharp, and does not like being talked down to. Rewrite it in language she will accept as well as understand. Keep anything that is uncertain sounding uncertain.</p>
+    </div>
+
+    <h2 class="sub">Making sense of what you read</h2>
+
+    <div class="pr">
+      <h3><span class="n">13.</span> The news-story test</h3>
+      <p class="why">A good habit for anything health-related you see in the news, and a surprisingly
+        good way to learn how medical evidence works.</p>
+      <p class="pt">A news story says [claim]. What would I need to know to judge whether that is solid? What questions would a careful person ask about a story like this &mdash; about who was studied, how many, for how long, and who paid for it?</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">14.</span> Why two doctors might disagree</h3>
+      <p class="why">Disagreement between doctors is distressing because it looks like one of them must
+        be incompetent. Usually it is not that. Understanding why reasonable people differ makes the
+        next conversation much easier.</p>
+      <p class="pt">Two doctors have given me different advice about [what]. Help me understand why well-trained, reasonable people might genuinely disagree about something like this &mdash; and what questions would help me understand each of their positions properly.</p>
+    </div>
+
+    <div class="box amb" style="margin-top:34px">
+      <span class="lab">One last thing</span>
+      <p>Tell your doctor you have been using it. Not as a confession &mdash; there is nothing to
+        confess &mdash; but because &ldquo;I read something that said X, and I did not know what to
+        make of it&rdquo; is a useful thing for them to know, and because the thing you read may have
+        been wrong in a way that is worth clearing up.</p>
+      <p>Most of us would far rather have that conversation than not.</p>
+    </div>
+
+    <div class="crosslink">
+      <p>There is a companion page for doctors, nurses and students:
+        <a href="ai-and-you.html">AI and You &mdash; for clinicians</a>. You are very welcome to read
+        it. It is mostly about how we try to catch these tools out, which you may find either
+        reassuring or alarming.</p>
+    </div>
+  </div>
+
+  <div class="challenge">
+    <h2>Challenge for you</h2>
+    <p class="ask">What did you ask it, and did it help?</p>
+    <p>I would like to know what people are actually using these tools for when they are unwell or
+      frightened or sitting in a waiting room. What did you ask? Did it help you, or did it make
+      things worse? Did it tell you something that turned out to be wrong?</p>
+    <p>That last one especially. If a machine told you something confidently and wrongly about your
+      own health, I would like to hear it &mdash; anonymously is completely fine, and it may help
+      somebody else.</p>
+    <p><a class="btn" href="mailto:icuandyou@icloud.com?subject=AI%20and%20You%20-%20my%20experience&body=What%20I%20asked%3A%0D%0A%0D%0A%0D%0AWhether%20it%20helped%3A%0D%0A%0D%0A%0D%0AAnything%20it%20got%20wrong%3A%0D%0A%0D%0A%0D%0AAnything%20you%20should%20add%20to%20the%20page%3A%0D%0A%0D%0A%0D%0A---%0D%0A%0D%0AName%20%28optional%20%E2%80%94%20anonymous%20is%20fine%29%3A%0D%0A%0D%0A---%0D%0A%0D%0AThinking%20about%20this%20ICU%20AND%20YOU%20page%20overall%20%E2%80%94%20was%20it%20useful%20to%20you%2C%20or%20would%20it%20be%20useful%20to%20others%3F%0D%0A">Tell me about it</a></p>
+      <p class="fallback" style="margin-bottom:9px">How you are credited is entirely your call &mdash; by name, by initials, or not at all &mdash; whether you write the piece or I do, and whether I quote you or simply say who sent something in; nothing of yours goes up with your name on it unless you have said yes.</p>
+    <p class="fallback">The button opens a reply straight to me. If your device blocks it, write to
+      <a href="mailto:icuandyou@icloud.com">icuandyou@icloud.com</a> instead.</p>
+  </div>
+
+  <footer>
+    <span class="firstpub">First published December 2026 &nbsp;&#183;&nbsp; a standing page, revised as these tools change</span>
+    <p class="subline">Two emails a week &mdash; the Friday newsletter for all subscribers, and, for clinical subscribers,
+      the mind map and puzzles the moment they go up on Tuesday. Occasional announcements of new
+      features as they arrive. What went up and why it mattered, the best of your replies, and
+      original feature stories, news and views. <a href="https://joinlist.com/f/5adad2d6">Come and join us</a>.</p>
+    <a class="home" href="./">&larr; &nbsp;All of ICU AND YOU</a><br>
+    ICU AND YOU &nbsp;&#183;&nbsp; AI and You, for everyone<br>
+    <span class="srcs">The healthdirect helpline number and its hours are from
+      <cite>healthdirect Australia</cite>, checked December 2026. This page is general information
+      about how to use a general-purpose tool. It is not medical advice, it is not a substitute for
+      seeing somebody, and nothing on it can tell you how unwell you are.</span>
+
+    <span class="rights">Licensed CC BY-NC-SA 4.0, like everything on this site except Anecdote City.
+      Take it, print it, put it in a waiting room, translate it &mdash; just say where it came from
+      and keep it free. I have no commercial relationship with any company that makes these tools,
+      and nothing here is an endorsement of any particular one.</span>
+    <span class="mine">Michael Sutherland</span>
+  </footer>
+
+</div>
+<script data-goatcounter="https://icuandyou.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

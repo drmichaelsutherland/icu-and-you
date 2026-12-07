@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICU AND YOU &middot; AI and You &mdash; for clinicians</title>
+<meta name="description" content="Using a confident machine without being fooled by it. Twenty-five prompts for clinical work, study, teaching and reading the literature &mdash; starting with the five that catch it out. None of them asks the machine for a dose, a diagnosis or a decision, and that is deliberate.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1B2A33">
+<meta property="og:site_name" content="ICU AND YOU">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ICU AND YOU &middot; AI and You &mdash; for clinicians">
+<meta property="og:description" content="It writes like a consultant. That is the problem, not the feature. Twenty-five prompts, starting with the five that catch it out.">
+<meta property="og:image" content="https://icuandyou.com/share-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --paper:#FBF9F5; --ink:#1B2A33; --muted:#6B6E73; --rule:#D9DDE2;
+    --graphite:#44505C; --graphitetint:#EDF0F3; --graphiteink:#2E3842;
+    --rust:#A8442A; --rusttint:#F9EDE7;
+    --moss:#4C6B4A; --mosstint:#EAF1E9;
+    --gold:#A8721E; --goldtint:#FBF1DC;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#E4E8EC;color:var(--ink);
+    font:400 17px/1.64 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    -webkit-text-size-adjust:100%;}
+  .sheet{max-width:800px;margin:0 auto;background:var(--paper);
+    box-shadow:0 1px 40px rgba(27,42,51,.11);}
+
+  header.top{padding:42px 40px 28px;border-bottom:1px solid var(--rule)}
+  .topseries,.tophome{display:inline-block;margin:0 0 16px 9px;padding:7px 16px;border-radius:20px;
+    border:1px solid currentColor;opacity:.62;text-decoration:none;color:inherit;
+    font:600 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.09em;
+    text-transform:uppercase;transition:opacity .12s ease}
+  .tophome{margin-left:0}
+  .topseries:hover,.tophome:hover{opacity:1}
+  .eyebrow{font:500 11.5px/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+  .eyebrow a.mast,.eyebrow a.serlink{color:inherit;text-decoration:none;
+    border-bottom:1px solid transparent}
+  .eyebrow a.mast:hover,.eyebrow a.serlink:hover{border-bottom-color:currentColor}
+  h1{font-size:35px;line-height:1.14;margin:0 0 8px;font-weight:400;letter-spacing:-.012em}
+  .kicker{color:var(--muted);margin:0;font-size:16.5px}
+
+  .pad{padding:34px 40px}
+  p{margin:0 0 17px}
+  .lede{font-size:20px;line-height:1.5;margin:0 0 22px}
+  b.term{font-weight:600;color:var(--graphite)}
+
+  h2.sub{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--graphite);margin:38px 0 8px;
+    padding-bottom:8px;border-bottom:1px solid var(--rule)}
+  p.intro{color:#3B4450;font-size:16.5px;margin:0 0 22px}
+
+  /* A prompt. The name and the reasoning are prose; the prompt itself is set
+     apart so it can be selected in one gesture, and pre-wrap so a long line
+     folds rather than scrolling the whole page sideways on a phone. */
+  .pr{margin:0 0 23px;padding:0 0 21px;border-bottom:1px solid #E7EBEF}
+  .pr:last-child{border-bottom:0;padding-bottom:0;margin-bottom:0}
+  .pr h3{margin:0 0 7px;font:600 16.5px 'Helvetica Neue',Arial,sans-serif;
+    color:var(--graphiteink);line-height:1.35}
+  .pr h3 .n{display:inline-block;min-width:25px;color:var(--graphite);font-weight:700}
+  .pr .why{margin:0 0 11px;font-size:16px;line-height:1.56;color:#3B4450}
+  .pt{margin:0;padding:15px 18px;background:#F2F5F7;border-left:3px solid var(--graphite);
+    border-radius:0 6px 6px 0;white-space:pre-wrap;word-break:break-word;
+    font:400 14.5px/1.62 'Helvetica Neue',Arial,sans-serif;color:#2B3540}
+  .pt + .after{margin:9px 0 0;font:400 14.5px/1.55 'Helvetica Neue',Arial,sans-serif;
+    color:var(--muted)}
+
+  .box{margin:0 0 20px;padding:20px 24px;border-radius:0 8px 8px 0}
+  .box .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;margin:0 0 9px}
+  .box p:last-child{margin:0}
+  .red{background:var(--rusttint);border-left:4px solid var(--rust)} .red .lab{color:var(--rust)}
+  .grn{background:var(--mosstint);border-left:4px solid var(--moss)} .grn .lab{color:var(--moss)}
+  .amb{background:var(--goldtint);border-left:4px solid var(--gold)} .amb .lab{color:var(--gold)}
+
+  .crosslink{margin:30px 0 0;padding:19px 22px;background:#F2F5F7;
+    border:1px solid var(--rule);border-radius:9px;font-size:16px;line-height:1.55}
+  .crosslink p{margin:0}
+  .crosslink a{color:var(--graphite);font-weight:600;
+    border-bottom:1px solid currentColor;text-decoration:none}
+
+  .challenge{margin:0;padding:28px 32px;background:var(--rusttint);border-left:5px solid var(--rust)}
+  .challenge h2{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--rust);margin:0 0 13px}
+  .ask{font-size:19.5px;line-height:1.5;margin:0 0 12px;font-style:italic}
+  .btn{display:inline-block;margin:6px 0 12px;padding:15px 30px;background:var(--rust);
+    color:#FDF8F5;text-decoration:none;border-radius:30px;font-style:normal;
+    font:600 15px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.03em}
+  .btn:hover{background:#8A3620}
+  .btn:focus-visible{outline:3px solid var(--graphite);outline-offset:3px}
+  .fallback{font:400 13.5px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);margin:0}
+  .fallback a{color:var(--rust)}
+
+  footer{padding:24px 40px 42px;border-top:1px solid var(--rule);
+    font:400 13px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);text-align:center;line-height:1.7}
+  .subline{margin:0 0 14px;padding:0 0 13px;border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 14.5px/1.55 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    max-width:56ch;margin-left:auto;margin-right:auto}
+  .subline a{font-weight:500;border-bottom:1px solid currentColor;
+    text-decoration:none;color:inherit}
+  .firstpub{display:block;margin:0 0 10px;padding-bottom:9px;
+    border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.06em;opacity:.72}
+  .home{display:inline-block;margin:0 0 14px;padding:8px 18px;border-radius:20px;
+    border:1px solid var(--rule);background:#EFF2F5;color:var(--graphite);text-decoration:none;
+    font:600 12.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.05em}
+  .home:hover{background:var(--graphite);border-color:var(--graphite);color:#F6F8FA}
+  .mine{display:inline-block;margin:9px 0 0;opacity:.78;font-size:.94em}
+  .srcs{font-size:12.5px;line-height:1.6}
+  .srcs a{color:inherit}
+  .rights{display:block;max-width:62ch;margin:13px auto 0;padding-top:12px;
+    border-top:1px solid rgba(0,0,0,.09);font-size:12px;line-height:1.6;opacity:.82}
+  .rights a{color:inherit}
+
+  @media (max-width:640px){
+    header.top,.pad,footer{padding-left:20px;padding-right:20px}
+    .challenge{padding:22px 20px}
+    h1{font-size:27px} body{font-size:16.5px} .lede{font-size:18.5px} .ask{font-size:18px}
+    .pt{font-size:14px;padding:13px 15px}
+    .pr h3{font-size:16px}
+  }
+  @media print{ body{background:#fff} .sheet{box-shadow:none;max-width:none} }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="top">
+    <a class="tophome" href="./">&larr;&nbsp; Home</a>
+    <a class="topseries" href="ai-and-you-everyone.html">The version for everyone</a>
+    <p class="eyebrow"><a class="mast" href="./">ICU and You</a> &nbsp;&#183;&nbsp; <a class="serlink" href="./?s=ai">AI and You</a></p>
+    <h1>AI and You</h1>
+    <p class="kicker">Using a confident machine without being fooled by it &mdash; the clinical version</p>
+  </header>
+
+  <div class="pad">
+    <p class="lede">It writes like a consultant. That is the problem, not the feature.</p>
+
+    <p>These tools produce prose with the cadence of someone who has thought about the question for
+      thirty years. Measured, qualified in the right places, willing to say &ldquo;it depends&rdquo;.
+      That register is a writing style. It is not a measure of whether the content is right, and
+      there is no tonal difference whatsoever between a figure the machine has seen ten thousand
+      times and one it has assembled out of plausible parts a moment ago.</p>
+
+    <p>Which is a genuinely new problem. We are all reasonably good at discounting a confident
+      colleague who is often wrong, because we have met them and we remember. We have no instinct at
+      all for a stranger who is confident uniformly, on everything, including the things it is
+      inventing. The usual cues are simply absent.</p>
+
+    <p>So this page is not a list of clever prompts. It starts with five ways to catch the thing out,
+      because those are worth more than the other twenty put together, and because a prompt library
+      without them is a way of being wrong faster. The rest are the jobs I think these tools are
+      actually good at &mdash; and they are mostly jobs of <em>structure</em>: turning something you
+      already know into a case, a question, a plainer sentence, a chronology.</p>
+
+    <p>One thing you will notice by its absence. <b class="term">Nothing on this page asks the machine
+      for a dose, a diagnosis, or a decision about a patient in front of you.</b> That is deliberate,
+      and there is a note on it at the foot.</p>
+
+    <h2 class="sub">First, five ways to catch it out</h2>
+    <p class="intro">If you take nothing else from this page, take these. Each one is a habit rather
+      than a trick, and each one has caught something real for me.</p>
+
+    <div class="pr">
+      <h3><span class="n">1.</span> The source demand</h3>
+      <p class="why">The single highest-yield instruction. It does not stop fabrication, but it makes
+        fabrication visible, because the machine will often tell you it is estimating if you give it
+        a place to say so.</p>
+      <p class="pt">For every number, dose, percentage or date in your answer, tell me on a separate line where it came from &mdash; a named guideline, a named trial, or your own estimate. Mark anything you are not confident about as uncertain. Do not give me a number you cannot attribute.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">2.</span> The fabrication test</h3>
+      <p class="why">Invented references are the failure mode that has embarrassed the most people in
+        print, and they are trivially detectable: you look them up. Every time, not the first few
+        times until you relax.</p>
+      <p class="pt">Give me the three most important papers behind that answer, with first author, journal, year and DOI. For each one, tell me separately how confident you are that the reference exists exactly as you have written it.</p>
+      <p class="after">Then go and find all three. A DOI that resolves to nothing is the tell.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">3.</span> What would change your answer</h3>
+      <p class="why">This separates knowing from performing better than anything else I have tried.
+        A model with real purchase on a topic can tell you what would overturn its answer. One that
+        is improvising produces vagueness, because there is no structure underneath to interrogate.</p>
+      <p class="pt">What would have to be true for your answer to be wrong? What single piece of information, if I gave it to you, would most change what you have just told me?</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">4.</span> The disagreement probe</h3>
+      <p class="why">The default register is agreeable, and agreeableness is indistinguishable from
+        consensus until you go looking. This is also how you find out whether a question you thought
+        was settled is actually contested.</p>
+      <p class="pt">Argue the opposite of what you just told me, as strongly as a well-informed specialist who disagrees with you would argue it. Then tell me which of their points you cannot answer.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">5.</span> The stale-knowledge check</h3>
+      <p class="why">Guidance moves, and a model&rsquo;s training has an end date it does not always
+        volunteer. In our business the gap between &ldquo;what was true when this thing was trained&rdquo;
+        and &ldquo;what is true on the ward this morning&rdquo; is exactly where the harm lives.</p>
+      <p class="pt">What about this topic is most likely to have changed since your training data ends? Where specifically should I check the current position before I rely on any of this?</p>
+    </div>
+
+    <h2 class="sub">Learning and exams</h2>
+    <p class="intro">The common failure here is asking to be taught, which gets you a competent
+      lecture you will not remember. Everything below makes you do the work instead.</p>
+
+    <div class="pr">
+      <h3><span class="n">6.</span> Viva practice</h3>
+      <p class="why">Most people get a wall of text because they asked for one. The instruction that
+        makes this work is <em>one question at a time, and stop</em>.</p>
+      <p class="pt">You are a CICM examiner. Examine me on [topic]. Ask one question, then stop and wait. Do not give me the answer, and do not move to the next question, until I have answered. After each of my answers, tell me what a pass answer would have contained that mine did not. Keep going for ten questions.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">7.</span> Explain it three ways</h3>
+      <p class="why">Teaches you the depth lever, which is the single most useful control on these
+        tools and the one most people never touch.</p>
+      <p class="pt">Explain [topic] three times: once for a second-year medical student, once for an ICU registrar, and once as a model exam answer. Then tell me what you left out of the first two, and why.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">8.</span> The Socratic inversion</h3>
+      <p class="why">You explain, it interrupts. Uncomfortable, and far and away the most efficient
+        way I have found of locating the holes in something I thought I knew.</p>
+      <p class="pt">I am going to explain [topic] to you. Interrupt me the moment I say something that is wrong, vague, or unsupported &mdash; do not wait until the end, and do not be polite about it. Here goes: [your explanation].</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">9.</span> Card maker</h3>
+      <p class="why">The constraints are the point. Without them you get fifteen essay questions.</p>
+      <p class="pt">Turn [topic] into fifteen question-and-answer pairs. One fact per question. No compound questions, nothing answerable yes or no, and no question whose answer is a list of more than three items.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">10.</span> Answer structure, not answer</h3>
+      <p class="why">What candidates actually lack at the exam is not content but shape &mdash; and
+        shape is something these tools are reliably good at, because it is a question about form.</p>
+      <p class="pt">For this syllabus item, give me the structure of a strong answer: the headings, the order, and roughly what proportion of the answer each part should be. Do not write the answer itself.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">11.</span> The blind spot</h3>
+      <p class="why">Note the framing. Not the facts you do not know &mdash; the ones you are
+        confident about and should not be. This is for your own study, at a desk, and not a
+        substitute for asking someone senior about a patient.</p>
+      <p class="pt">What do people at registrar level reliably get wrong about [topic]? Not the things they know they do not know &mdash; the things they are confident about that are not quite right.</p>
+    </div>
+
+    <h2 class="sub">Teaching</h2>
+    <p class="intro">This is where I get the most out of these tools, by a wide margin. Preparation is
+      structural work, and structural work is what they do well.</p>
+
+    <div class="pr">
+      <h3><span class="n">12.</span> Teaching case builder</h3>
+      <p class="why">The instruction to label the teaching point separately is what makes the output
+        usable &mdash; otherwise the answer is embedded in the case and you cannot run it.</p>
+      <p class="pt">Build me a teaching case on [topic] that unfolds in four stages. At each stage give the information the group receives, the decision they have to make, and &mdash; separately, labelled for me and not for them &mdash; the teaching point that stage exists to deliver.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">13.</span> What will they get wrong</h3>
+      <p class="why">Ten minutes with this before a tutorial changes the tutorial. Asking for the
+        revealing question, not just the misconception, is what makes it practical.</p>
+      <p class="pt">I am about to teach [topic] to [level]. List the five misconceptions this group most commonly holds, and for each one, the question I could ask that would reveal it.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">14.</span> Guideline into tutorial</h3>
+      <p class="why">The useful constraint is &ldquo;no slides&rdquo;. Ask for a session and you get
+        slides; ask for questions in order and you get a session.</p>
+      <p class="pt">Turn this guideline into a twenty-minute small-group session. Give me six questions, in order, that would get the group to the guideline&rsquo;s conclusions themselves. No slides and no lecture.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">15.</span> Marker&rsquo;s companion</h3>
+      <p class="why">Writing the criteria before you write the task improves the task. It also tells
+        you quickly whether what you have set is actually assessable.</p>
+      <p class="pt">Here is an assessment task. Draft the marking criteria a careful marker would use: the bands, what distinguishes each band from the one below, and the three things a candidate is most likely to leave out.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">16.</span> Feedback rehearsal</h3>
+      <p class="why">The one instruction that matters is <em>do not make this easy for me</em>, because
+        the default is a trainee who accepts everything gracefully, which is no rehearsal at all.</p>
+      <p class="pt">I have to give difficult feedback to a trainee about [issue]. You are the trainee. Respond as they plausibly would &mdash; defensive, or upset, or agreeing far too readily to get out of the room. Do not make this easy for me. I will start.</p>
+    </div>
+
+    <h2 class="sub">Reading the literature</h2>
+    <p class="intro">Not summarising papers, which it does adequately and which you should be doing
+      yourself anyway. Interrogating them, which is harder and more useful.</p>
+
+    <div class="pr">
+      <h3><span class="n">17.</span> The methods interrogation</h3>
+      <p class="why">Ask this <em>before</em> you read the paper. You then read it looking for
+        something, which is a different and better kind of reading.</p>
+      <p class="pt">Here is an abstract. Before I read the paper: what would I need to see in the methods before I believed this conclusion? And what would make me put it down?</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">18.</span> What&rsquo;s missing</h3>
+      <p class="why">Absence is the hardest thing to notice unaided, and a reasonable machine is
+        decent at listing what a study of this shape would normally have reported.</p>
+      <p class="pt">What does this paper not report that it should have? Consider outcomes it may have measured and not shown, subgroups it may have looked at, and harms.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">19.</span> Translate the statistics</h3>
+      <p class="why">A relative risk reduction is a sales document. This turns it back into something
+        you could say to a patient. Check the arithmetic &mdash; it is checkable, so check it.</p>
+      <p class="pt">Restate this result in absolute terms. Give me the absolute risk difference, the number needed to treat or harm, and tell me in plain words what the confidence interval does and does not rule out. Show your working.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">20.</span> The citation chain</h3>
+      <p class="why">Treat the output as a list of things to verify rather than an answer. Used that
+        way it is a decent map of where to look next.</p>
+      <p class="pt">This paper&rsquo;s central claim rests on earlier work. Name the papers it depends on, and tell me whether each has held up, been contradicted, or never been replicated. Flag any of these you are not confident about.</p>
+    </div>
+
+    <h2 class="sub">Talking to patients and families</h2>
+    <p class="intro">Drafting and rehearsal only. What you actually say in the room is yours.</p>
+
+    <div class="pr">
+      <h3><span class="n">21.</span> Plain-language rewrite</h3>
+      <p class="why">The clause that matters is the one forbidding it to make things more certain than
+        they are. Simplification eats qualifications unless you stop it.</p>
+      <p class="pt">Rewrite this for a family member with no medical background, at about a Year 8 reading level. Keep every clinically important qualification &mdash; do not make it more certain than it is. Then list the words you removed and what you put in their place.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">22.</span> Family meeting rehearsal</h3>
+      <p class="why">The three questions you would least like to be asked are the whole value of this.
+        They are almost always the ones that get asked.</p>
+      <p class="pt">I have a family meeting about [situation]. Help me plan it: what I need to say first, what they are most likely to ask, and the three questions I would least like to be asked. For each of those three, what would an honest answer sound like?</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">23.</span> Interpreter-ready</h3>
+      <p class="why">Anything that depends on a turn of phrase does not survive interpretation. We
+        write and speak in idiom without noticing until it is being relayed.</p>
+      <p class="pt">Simplify this so it survives interpretation: short sentences, one idea each, no idioms, no metaphors, and nothing that depends on a turn of phrase.</p>
+    </div>
+
+    <h2 class="sub">Writing and administration</h2>
+    <p class="intro">The dullest category and possibly the most useful.</p>
+
+    <div class="pr">
+      <h3><span class="n">24.</span> The incident-report framer</h3>
+      <p class="why">Separating what happened from what you think happened is most of the work of a
+        decent incident report, and the hardest part to do on your own material. The instruction about
+        unestablished times earns its place every time.</p>
+      <p class="pt">Here are my notes on what happened. Turn them into a chronology. Put the facts in one column and anything that is inference, assumption or opinion in another. Tell me every point where my notes do not actually establish a time.</p>
+    </div>
+
+    <div class="pr">
+      <h3><span class="n">25.</span> Policy against practice</h3>
+      <p class="why">The useful part is the three-way sort. Drift, deliberate adaptation and a gap in
+        the protocol need completely different responses, and they look identical on a ward round.</p>
+      <p class="pt">Here is our local protocol, and here is a description of what we actually do. List every divergence, and for each one say whether it looks like drift, a deliberate local adaptation, or a gap in the protocol.</p>
+    </div>
+
+    <div class="box red" style="margin-top:34px">
+      <span class="lab">What is not on this page, and why</span>
+      <p>No prompt here asks for a dose, a diagnosis, or a decision about a patient in front of you.
+        Not because the machine would refuse &mdash; it would answer, fluently, and the answer would
+        read well.</p>
+      <p>Two reasons. The first is practical: the question is what you would be checking that answer
+        against, and if the honest answer is nothing, you have outsourced the one thing you are
+        actually paid for. The second is that Australian regulation draws a line in almost exactly
+        this place. Software that supports a clinical decision can sit outside medical-device
+        regulation only if it does not make the decision, and only if it <em>displays the guidelines,
+        calculations or logic behind its recommendations so you can verify them as you use it</em>.
+        The Therapeutic Goods Administration names opaque reasoning as disqualifying. A model that
+        cannot show you its working is, on that test, not a decision-support tool at all.</p>
+      <p>Use it on the things above &mdash; structure, rehearsal, translation, interrogation &mdash;
+        and keep the clinical decision where it belongs.</p>
+    </div>
+
+    <div class="crosslink">
+      <p>There is a companion page written for patients, families and anyone who is not a clinician:
+        <a href="ai-and-you-everyone.html">AI and You &mdash; for everyone</a>. It covers different
+        ground, and the one question it tells people never to ask a machine is worth knowing about if
+        you are ever on the receiving end of the answer.</p>
+    </div>
+  </div>
+
+  <div class="challenge">
+    <h2>Challenge for you</h2>
+    <p class="ask">Which of these actually worked, and what did it get wrong?</p>
+    <p>I would like this page to get better, and the only way that happens is if people who have tried
+      these tell me what happened. Which prompt earned its place? Which one produced something
+      useless? And has one of them ever handed you a confident, plausible, completely wrong answer
+      that you nearly accepted?</p>
+    <p>That last category is the most valuable thing you could send me. I will add the good ones, with
+      the credit you choose or none at all.</p>
+    <p><a class="btn" href="mailto:icuandyou@icloud.com?subject=AI%20and%20You%20-%20what%20happened&body=The%20prompt%20I%20tried%20%28number%20or%20name%29%3A%0D%0A%0D%0A%0D%0AWhat%20it%20produced%3A%0D%0A%0D%0A%0D%0AWhether%20it%20was%20any%20good%3A%0D%0A%0D%0A%0D%0AAnything%20confidently%20wrong%20I%20nearly%20accepted%3A%0D%0A%0D%0A%0D%0AA%20prompt%20of%20my%20own%20worth%20adding%3A%0D%0A%0D%0A%0D%0A---%0D%0A%0D%0AName%20%28optional%29%3A%0D%0A%0D%0A---%0D%0A%0D%0AThinking%20about%20this%20ICU%20AND%20YOU%20page%20overall%20%E2%80%94%20was%20it%20useful%20to%20you%2C%20or%20would%20it%20be%20useful%20to%20others%3F%0D%0A">Tell me what happened</a></p>
+      <p class="fallback" style="margin-bottom:9px">How you are credited is entirely your call &mdash; by name, by initials, or not at all &mdash; whether you write the piece or I do, and whether I quote you or simply say who sent something in; nothing of yours goes up with your name on it unless you have said yes.</p>
+    <p class="fallback">The button opens a reply straight to me. If your device blocks it, write to
+      <a href="mailto:icuandyou@icloud.com">icuandyou@icloud.com</a> instead.</p>
+  </div>
+
+  <footer>
+    <span class="firstpub">First published December 2026 &nbsp;&#183;&nbsp; a standing page, revised as these tools change</span>
+    <p class="subline">Two emails a week &mdash; the Friday newsletter for all subscribers, and, for clinical subscribers,
+      the mind map and puzzles the moment they go up on Tuesday. Occasional announcements of new
+      features as they arrive. What went up and why it mattered, the best of your replies, and
+      original feature stories, news and views. <a href="https://joinlist.com/f/5adad2d6">Come and join us</a>.</p>
+    <a class="home" href="./">&larr; &nbsp;All of ICU AND YOU</a><br>
+    ICU AND YOU &nbsp;&#183;&nbsp; AI and You, for clinicians<br>
+    <span class="srcs">On the regulatory position: Therapeutic Goods Administration,
+      <cite>Understanding clinical decision support software</cite> (October 2025), and the amended
+      exemption wording in force from 1 November 2026. This page is general educational content about
+      how to use a general-purpose tool. It is not clinical decision support software, it gives no
+      clinical recommendations, and nothing on it should be used to make a decision about a
+      patient.</span>
+
+    <span class="rights">Licensed CC BY-NC-SA 4.0, like everything on this site except Anecdote City.
+      Take it, use it in your own teaching, change it to suit your unit &mdash; just say where it came
+      from and keep it free. I have no commercial relationship with any company that makes these
+      tools, and nothing on this page is an endorsement of any particular one.</span>
+    <span class="mine">Michael Sutherland</span>
+  </footer>
+
+</div>
+<script data-goatcounter="https://icuandyou.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

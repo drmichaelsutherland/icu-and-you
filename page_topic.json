@@ -220,6 +220,11 @@
    "Notable Doctors",
    "laurel",
    "doctors"
+  ],
+  "ai": [
+   "AI and You",
+   "graphite striped",
+   "other"
   ]
  },
  "pages": [
@@ -2135,9 +2140,49 @@
    "badge": "Anecdote City",
    "link_label": "Open",
    "blurb": "A fifth-year medical student on rotation from Adelaide, a city that is an acquired taste, and a labour suite containing a formidable flock of midwives who have seen all of it before and are therefore free to be funny about it. A young woman the same age as him, just arrived by boat from Vietnam, with no notes and no history. His first delivery — and then a repair taken out and re-done because the two halves of a mole would not line up. With a note on what the piece quietly records: that a cut which was close to routine when he was taught it is not routine now, and that a paradigm can turn over completely inside a single working life."
+  },
+  {
+   "file": "ai-and-you.html",
+   "series": "ai",
+   "colour": "graphite striped",
+   "number": "1",
+   "title": "AI and You — for clinicians",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "AI and You",
+   "link_label": "Open",
+   "keywords": "ai prompt prompts chatbot llm machine assistant hallucination fabrication reference viva teaching feedback literature",
+   "blurb": "It writes like a consultant, and that is the problem rather than the feature — there is no difference in tone between a figure it has seen ten thousand times and one it assembled out of plausible parts a moment ago. Twenty-five prompts for study, teaching, reading papers and talking to families, starting with the five that catch the thing out, which are worth more than the other twenty put together. Nothing here asks for a dose, a diagnosis or a decision about a patient, and there is a note at the foot on why that line sits exactly where Australian regulation puts it."
+  },
+  {
+   "file": "ai-and-you-everyone.html",
+   "series": "ai",
+   "colour": "graphite striped",
+   "number": "2",
+   "title": "AI and You — for everyone",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "AI and You",
+   "link_label": "Open",
+   "keywords": "ai prompt prompts chatbot patient family carer appointment symptoms letter jargon consent healthdirect",
+   "blurb": "You have probably already typed something into one of these, and almost nobody mentions it at the appointment. What they are genuinely good at is the hardest parts of being a patient, which are not the medical ones — the ten minutes you get and the four things you forgot to ask, the letter with eleven words you have never seen, the conversation with your family you keep not having. Fourteen things worth asking, five things worth knowing, and the one question never to put to a machine, with the numbers to ring instead."
   }
  ],
  "latest": [
+  {
+   "file": "ai-and-you.html",
+   "colour": "graphite striped",
+   "label": "AI and You · for clinicians"
+  },
+  {
+   "file": "ai-and-you-everyone.html",
+   "colour": "graphite striped",
+   "label": "AI and You · for everyone"
+  },
   {
    "file": "anecdote-city-12-first-timer.html",
    "colour": "indigo striped",
@@ -2152,16 +2197,6 @@
    "file": "procedures-07-femoral-lines.html",
    "colour": "amethyst",
    "label": "Procedures · Femoral lines"
-  },
-  {
-   "file": "anecdote-city-10-in-the-waiting-room-waiting.html",
-   "colour": "indigo striped",
-   "label": "Anecdote City · In the Waiting Room, Waiting"
-  },
-  {
-   "file": "registrars-06-thyroid-emergencies.html",
-   "colour": "heather striped",
-   "label": "Your Presentations · Thyroid emergencies"
   }
  ],
  "topten": [
