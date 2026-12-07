@@ -2272,10 +2272,30 @@
     "date": "Tuesday 22nd December",
     "what": "The Year \u2014 intensive care in 2026",
     "emphasis": true
+   },
+   {
+    "date": "Tuesday 5th January",
+    "what": "The history of intensive care",
+    "emphasis": true
+   },
+   {
+    "date": "Tuesday 19th January",
+    "what": "The future of intensive care",
+    "emphasis": true
+   },
+   {
+    "date": "Tuesday 2nd February",
+    "what": "Starting out in ICU",
+    "emphasis": true
+   },
+   {
+    "date": "Tuesday 16th February",
+    "what": "The age ladder resumes \u2014 young seniors, 60 to 75",
+    "emphasis": true
    }
   ],
-  "note_lead": "Holiday pace from 6 November.",
-  "note": "New material keeps arriving, just further apart \u2014 the full fortnightly programme resumes at the end of January."
+  "note_lead": "Holiday pace through December.",
+  "note": "New material keeps arriving, just a little further apart \u2014 and the full fortnightly programme resumes on Tuesday 5th January."
  },
  "christmas": {
   "label": "Christmas and ICU",
