@@ -401,15 +401,56 @@ def build_christmas(m):
     return "\n".join(out)
 
 
+# What the last build hid, and what survived, so main() can report it.
+# A module-level counter rather than a return value because the region
+# functions all share one signature and nothing else needs changing.
+TEASER_HIDDEN = []
+TEASER_SHOWN = 0
+
+
 def build_teaser(m):
     """The 'Coming next' strip. Hand-edited until Aug 2026, and the thing most
-    likely to go stale; generated from the manifest now."""
+    likely to go stale; generated from the manifest now.
+
+    December 2026: a line may carry "until", an ISO date. It shows up to and
+    including that day and disappears the morning after, so the strip cannot
+    sit there in February promising something that happened in December. The
+    visible wording in "date" is left exactly as written -- that is prose, and
+    "Tuesday 15th – Friday 18th December" is not a date a machine should be
+    parsing. A line with no "until" always shows.
+    """
+    global TEASER_HIDDEN, TEASER_SHOWN
+    TEASER_HIDDEN, TEASER_SHOWN = [], 0
     t = m.get("teaser")
     if not t:
         return '      <p class="teaser"></p>'
+
+    today = datetime.date.today()
+    live = []
+    for ln in t.get("lines", []):
+        u = ln.get("until")
+        if u and datetime.date.fromisoformat(u) < today:
+            TEASER_HIDDEN.append(ln["date"])
+            continue
+        live.append(ln)
+    TEASER_SHOWN = len(live)
+
+    note = t.get("note")
+    # Nothing left to come: show the standing note on its own rather than a
+    # "Coming next" heading with a blank under it. An empty heading says the
+    # site has stopped, which is the one thing the strip exists to deny.
+    if not live:
+        if not note:
+            return '      <p class="teaser"></p>'
+        lead = t.get("note_lead")
+        inner = (f'<b>{e(lead)}</b> {e(note)}' if lead else e(note))
+        return ('      <p class="teaser">\n'
+                f'        <span class="tn">{inner}</span>\n'
+                '      </p>')
+
     out = ['      <p class="teaser">',
            f'        <span class="tz">{e(t["label"])}</span>']
-    for ln in t["lines"]:
+    for ln in live:
         # "tt" is the large line — the topic. "tm" is the quieter one.
         # Emphasis follows the kind of event, not the position in the list,
         # so the lines stay in date order whatever is coming next.
@@ -699,6 +740,16 @@ def main():
     print(f"index.html rebuilt — this week: {n_week}, previous: {n_prev}, "
           f"latest: {len(m['latest'])}, top ten: {len(m['topten'])}")
     print("regions changed:", ", ".join(changed) if changed else "none")
+    # The teaser is the one region that rots silently, so say so out loud.
+    if TEASER_HIDDEN:
+        print("teaser: %d line(s) now past and hidden — %s"
+              % (len(TEASER_HIDDEN), "; ".join(TEASER_HIDDEN)))
+    if TEASER_SHOWN == 0:
+        print("teaser: *** NOTHING LEFT TO COME — the strip is down to its "
+              "standing note. Add dates before Friday. ***")
+    elif TEASER_SHOWN < 2:
+        print("teaser: *** only %d line left. Add dates before Friday. ***"
+              % TEASER_SHOWN)
 
 
 if __name__ == "__main__":

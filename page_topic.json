@@ -2261,35 +2261,42 @@
   "lines": [
    {
     "date": "Tuesday 8th December",
+    "until": "2026-12-08",
     "what": "Christmas and ICU",
     "emphasis": true
    },
    {
     "date": "Tuesday 15th \u2013 Friday 18th December",
+    "until": "2026-12-18",
     "what": "Site end-of-year feedback survey"
    },
    {
     "date": "Tuesday 22nd December",
+    "until": "2026-12-22",
     "what": "The Year \u2014 intensive care in 2026",
     "emphasis": true
    },
    {
     "date": "Tuesday 5th January",
+    "until": "2027-01-05",
     "what": "The history of intensive care",
     "emphasis": true
    },
    {
     "date": "Tuesday 19th January",
+    "until": "2027-01-19",
     "what": "The future of intensive care",
     "emphasis": true
    },
    {
     "date": "Tuesday 2nd February",
+    "until": "2027-02-02",
     "what": "Starting out in ICU",
     "emphasis": true
    },
    {
     "date": "Tuesday 16th February",
+    "until": "2027-02-16",
     "what": "The age ladder resumes \u2014 young seniors, 60 to 75",
     "emphasis": true
    }
