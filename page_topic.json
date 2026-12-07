@@ -225,6 +225,11 @@
    "AI and You",
    "graphite striped",
    "other"
+  ],
+  "fiction": [
+   "Fiction",
+   "falu striped",
+   "other"
   ]
  },
  "pages": [
@@ -2170,9 +2175,29 @@
    "link_label": "Open",
    "keywords": "ai prompt prompts chatbot patient family carer appointment symptoms letter jargon consent healthdirect",
    "blurb": "You have probably already typed something into one of these, and almost nobody mentions it at the appointment. What they are genuinely good at is the hardest parts of being a patient, which are not the medical ones — the ten minutes you get and the four things you forgot to ask, the letter with eleven words you have never seen, the conversation with your family you keep not having. Fourteen things worth asking, five things worth knowing, and the one question never to put to a machine, with the numbers to ring instead."
+  },
+  {
+   "file": "the-first-child.html",
+   "series": "fiction",
+   "colour": "falu striped",
+   "number": "1",
+   "title": "The first child",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "Fiction",
+   "link_label": "Read",
+   "keywords": "fiction story christmas cerebral palsy perthes disability wheelchair father family 1960 medical observer reprint",
+   "blurb": "A Christmas story, written for Christmas 1997 and set at Christmas 1960, first published in Medical Observer and not seen anywhere since. A father home from the night shift sits on the edge of his bed with his head in his hands, because the officials have decided to assess every handicapped child individually and have scheduled his daughter for Christmas Eve. Lizzie is eleven, has cerebral palsy, and is about to be assessed out of the only school that will teach her — by the same paediatrician who told her father, ten years earlier, that absolutely nothing could be done. Fiction, drawn from life, with the names altered."
   }
  ],
  "latest": [
+  {
+   "file": "the-first-child.html",
+   "colour": "falu striped",
+   "label": "Fiction · The first child"
+  },
   {
    "file": "ai-and-you.html",
    "colour": "graphite striped",
@@ -2192,11 +2217,6 @@
    "file": "anecdote-city-11-a-million-years.html",
    "colour": "indigo striped",
    "label": "Anecdote City · A Million Years"
-  },
-  {
-   "file": "procedures-07-femoral-lines.html",
-   "colour": "amethyst",
-   "label": "Procedures · Femoral lines"
   }
  ],
  "topten": [

@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICU AND YOU &middot; The first child &mdash; a Christmas story</title>
+<meta name="description" content="A Christmas story by Michael Sutherland, first published in Medical Observer on 12 December 1997. Christmas Eve, 1960: a father sitting on the edge of a bed with his head in his hands, a daughter with cerebral palsy about to be assessed out of her school, and the paediatrician who told him ten years earlier that nothing could be done.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1B2A33">
+<meta property="og:site_name" content="ICU AND YOU">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ICU AND YOU &middot; The first child &mdash; a Christmas story">
+<meta property="og:description" content="Christmas Eve, 1960. A father with his head in his hands, and an appointment nobody should have scheduled for Christmas Eve.">
+<meta property="og:image" content="https://icuandyou.com/share-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --paper:#FBF8F4; --ink:#241C18; --muted:#6E655E; --rule:#E0D6CC;
+    --falu:#6C2618; --falutint:#F6EBE8; --faluink:#4F1A0F;
+    --type:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#E9E0D7;color:var(--ink);
+    font:400 18px/1.7 var(--type);-webkit-text-size-adjust:100%;}
+  .sheet{max-width:720px;margin:0 auto;background:var(--paper);
+    box-shadow:0 1px 40px rgba(36,28,24,.13);}
+
+  header.top{padding:46px 44px 30px;border-bottom:1px solid var(--rule);text-align:center}
+  .topseries,.tophome{display:inline-block;margin:0 0 18px 9px;padding:7px 16px;border-radius:20px;
+    border:1px solid currentColor;opacity:.58;text-decoration:none;color:inherit;
+    font:600 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.09em;
+    text-transform:uppercase;transition:opacity .12s ease}
+  .tophome{margin-left:0}
+  .topseries:hover,.tophome:hover{opacity:1}
+  .eyebrow{font:500 11.5px/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 18px}
+  .eyebrow a.mast,.eyebrow a.serlink{color:inherit;text-decoration:none;
+    border-bottom:1px solid transparent}
+  .eyebrow a.mast:hover,.eyebrow a.serlink:hover{border-bottom-color:currentColor}
+  h1{font-size:42px;line-height:1.1;margin:0 0 10px;font-weight:400;
+    letter-spacing:-.014em;font-style:italic;color:var(--faluink)}
+  .kicker{color:var(--muted);margin:0 0 16px;font-size:16.5px;
+    font:500 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+  .provenance{margin:0;font-size:15px;color:var(--muted);font-style:italic}
+
+  /* A rule of three small diamonds, the way a magazine breaks a story. */
+  .brk{margin:30px auto;width:100%;text-align:center;color:var(--falu);opacity:.5;
+    font-size:13px;letter-spacing:1.1em;text-indent:1.1em}
+
+  .pad{padding:40px 44px}
+  p{margin:0 0 19px}
+  .lede{font-size:19.5px;line-height:1.6;margin:0 0 22px}
+  .lede::first-letter{float:left;font:400 62px/0.82 var(--type);color:var(--falu);
+    margin:6px 10px 0 0}
+  .say{margin:0 0 19px}
+
+  .note{margin:38px 0 0;padding:26px 30px;background:var(--falutint);
+    border-left:4px solid var(--falu)}
+  .note .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;margin:0 0 12px;color:var(--falu)}
+  .note p{margin:0 0 14px;font-size:16.5px;line-height:1.6}
+  .note p:last-child{margin:0}
+
+  .reply{margin:0;padding:30px 44px;background:#F4EEE8;border-top:1px solid var(--rule)}
+  .reply h2{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--falu);margin:0 0 13px}
+  .ask{font-size:19px;line-height:1.5;margin:0 0 13px;font-style:italic}
+  .reply p{font-size:16.5px}
+  .btn{display:inline-block;margin:8px 0 14px;padding:14px 30px;background:var(--falu);
+    color:#FBF6F3;text-decoration:none;border-radius:30px;font-style:normal;
+    font:600 15px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.03em}
+  .btn:hover{background:#561E12}
+  .btn:focus-visible{outline:3px solid var(--faluink);outline-offset:3px}
+  .fallback{font:400 13.5px/1.6 'Helvetica Neue',Arial,sans-serif;color:var(--muted);margin:0}
+  .fallback a{color:var(--falu)}
+
+  footer{padding:24px 44px 44px;border-top:1px solid var(--rule);
+    font:400 13px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);text-align:center;line-height:1.7}
+  .subline{margin:0 0 14px;padding:0 0 13px;border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 14.5px/1.55 var(--type);max-width:56ch;margin-left:auto;margin-right:auto}
+  .subline a{font-weight:500;border-bottom:1px solid currentColor;
+    text-decoration:none;color:inherit}
+  .firstpub{display:block;margin:0 0 10px;padding-bottom:9px;
+    border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.06em;opacity:.72}
+  .home{display:inline-block;margin:0 0 14px;padding:8px 18px;border-radius:20px;
+    border:1px solid var(--rule);background:#F5EFEA;color:var(--falu);text-decoration:none;
+    font:600 12.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.05em}
+  .home:hover{background:var(--falu);border-color:var(--falu);color:#FBF6F3}
+  .mine{display:inline-block;margin:9px 0 0;opacity:.78;font-size:.94em}
+  .srcs{font-size:12.5px;line-height:1.6}
+  .srcs a{color:inherit}
+  .rights{display:block;max-width:62ch;margin:13px auto 0;padding-top:12px;
+    border-top:1px solid rgba(0,0,0,.09);font-size:12px;line-height:1.6;opacity:.86}
+  .rights a{color:inherit}
+  .monogram{display:block;text-align:center;margin:34px 0 0;color:var(--falu);
+    opacity:.75;font:400 15px var(--type);font-style:italic;letter-spacing:.3em}
+
+  @media (max-width:640px){
+    header.top,.pad,footer,.reply{padding-left:21px;padding-right:21px}
+    .note{padding:21px 22px}
+    h1{font-size:31px} body{font-size:17px} .lede{font-size:18.5px}
+    .lede::first-letter{font-size:50px}
+    .ask{font-size:18px}
+  }
+  @media print{ body{background:#fff} .sheet{box-shadow:none;max-width:none}
+    .reply,.topseries,.tophome{display:none} }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="top">
+    <a class="tophome" href="./">&larr;&nbsp; Home</a>
+    <a class="topseries" href="./?s=fiction">All fiction</a>
+    <p class="eyebrow"><a class="mast" href="./">ICU and You</a> &nbsp;&#183;&nbsp; <a class="serlink" href="./?s=fiction">Fiction</a></p>
+    <h1>The first child</h1>
+    <p class="kicker">A Christmas story</p>
+    <p class="provenance">by Michael Sutherland &nbsp;&#183;&nbsp; first published in <cite>Medical Observer</cite>, 12 December 1997</p>
+  </header>
+
+  <div class="pad">
+
+    <p class="lede">Christmas Eve, 1960. Dad had things on his mind. Of course he always had things
+      on his mind, but this particular day there was something else, something different. He
+      didn&rsquo;t go straight to bed, as he usually did when he came home from the night shift. He
+      hardly said a word. Sat down. Something to eat. Cup of tea. Cigarette. Another cigarette. Into
+      his bedroom. Door closed. Something like half-expectant silence filling the house.</p>
+
+    <p>A wait of ten or fifteen minutes. Curious, I made my way to the front of the house. I could
+      see him in the bedroom still wearing work trousers, and a white singlet like no one wears any
+      more. His head was in his hands. It was rocking slowly backwards and forwards. You
+      couldn&rsquo;t really tell if the mood was contemplation, chagrin, mirth or sadness.</p>
+
+    <p class="say">&ldquo;There&rsquo;s something wrong with that baby.&rdquo;</p>
+
+    <p>The first child had come home to excitement and celebration, somehow making all things
+      possible. Lizabeth was a beautiful baby. All the love my parents, John and Carmel, had ever
+      felt, was suddenly there, present and enriching. But the unbridled joy did not last.</p>
+
+    <p>Grandma insisted &ldquo;there&rsquo;s something wrong with that baby&rdquo;, the
+      &ldquo;wrong&rdquo; tilt of the head, the &ldquo;wrong&rdquo; look in the eye, the
+      &ldquo;wrong&rdquo; sound of the cry.</p>
+
+    <p>Why? She looked the same as the baby down the street, and so-and-so&rsquo;s baby had a very
+      strange cry. But the mother&rsquo;s mother was right in her instinct.</p>
+
+    <p class="say">&ldquo;Cerebral palsy. Absolutely nothing I can do.&rdquo;</p>
+
+    <p>Robert Cornwell, prominent paediatrician, was a firm believer in the unadulterated facts.</p>
+
+    <p>Best that Lizabeth go to a &ldquo;home for cripples&rdquo;, then John and Carmel could get on
+      with life together. Lizzie, in need of lifelong, twenty-four hour care would be
+      &lsquo;society&rsquo;s burden&rsquo;.</p>
+
+    <p>But to abandon those you love is to throw away that inside you which is love. They took Lizzie
+      home.</p>
+
+    <p>Dad talked to her, watched her, listened to her, cared for her. At school age, he fought to
+      get her into a centre where there was some teaching for &ldquo;the more mildly
+      handicapped&rdquo; spastic children. He made sure we all talked to her, included her in life.
+      And he intuitively knew she was picking up on things, understanding things, and enjoying
+      things, even though she couldn&rsquo;t say it or show it by the use of her limbs.</p>
+
+    <p>Dad knew well before the professionals could decide that her active and knowing mind was
+      imprisoned in her body, and was sad because he knew. But he was happy too. He could make her
+      laugh, and he could hear her cry. And as time clicked by, and the invisible chains twisted
+      tighter and tighter around her arms and legs to further contort her little body, he became more
+      and more determined.</p>
+
+    <p>It was Lizabeth he was thinking about that Christmas Eve as he sat on the edge of the bed with
+      his head in his hands, gently rocking forwards and backwards.</p>
+
+    <p class="brk">&#9670;&#9670;&#9670;</p>
+
+    <p>It had been a tough year. Apart from Lizzie&rsquo;s slowly worsening physical condition, we
+      had the arrival of little Jack in August.</p>
+
+    <p>And my own problems, which began rather suddenly in March.</p>
+
+    <p>I was riding my bike along the footpath, trying to keep up with sisters Margie and Jill.
+      I&rsquo;m pretty sure I was gaining on them, when with a sudden jolt I tumbled over. As the
+      bike hit a small ditch, I felt a stab of pain centring on the bony area on the seat of my
+      pants. Not severe, but enough to command my attention. At the end of my fall I collected a
+      couple of minor scrapes to the arms and legs, but nothing more severe than that.</p>
+
+    <p>The real surprise came when I tried to get up. My legs would not hold me. Several attempts
+      failed. I just had to lie there, yelling to my sisters. Eventually they came back, and one of
+      them raced off for help. My dad and our next door neighbour Mr McIntosh carried me back home.
+      It was presumed that something had been broken but x-rays showed no fractures. Our doctor told
+      us that there was a little bruising around the hip joint, and I would be walking after a day or
+      two.</p>
+
+    <p>After a day or two I was worse, and after a week I could only manage two or three minutes of
+      limping from one spot to another.</p>
+
+    <p>I was taken to hospital. &ldquo;Perthes&rsquo; disease,&rdquo; said the visiting pommy
+      professor. &ldquo;You will need to treat this quite vigorously, quite vigorously indeed, with
+      enforced bed rest and intensive physiotherapy.&rdquo;</p>
+
+    <p>So I was strapped to a bed for three months. Twice a day, Dad and Mr McIntosh, with
+      instruction from Mrs Calhoun the physiotherapist, unstrapped my legs and performed a strange
+      tug-o-war. My trunk was fixed to the bed. The men took a leg each and pulled outwards towards
+      the end of the bed. Within my family this treatment became known as &ldquo;the rack&rdquo;.
+      Despite it, my legs got smaller and skinnier. Mrs Calhoun brought the parallel bars out. Hours
+      and hours, walking up the bars, walking down the bars. Traversing many miles, covering zero
+      distance.</p>
+
+    <p>Three months went by slowly but eventually the time came for parole. My parents, pressed by
+      officialdom to place me in a &lsquo;facility&rsquo; for another six months, defiantly took me
+      home. Bobby, the three-year-old, running in front. Jill and Margie holding hands. Mum pushing
+      Lizzie&rsquo;s wheelchair. Dad and Mr McIntosh chairlifting me out. Applause from the nurses. A
+      moment of triumph for me, although I&rsquo;m not sure why it felt that way. I guess all
+      escapees feel a little like that.</p>
+
+    <p>Once home, I got worse and it was back to the rack (at-home version) for a few weeks. It took
+      me a long time to work out that to succeed with my legs I had to concentrate on not trying too
+      hard. Eventually I showed some improvement, and by Christmas I could manage a couple of hours a
+      day on the crutches.</p>
+
+    <p>And so it was me, with my trusty crutches, who sidled (if you can do that with crutches)
+      around to peek at my Dad that Christmas Eve. What was he so worried about?</p>
+
+    <p>Mum walked into the bedroom.</p>
+
+    <p class="say">&ldquo;If the bigwigs have decided, I s&rsquo;pose there&rsquo;s nothing we can
+      do,&rdquo; she said.</p>
+
+    <p>He looked up, and he looked annoyed. He looked down.</p>
+
+    <p class="say">&ldquo;I can&rsquo;t let this happen. I don&rsquo;t want it to happen. I want to
+      have the power in my hands to stop it.&rdquo;</p>
+
+    <p class="brk">&#9670;&#9670;&#9670;</p>
+
+    <p>We were piled into the old Buick; Dad driving, Mum in front with baby Jack, rogues gallery in
+      the back. Lizzie was strapped in a special harness which held her body to the car seat. Her
+      head would sometimes loll about a bit, but with five of us in the back seat there was
+      conveniently little room to loll. My crutches were laid across all our knees, and though
+      inanimate they did most of the moving as someone leaned forward to look out of the window, or
+      to avoid their hair being pulled by Bobby.</p>
+
+    <p>Dad was tense. Leaning forward, smothering the steering wheel, he mostly said nothing, but
+      occasionally would shout towards the back &ldquo;shut up&rdquo;.</p>
+
+    <p>Over the past year the public spotlight had fallen on the centre which Lizzie attended. A lot
+      of money had been raised and now high-level planners had decided that only the very mildly
+      handicapped should be retained there: &ldquo;those that could be helped the most&rdquo;.
+      Children who could not speak or move their limbs, such as Lizzie, would be moved to a
+      &ldquo;more appropriate&rdquo; place. This meant a place without education or training. The
+      things my Dad had fought for could be wiped out with one sweep of the bureaucratic pen. Lizzie,
+      now just eleven years old, was in danger of losing a major source of help, just when she needed
+      it most.</p>
+
+    <p>The officials had decided to assess each handicapped child individually, and with an
+      incredible sense of bad timing, had scheduled Lizabeth on Christmas Eve.</p>
+
+    <p>All of us other kids were being bundled off to an aunt&rsquo;s place. After we had been
+      dropped off, Mum, Dad and Lizzie went on to the centre. They went through their usual routine.
+      Park the car. Mum to the back seat. Dad opens the boot to take out the special wheelchair. Dad
+      opens Lizzie&rsquo;s door. Mum pushes Lizzie along the seat towards the edge. Dad bends the
+      knees, and slides his hands underneath Lizzie. Lifts her up and across. Into the chair. Puts
+      the straps on. Locks the car.</p>
+
+    <p class="say">&ldquo;The child&rsquo;s name and age, please,&rdquo; said the lady at the front
+      desk. This surprised Dad because he&rsquo;d seen this lady many times before while taking
+      Lizzie to school.</p>
+
+    <p class="say">&ldquo;Lizabeth Stringer, eleven years old.&rdquo; Dad thought a question
+      addressed in a certain way required a reply in similar tones.</p>
+
+    <p>When their turn came they were guided down a corridor, struggled up half a dozen steps, and
+      then turned into a small office.</p>
+
+    <p class="brk">&#9670;&#9670;&#9670;</p>
+
+    <p>The doctor was sitting behind a desk, writing something. He motioned them to sit down. He
+      didn&rsquo;t look up.</p>
+
+    <p>But this limited view was enough for my Dad. It had been nearly ten years since he had seen Dr
+      Cornwell. He hadn&rsquo;t consciously thought about him in recent times, but there Cornwell
+      was, all along, in the back of Dad&rsquo;s mind.</p>
+
+    <p>And here he was again, in front of his eyes. Cornwell looked up, but no flash of recognition
+      appeared on his face.</p>
+
+    <p>He spoke quickly, and with assurance. He would need to take a few details of the history and
+      then fully examine the child. Dad didn&rsquo;t get an opportunity to remind him that they had
+      met before because Cornwell was talking so fast. It was Christmas Eve and the afternoon was
+      wearing on.</p>
+
+    <p>Cornwell was asking questions. Yes, a specialist had seen her at the time of initial
+      diagnosis. Yes, they had been told what the outlook was for the future. Yes, they had been
+      offered the option of sending Lizzie away for twenty-four-hour care in a home.</p>
+
+    <p>Dad was getting more and more edgy. The esteemed doctor didn&rsquo;t seem to realise that this
+      eleven year old girl was listening to every word, and was also very anxious about her
+      future.</p>
+
+    <p class="say">&ldquo;I&rsquo;d prefer to discuss some of these things in private, just you and
+      me,&rdquo; said Dad. &ldquo;Oh, certainly, of course. Of course we will do that,&rdquo; said
+      Cornwell, with a slight frown, inside an understanding look.</p>
+
+    <p>The examination of Lizzie was careful, meticulous.</p>
+
+    <p class="say">&ldquo;The nurse will help get Lizzie&rsquo;s clothes back on, while I make some
+      notes. Then I will speak to you first, Mr Stringer. I can clear up any issues that you wanted
+      to discuss privately, and then we&rsquo;ll have a chat with your good wife and Lizzie.&rdquo;</p>
+
+    <p>After a short time, Dad was summoned into another office.</p>
+
+    <p class="say">Cornwell began: &ldquo;Terrible scourge this cerebral palsy, John. I&rsquo;ve felt
+      frustrated by this disease throughout my career. We don&rsquo;t really know what causes it and&hellip;&rdquo;</p>
+
+    <p>He rambled on and on. To my Dad the voice began to sound distant, until his attention was
+      suddenly brought to order, as Cornwell said: &ldquo;I don&rsquo;t really think this is the best
+      place for her John. The great pity is that we didn&rsquo;t see her much, much earlier on, when
+      we could have done so much more.&rdquo;</p>
+
+    <p class="say">&ldquo;You don&rsquo;t remember me do you, Dr Cornwell?&rdquo;</p>
+
+    <p class="say">&ldquo;Have we met before?&rdquo;</p>
+
+    <p class="say">&ldquo;Yes. When you examined Lizzie ten years ago, you told me nothing could be
+      done.&rdquo;</p>
+
+    <p>An eerie silence.</p>
+
+    <p class="say">Dad continued: &ldquo;I don&rsquo;t blame you for that, and I didn&rsquo;t really
+      accept what you said then. And nor do I now. Lizzie deserves to stay in this school, and I
+      think what the directors are trying to do stinks.&rdquo;</p>
+
+    <p>Another long silence. Cornwell stood up, stared at Dad for a moment, turned around, and spoke
+      again while looking out of the window.</p>
+
+    <p class="say">&ldquo;Mr Stringer, my formal recommendation will be that your child remain in
+      this school for as long as you and she desire it.&rdquo;</p>
+
+    <p class="brk">&#9670;&#9670;&#9670;</p>
+
+    <p>It was a happy home that evening. We sang songs, and laughed hard. I was sitting in my
+      wheelchair, next to Lizzie, in hers. I was getting better, and she was not. But we both were
+      winning victories, and our bond felt very strong.</p>
+
+    <p>It seemed like the best Christmas of all. The magic had visited us, and was with us. The joy
+      was not just sugary-sweet, but hard-edged too. The celebration was not just of a day, but of
+      all times, and all things we share.</p>
+
+    <p>Late that night, the door opened and in came the man with the beard and the red suit. He told
+      us we were very special, and he wouldn&rsquo;t forget us. We cheered deliriously. Except
+      Lizzie. Her face lit up like a beacon, as she cried out in the way only she could. Her cry,
+      barely intelligible to some, filled our family lounge room that Christmas.</p>
+
+    <p class="monogram">mjs</p>
+
+    <div class="note">
+      <span class="lab">A note on this story</span>
+      <p>This is fiction, drawn from life. The names have been altered, and so have the details that
+        would make anybody identifiable.</p>
+      <p>It was written for Christmas 1997 and set at Christmas 1960, which puts three Christmases
+        between the night it describes and the one you are reading it in. <cite>Medical
+        Observer</cite>, the paper that first published it, ran from 1987 until February 2026, when
+        it was retired into <cite>Australian Doctor</cite>. This is its first appearance anywhere
+        since.</p>
+      <p>The language of 1960 is left as it was written. A &ldquo;home for cripples&rdquo;, the
+        &ldquo;more mildly handicapped&rdquo;, &ldquo;spastic children&rdquo;, &ldquo;those that
+        could be helped the most&rdquo; &mdash; these were the official words of the time, and most
+        of them sit in the story inside the quotation marks they deserve. Softening them now would
+        take the weight out of what the story is about, which is a father in a singlet arguing with
+        an institution that had already decided his daughter was not worth teaching.</p>
+      <p>One printer&rsquo;s error has been silently corrected.</p>
+    </div>
+  </div>
+
+  <div class="reply">
+    <h2>If it brought something back</h2>
+    <p class="ask">Whose Christmas does this remind you of?</p>
+    <p>Most families have a year when the thing that was supposed to be decided elsewhere got decided
+      at the kitchen table instead, by somebody who would not let it go. If this brought one of those
+      back, I would like to hear about it.</p>
+    <p><a class="btn" href="mailto:icuandyou@icloud.com?subject=The%20first%20child&body=What%20it%20brought%20back%3A%0D%0A%0D%0A%0D%0A%0D%0A---%0D%0A%0D%0AName%20%28optional%20%E2%80%94%20anonymous%20is%20fine%29%3A%0D%0A%0D%0A---%0D%0A%0D%0AThinking%20about%20this%20ICU%20AND%20YOU%20page%20overall%20%E2%80%94%20was%20it%20useful%20to%20you%2C%20or%20would%20it%20be%20useful%20to%20others%3F%0D%0A">Tell me</a></p>
+    <p class="fallback" style="margin-bottom:9px">How you are credited is entirely your call &mdash; by name, by initials, or not at all &mdash; whether you write the piece or I do, and whether I quote you or simply say who sent something in; nothing of yours goes up with your name on it unless you have said yes.</p>
+    <p class="fallback">The button opens a reply straight to me. If your device blocks it, write to
+      <a href="mailto:icuandyou@icloud.com">icuandyou@icloud.com</a> instead.</p>
+  </div>
+
+  <footer>
+    <span class="firstpub">First published in <cite>Medical Observer</cite>, 12 December 1997 &nbsp;&#183;&nbsp; republished here December 2026</span>
+    <p class="subline">Two emails a week &mdash; the Friday newsletter for all subscribers, and, for clinical subscribers,
+      the mind map and puzzles the moment they go up on Tuesday. Occasional announcements of new
+      features as they arrive. What went up and why it mattered, the best of your replies, and
+      original feature stories, news and views. <a href="https://joinlist.com/f/5adad2d6">Come and join us</a>.</p>
+    <a class="home" href="./">&larr; &nbsp;All of ICU AND YOU</a><br>
+    ICU AND YOU &nbsp;&#183;&nbsp; Fiction &nbsp;&#183;&nbsp; The first child<br>
+    <span class="srcs">Transcribed from the printed page, <cite>Medical Observer</cite>, 12 December
+      1997, page 38.</span>
+
+    <span class="rights">&copy; Michael Sutherland 1997, 2026. This story is original fiction and sits <em>outside</em> the site&rsquo;s Creative Commons licence, which covers everything else here apart from Anecdote City. Republication is welcome with permission &mdash; write to me, and the answer is usually yes.</span>
+    <span class="mine">Michael Sutherland</span>
+  </footer>
+
+</div>
+<script data-goatcounter="https://icuandyou.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
