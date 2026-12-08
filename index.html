@@ -153,32 +153,6 @@
   .chip.gloss{color:var(--brass);border-color:#E3D4B4;background:#FDFAF2;text-decoration:none}
   .chip.gloss span{border-bottom:1px dotted currentColor;padding-bottom:1px}
   .chip.gloss:hover{border-color:var(--brass);background:#F8F1E0}
-  /* The seasonal panel. Styled here, populated from the manifest. The
-     cards use the same .md colour dot as every other listing, so a piece keeps
-     its own series colour inside the panel. */
-  .xmas{max-width:1180px;margin:0 auto 6px;padding:22px 26px 24px;
-    background:linear-gradient(180deg,#F7EFE9 0%,#FBF8F5 100%);
-    border:1px solid #E3D2C8;border-radius:12px}
-  .xz{display:block;font:600 12px 'Helvetica Neue',Arial,sans-serif;
-    letter-spacing:.2em;text-transform:uppercase;color:#6C2618;margin:0 0 8px}
-  .xintro{margin:0 0 16px;font-size:15.5px;line-height:1.55;color:#4A423C;max-width:72ch}
-  .xitems{display:grid;grid-template-columns:repeat(auto-fit,minmax(248px,1fr));gap:12px}
-  a.xi,span.xi{display:block;padding:13px 15px;background:#fff;border:1px solid #E6DAD1;
-    border-radius:9px;text-decoration:none;color:inherit}
-  a.xi:hover{border-color:#6C2618;box-shadow:0 1px 10px rgba(108,38,24,.10)}
-  a.xi:focus-visible{outline:3px solid #6C2618;outline-offset:2px}
-  .xi b{display:block;font:600 10.5px 'Helvetica Neue',Arial,sans-serif;
-    letter-spacing:.14em;text-transform:uppercase;color:#8A7F76;margin:0 0 4px}
-  .xi .xt{display:block;font:500 17px/1.3 'Iowan Old Style',Palatino,Georgia,serif;
-    color:#241C18;margin:0 0 5px}
-  .xi .xn{display:block;font-size:14px;line-height:1.5;color:#5E564F}
-  .xi i.md{float:right;margin:5px 0 0 9px}
-  span.xi.soon{opacity:.66;background:#FAF6F2;border-style:dashed}
-  .xfoot{margin:15px 0 0;font-size:13.5px;line-height:1.5;color:#7A7068;font-style:italic}
-  @media (max-width:640px){
-    .xmas{margin-left:12px;margin-right:12px;padding:18px 16px}
-    .xitems{grid-template-columns:1fr}
-  }
   .chip.aibtn{color:var(--graphite);border-color:#C9D2DA;background:#F4F7F9;
     text-decoration:none}
   .chip.aibtn span{border-bottom:1px dotted currentColor;padding-bottom:1px}
@@ -293,6 +267,9 @@
     text-transform:uppercase;color:var(--rust);margin:0 0 8px}
   .wk-t{font-size:26px;font-weight:400;margin:0 0 8px;line-height:1.2}
   .wk-b{margin:0 0 22px;font-size:16px;color:var(--muted);line-height:1.55;max-width:62ch}
+  .wk-also{margin:26px 0 12px;padding-top:16px;border-top:1px solid #E3DCCB;
+    font:600 11px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--muted)}
   ul.list{list-style:none;margin:0;padding:0}
   .item{display:flex;gap:18px;padding:18px 20px;margin:0 0 11px;border:1px solid var(--rule);
     border-left-width:5px;border-radius:9px;background:#fff}
@@ -504,7 +481,7 @@
   .arab{font-family:'SF Arabic','Geeza Pro','Noto Naskh Arabic','Traditional Arabic','Segoe UI',serif;
     font-size:1.08em;unicode-bidi:isolate;direction:rtl}
 </style>
-<!-- BUILD-STAMP 2026-12-08 01:15 UTC | pages:159 -->
+<!-- BUILD-STAMP 2026-12-08 01:21 UTC | pages:159 -->
 </head>
 <body>
 <div class="sheet" id="top">
@@ -744,31 +721,36 @@
     <h2 class="wk-t">Christmas and ICU</h2>
     <p class="wk-b">Christmas Day is not a quiet day, and the reason is more interesting than the one everybody assumes. A fortnight of seasonal material — some of it proper work in a party hat, some of it not work at all — built around what actually comes through the door on the day, and what it is about the day rather than the weather that does it.</p>
     <ul class="list">
-        <li class="item teal" data-series="mind-map" data-k="and animal are battery because binge boxing button came candles carbon certificates checklist christmas climate climates cold comes coming confusion coronary could currie darwin david day death declines dehydration delay dengue desert different diseases does door drink drowning eat elves emerging end ends ettinger eve fibrillation fifty-three fill food for four gloves grief handle headache heat holiday hospital hypothermia joke left man melioidosis million monoxide night north not off one out part peak people phillips pin pole pre-flight putting reindeer running santa seasonal sedentary seven shift snow starting stations swedish that the then thin through travels tropics unit was went what whatever who with wrapping year year-old you">
+        <li class="item teal" data-series="mind-map" data-k="and animal are battery because binge boxing button came candles carbon certificates checklist christmas climate climates cold comes coming confusion coronary could currie darwin david day death declines dehydration delay dengue desert different diseases does door drink drowning eat elves emerging end ends ettinger eve fibrillation fifty-three fill food for gloves grief handle headache heat holiday hospital hypothermia joke left man melioidosis million monoxide night north not off one out part peak people phillips pin pole pre-flight putting reindeer running santa seasonal sedentary shift six snow starting stations swedish that the then thin three through travels tropics unit was went what whatever who with wrapping year year-old you">
           <div class="badge">Mind map<b>39</b></div>
           <div class="body">
             <h3>Christmas and ICU</h3>
-            <p>Seven stations and a joke at the end. What comes through the door on Christmas Day, starting with the part that travels — the coronary, the fibrillation, the delay, and whatever came out of the wrapping — then four climates, because a Christmas in Darwin and a Christmas in the snow fill a unit with different people. Phillips went through fifty-three million death certificates and could not pin the Christmas peak on cold, or food, or grief; what was left was people putting off coming in and a hospital running thin. Ends at the North Pole, with a pre-flight checklist for a 1,700-year-old man who does one night shift a year.</p>
-            <div class="links"><a class="go" href="mind-map-39-christmas-and-icu.html">Open</a></div>
+            <p>Six stations and a joke at the end. What comes through the door on Christmas Day, starting with the part that travels — the coronary, the fibrillation, the delay, and whatever came out of the wrapping — then three climates, because a Christmas in Darwin and a Christmas in the snow fill a unit with different people. Phillips went through fifty-three million death certificates and could not pin the Christmas peak on cold, or food, or grief; what was left was people putting off coming in and a hospital running thin. Ends at the North Pole, with a pre-flight checklist for a 1,700-year-old man who does one night shift a year.</p>
+            <div class="links"><a class="go" href="mind-map-39-christmas-and-icu.html">Open</a><a class="go" href="mind-map-39-santas-checklist.html">One-page checklist</a></div>
+          </div>
+        </li>
+    </ul>
+    <p class="wk-also">Also fitting the season, from elsewhere on the site</p>
+    <ul class="list">
+        <li class="item falu striped" data-series="fiction">
+          <div class="badge">Fiction</div>
+          <div class="body">
+            <h3>The first child</h3>
+            <p>A Christmas story. Christmas Eve 1960, a father with his head in his hands, and an appointment nobody should have scheduled for Christmas Eve. First published in Medical Observer in 1997 and not seen anywhere since.</p>
+            <div class="links"><a class="go" href="the-first-child.html">Read</a></div>
+          </div>
+        </li>
+        <li class="item indigo striped" data-series="anecdote">
+          <div class="badge">Anecdote City<b>7</b></div>
+          <div class="body">
+            <h3>The Kids Were Kings</h3>
+            <p>A Port Adelaide factory shuts for a day and hands itself over to the workers’ children. Humphrey B Bear, the Twist, and Santa at dusk.</p>
+            <div class="links"><a class="go" href="anecdote-city-07-the-kids-were-kings.html">Open</a></div>
           </div>
         </li>
     </ul>
   </section>
 <!-- /BUILD:THIS-WEEK -->
-
-<!-- BUILD:CHRISTMAS -->
-  <section class="xmas" id="christmas">
-    <h2 class="xz">Christmas and ICU</h2>
-    <p class="xintro">A few things for the season, going up over the next fortnight. Some of it is proper work in a party hat, some of it is not work at all.</p>
-    <div class="xitems">
-      <a class="xi" href="the-first-child.html"><i class="md falu striped"></i><b>Fiction</b><span class="xt">The first child</span><span class="xn">A Christmas story. Christmas Eve 1960, a father with his head in his hands, and an appointment nobody should have scheduled for Christmas Eve.</span></a>
-      <a class="xi" href="mind-map-39-santas-checklist.html"><i class="md teal"></i><b>One page</b><span class="xt">Santa’s checklist</span><span class="xn">A pre-flight checklist for a man who does one night shift a year. Every item is a real Christmas safety point in a false beard. Prints on one page for the noticeboard.</span></a>
-      <a class="xi" href="anecdote-city-07-the-kids-were-kings.html"><i class="md indigo striped"></i><b>Anecdote City</b><span class="xt">The Kids Were Kings</span><span class="xn">A Port Adelaide factory shuts for a day and hands itself over to the workers’ children. Humphrey B Bear, the Twist, and Santa at dusk.</span></a>
-    </div>
-    <p class="xfoot">More arriving through the week.</p>
-  </section>
-<!-- /BUILD:CHRISTMAS -->
-
   <div class="coll">
     <h2 class="sec">Previous weeks</h2>
     <p class="sechint">Each week is one subject taken several different ways. Click a subject to open it.</p>

@@ -210,11 +210,38 @@ def build_this_week(m):
             '          <div class="body">',
             f'            <h3>{e(p["title"])}</h3>',
             f'            <p>{e(p.get("blurb", ""))}</p>',
-            f'            <div class="links"><a class="go" href="{p["file"]}">{e(link)}</a></div>',
+            f'            <div class="links"><a class="go" href="{p["file"]}">{e(link)}</a>'
+            + (f'<a class="go" href="{e(p["also"]["file"])}">'
+               f'{e(p["also"]["label"])}</a>' if p.get("also") else "")
+            + '</div>',
             '          </div>',
             '        </li>',
         ]
-    out += ['    </ul>', '  </section>']
+    out += ['    </ul>']
+
+    # Pieces that belong to the theme but not to the fortnight: a standing
+    # story, an old anecdote, a companion sheet. They keep their own series
+    # colour and badge, and they sit under a subhead so it stays clear they
+    # are not this fortnight's new work.
+    for ex in wk.get("extras", []):
+        if ex is wk.get("extras", [])[0]:
+            out += [f'    <p class="wk-also">{e(wk.get("extras_label", "Also fitting the season"))}</p>',
+                    '    <ul class="list">']
+        num = f'<b>{e(ex["number"])}</b>' if ex.get("number") else ""
+        out += [
+            f'        <li class="item {ex["colour"]}" data-series="{ex.get("series", "")}">',
+            f'          <div class="badge">{e(ex["badge"])}{num}</div>',
+            '          <div class="body">',
+            f'            <h3>{e(ex["title"])}</h3>',
+            f'            <p>{e(ex.get("note", ""))}</p>',
+            f'            <div class="links"><a class="go" href="{ex["file"]}">'
+            f'{e(ex.get("label", "Open"))}</a></div>',
+            '          </div>',
+            '        </li>',
+        ]
+    if wk.get("extras"):
+        out += ['    </ul>']
+    out += ['  </section>']
     return "\n".join(out)
 
 
@@ -364,48 +391,6 @@ def build_donate(m):
       </ul>
     </div>
   </section>'''
-
-
-def build_christmas(m):
-    """The seasonal panel, December 2026 on.
-
-    Present only while the manifest carries a "christmas" key with at least one
-    item; without it the region collapses to a comment, so taking the panel
-    down in January is deleting one key rather than editing index.html.
-
-    An item with a "file" renders as a link. An item without one renders as a
-    dashed placeholder, so something can be announced in the panel a day or two
-    before it exists. "colour" is the usual series colour, and may be striped.
-    """
-    x = m.get("christmas")
-    if not x or not x.get("items"):
-        return "  <!-- no seasonal panel -->"
-    out = ['  <section class="xmas" id="christmas">',
-           f'    <h2 class="xz">{e(x["label"])}</h2>']
-    if x.get("intro"):
-        out.append(f'    <p class="xintro">{e(x["intro"])}</p>')
-    out.append('    <div class="xitems">')
-    for it in x["items"]:
-        dot = f'<i class="md {it["colour"]}"></i>' if it.get("colour") else ""
-        inner = (f'{dot}<b>{e(it["badge"])}</b>'
-                 f'<span class="xt">{e(it["title"])}</span>'
-                 f'<span class="xn">{e(it.get("note", ""))}</span>')
-        if it.get("file"):
-            out.append(f'      <a class="xi" href="{e(it["file"])}">{inner}</a>')
-        else:
-            out.append(f'      <span class="xi soon">{inner}</span>')
-    out.append('    </div>')
-    if x.get("foot"):
-        out.append(f'    <p class="xfoot">{e(x["foot"])}</p>')
-    out.append('  </section>')
-    return "\n".join(out)
-
-
-# What the last build hid, and what survived, so main() can report it.
-# A module-level counter rather than a return value because the region
-# functions all share one signature and nothing else needs changing.
-TEASER_HIDDEN = []
-TEASER_SHOWN = 0
 
 
 def build_teaser(m):
@@ -610,7 +595,6 @@ def build_topics(m):
 
 REGIONS = {
     "TEASER": build_teaser,
-    "CHRISTMAS": build_christmas,
     "DONATE-LINE": build_donate_line,
     "DONATE": build_donate,
     "PROCEDURES": build_procedures,
