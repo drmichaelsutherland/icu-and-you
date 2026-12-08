@@ -78,8 +78,8 @@ SPEC = {
             ],
         },
         {
-            "anchor": "III  ·  WARM CLIMATES",
-            "point": "An Australian Christmas",
+            "anchor": "III  ·  WARM CLIMATES AND DESERTS",
+            "point": "An Australian Christmas, coast to centre",
             "colour": "gold",
             "branches": [
                 {"title": "WATER", "bullets": [
@@ -88,15 +88,20 @@ SPEC = {
                     "Nearly two in five of those who drowned were born overseas",
                     "Unfamiliar water, no flags, nobody watching, help far off",
                 ]},
-                {"title": "THE ROAD", "bullets": [
+                {"title": "HEAT, AND THEN THE COLD", "bullets": [
+                    "Heatwave, an elderly person, a closed house, nobody calling in",
+                    "Classic heat stroke in the old, exertional in the young and keen",
+                    "Dehydration arrives well before anybody admits to being thirsty",
+                    "Confusion is the point at which it stopped being heat exhaustion",
+                    "Cool first and investigate second. Core temperature, not forehead",
+                    "Inland the night takes it back. Both ends of the day are dangerous",
+                ]},
+                {"title": "THE ROAD, AND THE DISTANCE", "bullets": [
                     "Long drives, full cars, fatigue, and a changed drinking pattern",
                     "The crash is often hours from a trauma centre rather than minutes",
-                    "Ask who else was in the car before you finish the primary survey",
-                ]},
-                {"title": "HEAT", "bullets": [
-                    "Heatwave, an elderly person, a closed house, and nobody calling in",
-                    "Exertional heat stroke in the young and fit on Boxing Day",
-                    "Cool first and investigate second. Core temperature, not forehead",
+                    "Retrieval measured in hours, and sometimes in flying weather",
+                    "What you started with is what you have. Plan the whole transfer",
+                    "The nearest help may be a nurse on a phone, and may be good",
                 ]},
                 {"title": "THINGS THAT BITE", "bullets": [
                     "Snakes are active, the grass is long, and everybody is barefoot",
@@ -128,28 +133,7 @@ SPEC = {
             ],
         },
         {
-            "anchor": "V  ·  DESERTS",
-            "point": "Hot, and then suddenly not",
-            "colour": "rust",
-            "branches": [
-                {"title": "HEAT ILLNESS", "bullets": [
-                    "Dehydration arrives well before anybody admits to being thirsty",
-                    "Classic heat stroke in the old, exertional in the young and keen",
-                    "Confusion is the point at which it stopped being heat exhaustion",
-                ]},
-                {"title": "AND THEN THE NIGHT", "bullets": [
-                    "A desert sheds its heat fast. Both ends of one day are dangerous",
-                    "The breakdown at dusk is a different emergency by midnight",
-                ]},
-                {"title": "DISTANCE", "bullets": [
-                    "Retrieval measured in hours, and sometimes in flying weather",
-                    "What you started with is what you have. Plan the whole transfer",
-                    "The nearest help may be a nurse on a phone, and may be good",
-                ]},
-            ],
-        },
-        {
-            "anchor": "VI  ·  THE NORTH POLE",
+            "anchor": "V  ·  THE NORTH POLE",
             "point": "One patient, one shift a year, no cover",
             "colour": "plum",
             "branches": [
@@ -176,7 +160,7 @@ SPEC = {
             ],
         },
         {
-            "anchor": "VII  ·  SANTA’S CHECKLIST",
+            "anchor": "VI  ·  SANTA’S CHECKLIST",
             "point": "Read it out loud before you go",
             "colour": "gold",
             "branches": [
