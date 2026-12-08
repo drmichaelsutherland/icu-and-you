@@ -2243,9 +2243,27 @@
    "pos": 2,
    "keywords": "christmas holiday seasonal coronary fibrillation drowning melioidosis heat hypothermia carbon monoxide button battery santa climate tropics desert",
    "blurb": "Six stations and a joke at the end. What comes through the door on Christmas Day, starting with the part that travels \u2014 the coronary, the fibrillation, the delay, and whatever came out of the wrapping \u2014 then three climates, because a Christmas in Darwin and a Christmas in the snow fill a unit with different people. Phillips went through fifty-three million death certificates and could not pin the Christmas peak on cold, or food, or grief; what was left was people putting off coming in and a hospital running thin. Ends at the North Pole, with a pre-flight checklist for a 1,700-year-old man who does one night shift a year."
+  },
+  {
+   "file": "aphorism-43-home-for-christmas.html",
+   "series": "aphorism",
+   "colour": "plum",
+   "number": "43",
+   "title": "Home for Christmas",
+   "topic": "Christmas and ICU",
+   "slug": "christmas",
+   "week": true,
+   "pos": 4,
+   "keywords": "christmas discharge home holiday readmission follow-up loneliness lonely social admission bed pressure deadline song",
+   "blurb": "A goal everybody shares and a promise nobody should make. The phrase comes from a 1943 song written from the point of view of a soldier overseas, which spends its whole length saying he is coming and then admits in the last line that he is not \u2014 the BBC banned it for exactly that reason. Ontario counted what happens to people discharged in the Christmas fortnight: 26 extra deaths per hundred thousand within a week, 188 extra readmissions, 483 extra emergency visits, and a follow-up appointment the calendar had already cancelled. And the part that is almost never written down \u2014 the patient who does not want to go, because the house is empty and nobody is going to knock."
   }
  ],
  "latest": [
+  {
+   "file": "aphorism-43-home-for-christmas.html",
+   "colour": "plum",
+   "label": "Aphorism 43 · Home for Christmas"
+  },
   {
    "file": "mind-map-39-christmas-and-icu.html",
    "colour": "teal",
@@ -2260,11 +2278,6 @@
    "file": "the-first-child.html",
    "colour": "falu striped",
    "label": "Fiction · The first child"
-  },
-  {
-   "file": "ai-and-you.html",
-   "colour": "graphite striped",
-   "label": "AI and You · for clinicians"
   },
   {
    "file": "ai-and-you-everyone.html",

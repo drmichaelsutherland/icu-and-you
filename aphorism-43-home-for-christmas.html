@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICU AND YOU &#183; Aphorism 43 &mdash; Home for Christmas</title>
+<meta name="description" content="Aphorism 43: a goal everybody shares, a promise nobody should make. Where the phrase comes from, what Ontario found when it counted what happens to people discharged over the holiday fortnight, and the question we almost never ask — whether the patient actually wants to go.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1B2A33">
+<meta property="og:site_name" content="ICU AND YOU">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ICU AND YOU · Aphorism 43 — Home for Christmas">
+<meta property="og:description" content="A good thing to want and a bad thing to promise. Twenty-six excess deaths per hundred thousand, and a question nobody asks.">
+<meta property="og:image" content="https://icuandyou.com/share-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --paper:#FCFAF6; --ink:#26221B; --muted:#736C60; --rule:#E2DCCE;
+    --sky:#215058; --skytint:#FAF1DE;
+    --rust:#A8442A; --rustdk:#8A3620; --rusttint:#F9EDE7;
+    --plum:#6B4570; --plumtint:#F2ECF3;
+    --moss:#4C6B4A; --mosstint:#EAF1E9;
+    --gold:#2F6E7A; --goldtint:#E9F2F3;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#EFEAE0;color:var(--ink);
+    font:400 17px/1.62 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    -webkit-text-size-adjust:100%;}
+  .sheet{max-width:820px;margin:0 auto;background:var(--paper);
+    box-shadow:0 1px 40px rgba(27,42,51,.10);}
+  header.top{padding:44px 40px 26px;border-bottom:1px solid var(--rule)}
+  .eyebrow a.serlink{color:inherit;text-decoration:none;border-bottom:1px solid transparent}
+  .eyebrow a.serlink:hover{border-bottom-color:currentColor}
+  .eyebrow a.mast{color:inherit;text-decoration:none;border-bottom:1px solid transparent}
+  .eyebrow a.mast:hover{border-bottom-color:currentColor}
+  .toptopic{display:inline-block;margin:0 0 16px 9px;padding:7px 16px;border-radius:20px;
+    border:1px solid currentColor;opacity:.62;text-decoration:none;color:inherit;
+    font:600 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.09em;
+    text-transform:uppercase;transition:opacity .12s ease}
+  .toptopic:hover{opacity:1}
+  .topseries{display:inline-block;margin:0 0 16px 9px;padding:7px 16px;border-radius:20px;
+    border:1px solid currentColor;opacity:.62;text-decoration:none;color:inherit;
+    font:600 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.09em;
+    text-transform:uppercase;transition:opacity .12s ease}
+  .topseries:hover{opacity:1}
+  .tophome{display:inline-block;margin:0 0 16px;padding:7px 16px;border-radius:20px;
+    border:1px solid currentColor;opacity:.62;text-decoration:none;color:inherit;
+    font:600 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.09em;
+    text-transform:uppercase;transition:opacity .12s ease}
+  .tophome:hover{opacity:1}
+  .eyebrow{font:500 11.5px/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--muted);margin:0}
+  .pad{padding:34px 40px}
+  p{margin:0 0 15px}
+
+  .quote{padding:46px 40px 44px;text-align:center;
+    border-top:2px solid var(--sky);border-bottom:2px solid var(--sky);
+    background:linear-gradient(180deg,#EFF6FA 0%, var(--paper) 100%)}
+  .quote blockquote{margin:0;font-size:31px;line-height:1.36;font-style:italic;
+    letter-spacing:-.005em;color:#16222A}
+  .quote .mark{display:block;font:500 11.5px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.24em;text-transform:uppercase;color:var(--sky);margin:0 0 20px}
+
+  h2.sec{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 16px;
+    padding-bottom:9px;border-bottom:1px solid var(--rule)}
+
+  .note{margin:0;padding:18px 22px;background:var(--goldtint);
+    border-left:4px solid var(--gold);border-radius:0 8px 8px 0;font-size:16px}
+
+  .verdicts{display:flex;gap:14px;flex-wrap:wrap;margin:0 0 6px}
+  .v{flex:1 1 220px;border-radius:10px;padding:20px 20px 18px;
+    font-size:15.5px;line-height:1.5}
+  .v h3{margin:0 0 9px;font:600 13px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.16em;text-transform:uppercase}
+  .yes{background:var(--skytint);border:1px solid var(--sky);border-top:4px solid var(--sky)}
+  .yes h3{color:var(--sky)}
+  .no{background:var(--plumtint);border:1px solid var(--plum);border-top:4px solid var(--plum)}
+  .no h3{color:var(--plum)}
+  .maybe{background:var(--mosstint);border:1px solid var(--moss);border-top:4px solid var(--moss)}
+  .maybe h3{color:var(--moss)}
+
+  .reflect{margin:0;padding:30px 34px;background:var(--rusttint);border-left:5px solid var(--rust)}
+  .reflect h2{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--rust);margin:0 0 14px}
+  .ask{font-size:20px;line-height:1.5;font-style:italic;margin:0 0 16px;color:#16222A}
+  .btn{display:inline-block;margin:6px 0 12px;padding:15px 30px;background:var(--rust);
+    color:#FDF8F5;text-decoration:none;border-radius:30px;
+    font:600 15px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.03em;font-style:normal}
+  .btn:hover{background:var(--rustdk)}
+  .btn:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+  .fallback{font:400 13.5px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);margin:0}
+  .fallback a{color:var(--rust)}
+  .subline{margin:0 0 14px;padding:0 0 13px;border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 14.5px/1.55 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    max-width:56ch;margin-left:auto;margin-right:auto}
+  .subline a{font-weight:500;border-bottom:1px solid currentColor;
+    text-decoration:none;color:inherit}
+  .firstpub{display:block;margin:0 0 10px;padding-bottom:9px;
+    border-bottom:1px solid currentColor;border-color:rgba(0,0,0,.09);
+    font:400 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.06em;opacity:.72}
+
+  footer{padding:24px 40px 40px;border-top:1px solid var(--rule);
+    font:400 13px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);text-align:center}
+  .home{display:inline-block;margin:0 0 14px;padding:8px 18px;border-radius:20px;
+    border:1px solid var(--rule);background:#F1F3F1;color:var(--sky);text-decoration:none;
+    font:600 12.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.05em}
+  .home:hover{background:var(--sky);border-color:var(--sky);color:#F6FAFB}
+
+  @media (max-width:640px){
+    header.top,.pad,.quote,footer{padding-left:20px;padding-right:20px}
+    .reflect{padding:24px 20px}
+    .quote blockquote{font-size:24px}
+    body{font-size:16.5px} .ask{font-size:18px}
+  }
+  @media print{
+    body{background:#fff} .sheet{box-shadow:none;max-width:none}
+    .btn{border:1px solid var(--rust)} .quote{background:none}
+  }
+  .mine{display:inline-block;margin:9px 0 0;opacity:.78;font-size:.94em}
+  .howto{margin:0 0 4px;padding:22px 26px;background:#EAF2F3;border-left:4px solid #2F6E7A;
+    border-radius:0 8px 8px 0}
+  .howto .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.18em;
+    text-transform:uppercase;color:#215058;margin:0 0 10px}
+  .howto p{margin:0 0 10px;font-size:16px;line-height:1.6}
+  .howto p:last-child{margin:0}
+  b.term{font-weight:600;color:var(--sky)}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="top">
+    <a class="tophome" href="./">&larr;&nbsp; Home</a>
+    <a class="topseries" href="./?s=aphorism">All aphorisms</a>
+    <a class="toptopic" href="./?t=christmas" title="Everything on Christmas and ICU">All on this topic</a>
+    <p class="eyebrow"><a class="mast" href="./">ICU and You</a> &nbsp;&#183;&nbsp; <a class="serlink" href="./?s=aphorism">Aphorism Series</a> &nbsp;&#183;&nbsp; Number 43</p>
+  </header>
+
+  <div class="quote">
+    <span class="mark">The aphorism for this topic</span>
+    <blockquote>&ldquo;Home for Christmas.&rdquo;</blockquote>
+  </div>
+
+    <div class="howto">
+      <span class="lab">How to use an aphorism</span>
+      <p><strong>An aphorism is a compressed argument, not a rule.</strong> It earns its shape by leaving
+        things out, which is exactly what makes it memorable and what makes it arguable. Every one in this
+        series is contestable, and chosen because it is.</p>
+      <p>Each is a mantra, a paradigm, a truism or occasionally a plain myth &mdash; something repeated in our
+        units often enough that nobody examines it any more. The piece sets out the case for it, the case
+        against it, and the case for something in between, and then asks which you hold.</p>
+      <p>There is no right answer waiting at the bottom. The point is to find out what you actually believe
+        and why, because the beliefs that run your practice at three in the morning are mostly ones you have
+        never said out loud.</p>
+    </div>
+
+  <div class="pad">
+    <h2 class="sec">Preamble</h2>
+    <p>The phrase did not come from medicine. It came from a song published in September 1943,
+      written by Kim Gannon and Walter Kent and recorded by Bing Crosby that October, and the
+      thing worth knowing about it is what it does at the end.</p>
+
+    <p>For most of its length it is a soldier writing home from overseas, telling his family to
+      get everything ready because he is coming. Then the last line takes it all back. He will be
+      there in a dream and nowhere else. It is not a song about going home at all; it is a song
+      about a man who knows he will not, saying it anyway because saying it is the only comfort
+      available.</p>
+
+    <p>The BBC refused to broadcast it. Their management judged that it would lower morale among
+      British troops, which tells you they had listened to the end. The American forces took the
+      opposite view and made it the most requested song at USO shows for the rest of the war.</p>
+
+    <p>So the phrase entered the language already carrying its own doubt, and it arrives on our
+      ward rounds with that still attached. <strong>Home for Christmas is a thing people say when
+      they are not sure.</strong></p>
+
+    <h2 class="sec">The goal that quietly becomes a deadline</h2>
+    <p>Nobody sets out to make a date into a clinical decision. It happens by increments, and
+      the increments are all reasonable. A family asks, in the second week of December, whether
+      he might be home for Christmas. Somebody says probably. The word probably is heard as yes.
+      It appears in the notes as a plan. By the twentieth it is a target, by the twenty-second it
+      is a deadline, and a deadline starts making decisions that were supposed to be made by the
+      patient&rsquo;s condition.</p>
+
+    <p>The drain comes out a day early. The oxygen is weaned faster than it would have been in
+      March. The repeat scan can be an outpatient. The antibiotics can be oral. Each of those is
+      defensible on its own and none of them would have happened in the second week of February.
+      That is the whole problem with it: there is no single bad decision to point at.</p>
+
+    <h2 class="sec">What happens when somebody counts</h2>
+    <p>Ontario counted. Lapointe-Shaw and colleagues took every patient discharged into the
+      community over fourteen years, from 2002 to 2016, and compared the two-week Christmas and
+      New Year window against discharges in November and January.</p>
+
+    <p>Per hundred thousand people discharged in that fortnight there were <strong>26 extra
+      deaths within seven days, 188 extra readmissions within thirty days, and 483 extra
+      emergency department visits</strong>.</p>
+
+    <p>And they found a mechanism rather than only an association. Patients discharged in that
+      window were <strong>less likely to see a doctor within seven or fourteen days</strong>, with
+      the drop-off falling around Christmas Day itself. The general practice is shut. The
+      community nurse is on a skeleton roster. The pharmacy has odd hours. The discharge was
+      safe on the assumption of a follow-up that the calendar had already cancelled.</p>
+
+    <p>It is the same shape as the finding behind this fortnight&rsquo;s mind map, arrived at from
+      the other end. Phillips could not explain the Christmas cardiac peak with cold or food or
+      grief, and what he was left with was people delaying and a thin hospital. Here is the thin
+      hospital, measured.</p>
+
+    <h2 class="sec">The part that is almost never written down</h2>
+    <p>There is a patient on every ward in December who does not want to go.</p>
+
+    <p>Not because they are unwell, and not because they are difficult. Because the house is
+      empty. Because the person they used to do Christmas with is dead, or in a different state,
+      or not speaking to them. Because the heating is expensive and the fridge has nothing in it
+      and nobody is going to knock. A ward at Christmas has a tree on it, somebody&rsquo;s
+      shortbread at the desk, a nurse who knows their name, and three meals that arrive whether
+      or not anybody can be bothered.</p>
+
+    <p>We almost never ask, and the reason we do not ask is worth sitting with. The question
+      sounds like an accusation in either direction. Asking it seems to suggest the patient has
+      nobody, which feels cruel to say out loud. Answering it seems to admit the same thing,
+      which is worse. So the conversation we actually have is about whether they <em>can</em> go
+      home, and the one we do not have is about whether they <em>want</em> to.</p>
+
+    <p>Those are different questions and only one of them is on the discharge summary.</p>
+
+    <h2 class="sec">And the case for getting on with it</h2>
+    <p>None of which makes the ward a good place to spend Christmas. Delirium does not take the
+      week off. Neither does the organism on the next bed, or the three a.m. observation round,
+      or the sheer institutional flatness of a place designed for throughput.</p>
+
+    <p>And for some patients the date is not sentimental at all. A man with a prognosis in months
+      and a grandchild who is four has a reason to be home on the twenty-fifth that outranks a
+      good deal of what we were planning to do to him, and the honest answer there is to move
+      everything we can and accept the risk with our eyes open. The evidence says that discharge
+      carries extra hazard. It does not say the hazard is never worth it.</p>
+
+    <div class="verdicts">
+      <div class="v yes">
+        <h3>Yes</h3>
+        Home is where people should be, and a hospital is a place you put somebody because there
+        is no alternative. Delirium, deconditioning, infection and institutional misery are not
+        suspended for the season. For the patient with a short prognosis and a family waiting,
+        one Christmas at home can be worth more than anything the fortnight of care that replaced
+        it was ever going to buy. Push for it, and push hard.
+      </div>
+      <div class="v no">
+        <h3>No</h3>
+        Ontario put a number on it: 26 extra deaths per hundred thousand within a week, 188 extra
+        readmissions, 483 extra emergency visits. The follow-up those discharges assumed does not
+        exist between the twenty-fourth and the second, and everybody involved knows it. A date
+        in the calendar has no business shortening a course of antibiotics or bringing a drain out
+        early, and that is what it does.
+      </div>
+      <div class="v maybe">
+        <h3>Maybe</h3>
+        It is a good thing to want and a bad thing to promise. The error is in the tense: said as
+        a hope it is humane, said as a plan it starts quietly editing the clinical decisions
+        underneath it. Two things fix most of it. Never say probably about a date &mdash; a family
+        will hear it as yes and write it down. And ask the other question: not whether they can be
+        home for Christmas, but whether they want to be. Some of them will say no, and the
+        relief on their face is the reason to ask.
+      </div>
+    </div>
+  </div>
+  <div class="reflect">
+      <h2>Optional reflection</h2>
+      <p class="ask">Should we be trying to get people home for Christmas at all?</p>
+      <p>The obvious answer is yes and I am not sure the obvious answer is right, which is why
+        it is here. So: a Christmas discharge you were part of that was clearly the right call,
+        or one that was clearly not, and what made the difference.</p>
+
+      <p>And the harder half. <strong>Have you ever asked a patient whether they actually want to
+        go home?</strong> Not whether they are well enough &mdash; whether they want to. If you
+        have, I would like to know what they said, because my experience is that a surprising
+        number say no, and that almost none of them volunteer it unasked. If you have never asked,
+        that is worth saying too, and you would not be alone.</p>
+
+      <p>I am also interested in what your unit does with the patient who would rather stay. There
+        is usually no mechanism for that at all, the pressure runs entirely one way, and whatever
+        you have worked out locally is probably better than nothing and worth sharing.</p>
+
+      <p><a class="btn" href="mailto:icuandyou@icloud.com?subject=Aphorism%2043%20-%20home%20for%20Christmas&body=My%20verdict%20%28Yes%20%2F%20No%20%2F%20Maybe%29%3A%0D%0A%0D%0A%0D%0AA%20Christmas%20discharge%20that%20was%20right%2C%20or%20one%20that%20was%20not%3A%0D%0A%0D%0A%0D%0AWhether%20I%20have%20ever%20asked%20a%20patient%20if%20they%20WANT%20to%20go%20home%3A%0D%0A%0D%0A%0D%0AWhat%20my%20unit%20actually%20does%20about%20this%2C%20honestly%3A%0D%0A%0D%0A---%0D%0A%0D%0AName%20%28optional%29%3A%0D%0A%0D%0A---%0D%0A%0D%0AThinking%20about%20this%20ICU%20AND%20YOU%20post%20overall%20%E2%80%94%20was%20it%20useful%20to%20you%2C%20or%20would%20it%20be%20useful%20to%20others%3F%0D%0A">Send your verdict</a></p>
+      <p class="fallback">How you are credited is entirely your call &mdash; by name, by initials, or not at all &mdash; whether you write the piece or I do, and whether I quote you or simply say who sent something in; nothing of yours goes up with your name on it unless you have said yes.</p>
+      <p class="fallback">The button opens a reply straight to me. If your device blocks it, write to
+        <a href="mailto:icuandyou@icloud.com">icuandyou@icloud.com</a> instead.</p>
+    </div>
+  
+
+  <footer>
+    <span class="firstpub">First published November 2026</span>
+    <p class="subline">Two emails a week &mdash; the Friday newsletter for all subscribers, and, for clinical subscribers,
+      the mind map and puzzles the moment they go up on Tuesday. Occasional announcements of new
+      features as they arrive. What went up and why it mattered, the best of your replies, and
+      original feature stories, news and views. <a href="https://joinlist.com/f/5adad2d6">Come and join us</a>.</p>
+    <a class="home" href="./">&larr; &nbsp;All of ICU AND YOU</a><br>
+    ICU AND YOU &nbsp;&#183;&nbsp; Aphorism #43 &nbsp;&#183;&nbsp; companion to <a href="mind-map-39-christmas-and-icu.html">Mind Map 39</a>, Christmas and ICU<br>
+    The holiday discharge figures are from Lapointe-Shaw and colleagues, <cite>BMJ</cite> 2018, covering patients discharged into the community in Ontario from 2002 to 2016 and compared against November and January discharges. The song’s publication date, authorship, first recording and the BBC’s decision not to broadcast it are matters of record; no lyric is reproduced here, and the piece turns on what the song does rather than on what it says. The Christmas cardiac peak referred to in passing is Phillips, <cite>Circulation</cite> 2004, and is sourced on <a href="mind-map-39-christmas-and-icu.html">the mind map</a>.
+    Educational use within the ICU education programme. Not a clinical protocol &mdash; local policy and
+    current guidance always take precedence.
+  <br>
+    <span class="mine">Views my own, not those of NSW Health or any other organisation. No identifiable patients &mdash; scenarios are constructed or combined for teaching. <a href="about.html">More</a>.</span>
+  </footer>
+
+</div>
+<script src="glossary.js" defer></script>
+<script data-goatcounter="https://icuandyou.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
