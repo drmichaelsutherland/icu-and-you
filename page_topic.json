@@ -131,6 +131,11 @@
    "terracotta",
    "multimedia"
   ],
+  "news": [
+   "In The News",
+   "nero striped",
+   "multimedia"
+  ],
   "public": [
    "For the general public",
    "ocean",
@@ -2274,9 +2279,29 @@
    "badge": "Superpuzzle",
    "link_label": "Open the puzzle",
    "blurb": "Sixteen clues for the season, and lighter than the rest of the series. Mistletoe and what it was once thought to improve, a houseplant with an undeserved reputation, Christmas in Sinhala and in Malay, what draws the sleigh where it is too hot for reindeer — and four from the unit: the Christmas Eve coronary that peaks at ten at night, the arrhythmia named after a weekend, the wet season’s great mimicker, and what comes out of the remote control and gets swallowed. Fill it in on screen, or print it."
+  },
+  {
+   "file": "in-the-news-01-the-other-diagnosis.html",
+   "series": "news",
+   "colour": "nero striped",
+   "number": "1",
+   "title": "The other diagnosis",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "In The News",
+   "link_label": "Read",
+   "keywords": "news ebola malaria bundibugyo congo drc returned traveller fever biocontainment westmead isolation mid north coast media headline vhf falciparum",
+   "blurb": "A new series. A traveller home on the Mid North Coast from the Congo, in the middle of the second-largest Ebola outbreak on record, is isolated, taken to the NSW Biocontainment Centre and tested. Two days later: not Ebola, malaria. What went right, four questions the reports never answer, why the malaria test runs alongside the Ebola workup and never after it, and how the story was told — a first possible case that was not the first, a detection that was only a test being ordered, and headlines that led with the diagnosis he did not have."
   }
  ],
  "latest": [
+  {
+   "file": "in-the-news-01-the-other-diagnosis.html",
+   "colour": "nero striped",
+   "label": "In The News 1 · The other diagnosis"
+  },
   {
    "file": "superpuzzle-56-christmas-and-icu-fillable.html",
    "colour": "rust",

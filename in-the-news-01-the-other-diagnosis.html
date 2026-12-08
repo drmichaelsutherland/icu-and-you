@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICU AND YOU &#183; In The News No. 1 &mdash; The other diagnosis</title>
+<meta name="description" content="In The News No. 1: a traveller home on the NSW Mid North Coast from the Democratic Republic of the Congo is isolated as a possible case of Ebola, and turns out to have malaria. What happened, what went right, what the reports do not say, the lessons for practice, and how the story was told.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="theme-color" content="#1B2A33">
+<meta property="og:site_name" content="ICU AND YOU">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ICU AND YOU &#183; In The News No. 1 &mdash; The other diagnosis">
+<meta property="og:description" content="The headlines said Ebola. The diagnosis was malaria, and malaria was the emergency.">
+<meta property="og:image" content="https://icuandyou.com/share-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --paper:#FCFBF8; --ink:#1E2126; --muted:#62666D; --rule:#DFDDD6;
+    --nero:#23272E; --nerotint:#EEEEEC;
+    --rust:#A8442A; --rusttint:#F9EDE7;
+    --moss:#4C6B4A; --mosstint:#EAF1E9;
+    --slate:#3E4A52; --slatetint:#EDEFF1;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#E8E6E0;color:var(--ink);
+    font:400 17px/1.66 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    -webkit-text-size-adjust:100%;}
+  .sheet{max-width:800px;margin:0 auto;background:var(--paper);
+    box-shadow:0 1px 40px rgba(30,33,38,.10);}
+
+  /* The masthead takes a newsprint rule: a heavy line over a hairline. */
+  header.top{padding:42px 40px 26px;border-bottom:4px double var(--nero)}
+  .tophome,.topseries{display:inline-block;margin:0 0 16px;padding:7px 16px;border-radius:20px;
+    border:1px solid currentColor;opacity:.62;text-decoration:none;color:inherit;
+    font:600 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.09em;
+    text-transform:uppercase;transition:opacity .12s ease}
+  .topseries{margin-left:9px}
+  .tophome:hover,.topseries:hover{opacity:1}
+  .eyebrow{font:500 11.5px/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+  .eyebrow a.mast,.eyebrow a.serlink{color:inherit;text-decoration:none;
+    border-bottom:1px solid transparent}
+  .eyebrow a.mast:hover,.eyebrow a.serlink:hover{border-bottom-color:currentColor}
+  h1{font-size:35px;line-height:1.14;margin:0 0 8px;font-weight:400;letter-spacing:-.012em}
+  .kicker{color:var(--muted);margin:0 0 14px;font-size:16.5px;font-style:italic}
+  .asof{margin:0;font:500 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.08em;
+    text-transform:uppercase;color:var(--muted)}
+
+  .pad{padding:34px 40px}
+  p{margin:0 0 17px}
+  .lede{font-size:20px;line-height:1.52;margin:0 0 22px}
+
+  h2.sub{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--nero);margin:36px 0 15px;
+    padding-bottom:8px;border-bottom:1px solid var(--rule)}
+
+  .preamble{margin:0 0 26px;padding:20px 24px;background:var(--nerotint);
+    border-left:4px solid var(--nero);border-radius:0 8px 8px 0}
+  .preamble .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--nero);margin:0 0 9px}
+  .preamble p:last-child{margin:0}
+
+  /* The three days, set as a dateline rather than a table. */
+  ol.days{list-style:none;margin:0 0 22px;padding:0}
+  ol.days li{display:flex;gap:16px;padding:13px 0;border-bottom:1px solid var(--rule);
+    font-size:16.5px;line-height:1.52}
+  ol.days li:last-child{border-bottom:0}
+  ol.days b{flex:0 0 118px;font:600 12px/1.5 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.1em;text-transform:uppercase;color:var(--nero);padding-top:2px}
+
+  .box{margin:0 0 20px;padding:21px 25px;border-radius:0 8px 8px 0}
+  .box .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;margin:0 0 9px}
+  .box p:last-child{margin:0}
+  .unknown{background:var(--rusttint);border-left:4px solid var(--rust)}
+  .unknown .lab{color:var(--rust)}
+  .unknown ol{margin:0 0 4px;padding:0 0 0 20px}
+  .unknown li{margin:0 0 10px;font-size:16.5px;line-height:1.52}
+  .unknown li:last-child{margin-bottom:0}
+
+  ul.pts{list-style:none;margin:0 0 18px;padding:0}
+  ul.pts li{display:flex;gap:13px;padding:12px 0;border-bottom:1px solid #ECEAE4;
+    font-size:16.5px;line-height:1.52}
+  ul.pts li:last-child{border-bottom:0}
+  ul.pts b{flex:0 0 176px;font:600 14.5px 'Helvetica Neue',Arial,sans-serif;
+    color:var(--moss);line-height:1.4}
+
+  .press{margin:0 0 22px;padding:18px 24px;background:var(--slatetint);
+    border-left:4px solid var(--slate);border-radius:0 8px 8px 0}
+  .press .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--slate);margin:0 0 9px}
+  .press p:last-child{margin:0}
+  .hl{font:700 15.5px/1.4 'Helvetica Neue',Arial,sans-serif;letter-spacing:-.005em}
+
+  .floor{margin:0;padding:28px 32px;background:var(--nerotint);border-left:5px solid var(--nero)}
+  .floor h2{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--nero);margin:0 0 13px}
+  .ask{font-size:19.5px;line-height:1.5;margin:0 0 14px;font-style:italic}
+  .floor ol{margin:0 0 16px;padding:0 0 0 22px}
+  .floor li{margin:0 0 9px;font-size:16.5px;line-height:1.52}
+  .btn{display:inline-block;margin:6px 0 12px;padding:15px 30px;background:var(--nero);
+    color:#FAFAF7;text-decoration:none;border-radius:30px;font-style:normal;
+    font:600 15px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.03em}
+  .btn:hover{background:#000}
+  .btn:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  .fallback{font:400 13.5px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);margin:0}
+  .fallback a{color:var(--nero)}
+
+  footer{padding:24px 40px 42px;border-top:1px solid var(--rule);
+    font:400 13px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);
+    text-align:center;line-height:1.7}
+  .subline{margin:0 0 14px;padding:0 0 13px;border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 14.5px/1.55 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    max-width:56ch;margin-left:auto;margin-right:auto}
+  .subline a{font-weight:500;border-bottom:1px solid currentColor;
+    text-decoration:none;color:inherit}
+  .firstpub{display:block;margin:0 0 10px;padding-bottom:9px;
+    border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.06em;opacity:.72}
+  .home{display:inline-block;margin:0 0 14px;padding:8px 18px;border-radius:20px;
+    border:1px solid var(--rule);background:#F1F0EC;color:var(--nero);text-decoration:none;
+    font:600 12.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.05em}
+  .home:hover{background:var(--nero);border-color:var(--nero);color:#FAFAF7}
+  .mine{display:inline-block;margin:9px 0 0;opacity:.78;font-size:.94em}
+  footer .mine a{color:inherit}
+  .srcs{display:inline-block;margin:4px 0 6px;font-size:12.5px;line-height:1.6;text-align:left}
+  .srcs a{color:inherit}
+
+  @media (max-width:640px){
+    header.top,.pad,footer{padding-left:20px;padding-right:20px}
+    .floor{padding:22px 20px}
+    h1{font-size:27px} body{font-size:16.5px} .lede{font-size:18.5px} .ask{font-size:18px}
+    ul.pts li,ol.days li{flex-direction:column;gap:3px} ul.pts b,ol.days b{flex:none}
+  }
+  @media print{ body{background:#fff} .sheet{box-shadow:none;max-width:none} }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="top">
+    <a class="tophome" href="./">&larr;&nbsp; Home</a>
+    <a class="topseries" href="./?s=news">More from In The News</a>
+    <p class="eyebrow"><a class="mast" href="./">ICU and You</a> &nbsp;&#183;&nbsp;
+      <a class="serlink" href="./?s=news">In The News</a> &nbsp;&#183;&nbsp; Number 1</p>
+    <h1>The other diagnosis</h1>
+    <p class="kicker">A traveller home from the Congo, a suspected case of Ebola, and the malaria that was the
+      real emergency</p>
+    <p class="asof">Written 8 December 2026, from reports published 6 to 8 December 2026</p>
+  </header>
+
+  <div class="pad">
+    <div class="preamble">
+      <span class="lab">About this series</span>
+      <p><strong>In The News</strong> takes a story from the medical news and does four things with it: tells
+        what happened, comments on it, draws out what a clinician can take from it, and looks at how it was
+        reported. The news story and the medical story are rarely the same story, and the gap between them is
+        often where the lesson is.</p>
+      <p>Every piece is written from public reporting only, and dated. If the story moves on after
+        publication, a dated update goes at the foot of the page rather than a quiet rewrite of the
+        original.</p>
+    </div>
+
+    <p class="lede">On Sunday 6 December 2026, NSW Health confirmed that a resident of the Mid North Coast,
+      recently home from a work trip to the Democratic Republic of the Congo, was being tested for Ebola. Two
+      days later the answer came back. It was not Ebola. It was malaria.</p>
+
+    <h2 class="sub">What happened</h2>
+
+    <ol class="days">
+      <li><b>Sunday 6 Dec</b><span>The man is unwell and isolating at home. NSW Health describes his symptoms as
+        non-specific and consistent with several infections &mdash; Ebola, malaria or typhoid &mdash; and says
+        he was not infectious while travelling home. The people he lives with are being monitored.</span></li>
+      <li><b>Monday 7 Dec</b><span>A specialised ambulance takes him to the NSW Biocontainment Centre at the
+        Westmead Health Precinct in Sydney, where testing is done.</span></li>
+      <li><b>Tuesday 8 Dec</b><span>Early in the morning, NSW Health announces that he has tested negative for
+        Ebola and positive for malaria, and will continue to receive care.</span></li>
+    </ol>
+
+    <p>The background is not small. An outbreak of Ebola disease caused by Bundibugyo virus was declared in
+      the Congo and Uganda on 15 May 2026, and the World Health Organization declared it a public health
+      emergency of international concern two days later. By 2 December the WHO was counting 12,550 confirmed
+      cases and 6,209 confirmed deaths in the Congo. Only one Ebola outbreak has ever been larger &mdash; West
+      Africa in 2014 to 2016, with more than 28,600 cases and 11,325 deaths. And Bundibugyo is the awkward
+      species: the Ebola vaccine and antibody treatments that exist were made against a different one, Zaire,
+      and there is no approved vaccine or treatment for this. Care is supportive.</p>
+
+    <p>So when a febrile man came home from the Congo, the precautions were not theatre. They were the
+      right response to the worst possibility, taken before anybody could know whether it was the true
+      one.</p>
+
+    <h2 class="sub">It was always likely to be malaria</h2>
+
+    <p>NSW Health had said as much in advance. Its clinician alert of June 2026 told doctors that febrile
+      travellers returning from the affected areas were more likely to have something else, particularly
+      malaria. That was not reassurance; it was arithmetic.</p>
+
+    <p>Malaria is the commonest single specific diagnosis in returned travellers with fever &mdash; about one
+      in five, in the international GeoSentinel surveillance network, which includes Australian clinics.
+      Australia has no endemic malaria but imports several hundred cases a year, and in the decade from 2012
+      just under half of them were acquired in sub-Saharan Africa. The Congo carries one of the heaviest
+      malaria burdens on earth. A sick traveller from there is, on the numbers, a malaria patient until
+      proven otherwise.</p>
+
+    <p>And Australia has been here before. In September 2014 a young man on the Gold Coast, also back from
+      the Congo, was isolated as a possible case and cleared the same evening. A woman in Perth was isolated
+      later that month. A man in Melbourne was isolated around the start of June 2026, early in
+      this outbreak. None of them
+      had Ebola. Australia has never had a confirmed case.</p>
+
+    <p>None of that makes isolation an overreaction. The base rate tells you what the patient probably has.
+      Isolation is for the case that turns out not to be probable, and you cannot know which case that is
+      until the test is back. You isolate all of them to catch the one.</p>
+
+    <h2 class="sub">What went right</h2>
+
+    <p>A great deal, by every public account. The travel history was taken and acted on. He was kept at home
+      rather than brought into a local emergency department, so there was no contaminated resuscitation bay,
+      no exposed waiting room and no team on a regional hospital floor wondering what they had touched. He
+      went from his own front door to the one place in the state built for exactly this: the NSW Biocontainment
+      Centre, opened in July 2023 as Australia&rsquo;s first purpose-built unit of its kind, with six
+      quarantine-class, negative-pressure beds and a dedicated lift from the helipad and the ambulance bay.</p>
+
+    <p>The public messaging was good too, and deserves saying so. From the first day NSW Health named malaria
+      and typhoid alongside Ebola, said he had not been infectious while travelling, and kept his identity
+      out of it. The state&rsquo;s health minister, Ryan Park, said afterwards that the system had
+      &ldquo;performed exactly how it should have.&rdquo; On the evidence available, that is fair.</p>
+
+    <div class="box unknown">
+      <span class="lab">What the reports do not tell us</span>
+      <p>None of what follows is criticism. I do not know the answers, and the people looking after him
+        do. But these are the questions a clinician would ask, and the reports are silent on all of
+        them.</p>
+      <ol>
+        <li><strong>When was he tested for malaria, and when was treatment started?</strong> The malaria
+          result was announced with the Ebola result, on the Tuesday morning, about two days after the case
+          was made public. Whether a malaria test was done earlier and simply announced later is not
+          reported. It matters more than anything else on this page.</li>
+        <li><strong>Which species, and how sick was he?</strong> Not reported, and properly so. But
+          falciparum malaria and vivax malaria are very different things to be carrying around for two
+          days.</li>
+        <li><strong>How early was the Ebola test taken?</strong> A negative PCR taken in the first three days
+          of illness can be falsely reassuring, which is why the United States protocol repeats a negative
+          test taken within 72 hours of symptom onset in a patient who is still unwell.</li>
+        <li><strong>Was he taking malaria prophylaxis?</strong> Not reported, and his business rather than
+          ours. As a general point, though, it is the one in this list that is decided weeks before anyone
+          gets sick.</li>
+      </ol>
+    </div>
+
+    <h2 class="sub">The lessons</h2>
+
+    <p>Strip away the biocontainment centre and the headlines, and this is the oldest teaching case in
+      travel medicine: fever after Africa. Most of what it teaches was learnt the hard way during the West
+      African epidemic. In 2016 the US Centers for Disease Control published three cases from 2014 and 2015
+      in which travellers&rsquo; malaria was diagnosed late because of Ebola anxiety &mdash; a laboratory that
+      would not process the smear until Ebola had been excluded, an emergency department that suspended a
+      febrile man&rsquo;s assessment for four hours while it decided whether he was a risk. Their
+      recommendation was that malaria evaluation be prioritised &ldquo;regardless of travel to an
+      Ebola-affected country.&rdquo;</p>
+
+    <ul class="pts">
+      <li><b>Malaria is the emergency you can treat</b><span>Falciparum kills by delay, and it can turn from a
+        fever into cerebral malaria or multi-organ failure inside a day or two. Ebola is the diagnosis you
+        fear. Malaria is the one you are most likely to miss while you are fearing it.</span></li>
+      <li><b>In parallel, never in sequence</b><span>The British algorithm puts &ldquo;urgent malaria
+        investigation&rdquo; in the same box as isolating the patient. The malaria test runs alongside the
+        Ebola workup, not after it.</span></li>
+      <li><b>One positive does not close the other</b><span>A positive malaria test does not rule out Ebola in
+        somebody from an outbreak area; the same algorithm says to manage as malaria but consider dual
+        infection. It was the negative Ebola test, not the positive malaria test, that ended the
+        isolation.</span></li>
+      <li><b>Mind the timing of a negative</b><span>An Ebola PCR taken very early may need repeating. A
+        negative result is only as good as the day it was taken.</span></li>
+      <li><b>Know your pathway before you need it</b><span>In NSW, pathology specimens in a suspected case are
+        taken only after discussion with the public health unit. So for every regional hospital the
+        practical question is this: who takes the malaria blood, who runs the rapid test, in what protective
+        equipment, and which laboratory will accept it? At three in the morning the answer needs to be
+        written down already.</span></li>
+      <li><b>The cheapest test still works</b><span>This whole story began with somebody asking where he had
+        been. The travel history remains the cheapest and most powerful investigation in the
+        building.</span></li>
+    </ul>
+
+    <h2 class="sub">The media side</h2>
+
+    <p>The reporting was mostly careful, and nobody was named. But two things are worth noticing, because
+      they are not peculiar to this story. They are how every story like it gets told.</p>
+
+    <div class="press">
+      <span class="lab">Monday 7 December</span>
+      <p class="hl">First possible case of Ebola detected in Australia</p>
+      <p>That was the headline on the wire copy carried by several outlets on the Monday, and the web address
+        of one of them read <em>ebola-detected-in-australia</em>. Neither &ldquo;first&rdquo; nor
+        &ldquo;detected&rdquo; survives a moment&rsquo;s thought. It was not the first possible case: the Gold
+        Coast, Perth and Melbourne had all been there. And nothing had been detected. A test had been
+        ordered.</p>
+    </div>
+
+    <div class="press">
+      <span class="lab">Tuesday 8 December</span>
+      <p class="hl">NSW man tests negative for Ebola after working in Congo</p>
+      <p>That was the ABC&rsquo;s, and SBS ran nearly the same words. Both led with the diagnosis he did not
+        have. The one he did have came afterwards.</p>
+    </div>
+
+    <p>That is not bad journalism; it is simply what news is. Malaria in a traveller from the Congo is not
+      news. But it means the lesson the public takes away is &ldquo;Ebola scare over&rdquo; rather than
+      &ldquo;fever after Africa needs a malaria test the same day&rdquo; &mdash; and malaria is the one
+      that has actually killed travellers in Australia. In 1992 and 1993 alone, six people died of it
+      here.</p>
+
+    <p>The fear does damage of its own, too. When the Gold Coast man was isolated in 2014, Queensland&rsquo;s
+      chief health officer reported calls and messages suggesting that people were cancelling holidays,
+      checking out of their accommodation early and taking their children out of school. He never had
+      Ebola.</p>
+
+    <p>And there is a smaller-town version of the same problem. &ldquo;A Mid North Coast man back from a work
+      trip to the Congo&rdquo; is a description that, in a regional community, narrows quickly, and his
+      household was under monitoring. The coverage held back, and so should everybody else, clinicians
+      included &mdash; this page included. Nothing here goes beyond what was published, and nothing
+      will.</p>
+
+    <p>The headline diagnosis was Ebola. The other diagnosis was the real one, and it is the one that will
+      walk through an Australian emergency department again before long, with no cameras anywhere
+      near it.</p>
+
+    <div class="floor">
+      <h2>Your turn</h2>
+      <p class="ask">A febrile traveller, ten days back from the Congo, walks into your emergency department
+        tonight. Who tests for malaria, where, in what protective equipment &mdash; and how long until you
+        have a result?</p>
+      <p>That is the question, and I would especially like to hear from regional and rural hospitals, where
+        the answer is hardest. Two more, if you have the time:</p>
+      <ol>
+        <li>Have you seen a malaria diagnosis delayed by a viral haemorrhagic fever workup &mdash; or the
+          reverse, a VHF considered only because malaria came back negative?</li>
+        <li>Which story in the medical news would you like this series to take apart next?</li>
+      </ol>
+      <p>Replies may be published, in whole or in part, in a follow-up page. Please leave out anything that
+        could identify a patient, including this one.</p>
+      <p><a class="btn" href="mailto:icuandyou@icloud.com?subject=In%20The%20News%20No.%201%20-%20the%20other%20diagnosis&body=The%20febrile%20traveller%20in%20my%20emergency%20department%20tonight%20-%20who%20tests%20for%20malaria%2C%20where%2C%20in%20what%20PPE%2C%20and%20how%20long%20until%20a%20result%3F%0D%0A%0D%0A%0D%0AA%20malaria%20diagnosis%20delayed%20by%20a%20VHF%20workup%2C%20or%20the%20reverse%3A%0D%0A%0D%0A%0D%0AA%20story%20for%20In%20The%20News%20to%20take%20apart%20next%3A%0D%0A%0D%0A%0D%0A---%0D%0A%0D%0AName%20and%20how%20you%20would%20like%20to%20be%20credited%20%28or%20not%29%3A%0D%0A%0D%0A---%0D%0A%0D%0AThinking%20about%20this%20ICU%20AND%20YOU%20post%20overall%20%E2%80%94%20was%20it%20useful%20to%20you%2C%20or%20would%20it%20be%20useful%20to%20others%3F%0D%0A">Send your answer</a></p>
+      <p class="fallback" style="margin-bottom:9px">How you are credited is entirely your call &mdash; by name, by initials, or not at all &mdash; whether you write the piece or I do, and whether I quote you or simply say who sent something in; nothing of yours goes up with your name on it unless you have said yes.</p>
+      <p class="fallback">The button opens a reply straight to me. If your device blocks it, write to
+        <a href="mailto:icuandyou@icloud.com">icuandyou@icloud.com</a> instead.</p>
+    </div>
+  </div>
+
+  <footer>
+    <span class="firstpub">First published December 2026</span>
+    <p class="subline">Two emails a week &mdash; the Friday newsletter for all subscribers, and, for clinical subscribers,
+      the mind map and puzzles the moment they go up on Tuesday. Occasional announcements of new
+      features as they arrive. What went up and why it mattered, the best of your replies, and
+      original feature stories, news and views. <a href="https://joinlist.com/f/5adad2d6">Come and join us</a>.</p>
+    <a class="home" href="./">&larr; &nbsp;All of ICU AND YOU</a><br>
+    ICU AND YOU &nbsp;&#183;&nbsp; In The News No. 1<br>
+    <span class="srcs">The case, from public reporting read on 8 December 2026:
+    <a href="https://www.abc.net.au/news/2026-12-08/nsw-traveller-suspected-ebola-case-returns-negative-result-nsw/107470164">ABC
+    News, 8 December 2026</a>;
+    <a href="https://www.sbs.com.au/news/article/nsw-man-tests-negative-for-ebola/9ahht3vvf">SBS News (AAP),
+    8 December 2026</a>; the
+    <a href="https://www.odt.co.nz/news/world/ebola-fears-ease-after-man-returning-to-australia-tests-negative-kilvdlmd">AAP
+    report carrying the minister&rsquo;s comment</a>;
+    <a href="https://thenightly.com.au/society/health/nsw-ebola-case-suspected-on-mid-north-coast-after-traveller-returns-from-democratic-republic-of-the-congo-c-23260764"><em>The
+    Nightly</em>, 6 December 2026</a>, for the NSW Health statement and the WHO figures to 2 December; and
+    <a href="https://www.thenewdaily.com.au/life/health/2026/12/07/ebola-detected-in-australia"><em>The New
+    Daily</em> (AAP), 7 December 2026</a>, for the headline. The outbreak:
+    <a href="https://www.dfat.gov.au/crisis-hub/ebola-outbreak">DFAT</a> for the declaration on 15 May
+    2026, and the
+    <a href="https://health.vic.gov.au/health-advisories/clinican-alert-outbreak-of-ebola-disease-drc-and-uganda">Victorian
+    clinician alert of 29 May 2026</a> for the declaration of an emergency on 17 May and the absence of a
+    specific vaccine or treatment. West Africa:
+    <a href="https://www.cdc.gov/mmwr/volumes/65/su/su6503a2.htm">CDC, <em>MMWR</em> Supplement
+    2016;65(3)</a>. NSW Health,
+    <a href="https://www.health.nsw.gov.au/Infectious/alerts/Documents/ebola-clinician-alert-jun26.pdf">clinician
+    alert of 10 June 2026</a>. Malaria as one in five febrile returned travellers: Gray TJ, Trauer JM,
+    Fairley M, Krause V, Markey PG, Imported malaria in the Northern Territory, Australia &mdash; 428
+    consecutive cases,
+    <a href="https://www1.health.gov.au/internet/main/publishing.nsf/Content/cda-cdi3601f.htm"><em>Communicable
+    Diseases Intelligence</em> 2012;36(1)</a>. Imported malaria 2012 to 2022: Sohail A, Barry A, Auburn S
+    and colleagues,
+    <a href="https://ora.ox.ac.uk/objects/uuid:acffd29e-118b-4f5d-9a70-1926a6f2ee18">Imported malaria
+    into Australia: surveillance insights and opportunities</a>. Deaths in 1992 and 1993:
+    <a href="https://www1.health.gov.au/internet/main/Publishing.nsf/Content/cda-pubs-cdi-1998-cdi2211-cdi2211a.htm"><em>Communicable
+    Diseases Intelligence</em> 1998;22:237</a>. The delayed diagnoses: Tan KR, Cullen KA, Koumans EH,
+    Arguin PM, Inadequate diagnosis and treatment of malaria among travelers returning from Africa during
+    the Ebola epidemic &mdash; United States, 2014&ndash;2015,
+    <a href="https://www.cdc.gov/mmwr/volumes/65/wr/mm6502a3.htm"><em>MMWR</em> 2016;65(2):27</a>. The
+    repeat test at 72 hours: CDC,
+    <a href="https://www.cdc.gov/vhf/ebola/pdf/guide-monitoring-a-returned-traveler-h.pdf">guide for
+    clinicians evaluating an ill person for Ebola disease</a>. The British algorithm: UK Health Security
+    Agency,
+    <a href="https://www.gov.uk/government/publications/viral-haemorrhagic-fever-algorithm-and-guidance-on-management-of-patients">viral
+    haemorrhagic fevers risk assessment algorithm</a>. The biocontainment centre:
+    <a href="https://www.health.nsw.gov.au/news/Pages/20230703_00.aspx">NSW Health, 3 July 2023</a> and
+    <a href="https://www.medicalrepublic.com.au/?p=17493"><em>The Medical Republic</em></a>. The Gold Coast
+    in 2014: <a href="https://www.sbs.com.au/news/article/gold-coast-man-cleared-of-ebola/nd5vum7z0">SBS
+    News</a> and
+    <a href="https://medicalxpress.com/news/2014-09-australian-hospital-patient-free-ebola.html">Associated
+    Press</a>. Melbourne in 2026:
+    <a href="https://thenightly.com.au/australia/melbourne-ebola-scare-reveals-how-australia-would-respond-if-the-deadly-virus-reached-our-shores-c-22364827"><em>The
+    Nightly</em>, 1 June 2026</a>.</span><br>
+    Educational use within the ICU education programme. Not a clinical protocol &mdash; local policy, your
+    public health unit and the NSW specialist service for high-consequence infectious diseases always take
+    precedence.<br>
+    <span class="mine">Views my own, not those of NSW Health or any other organisation. No identifiable
+    patients &mdash; the case discussed here is drawn only from what was publicly reported, and nothing on
+    this page comes from any clinical record or conversation. <a href="about.html">More</a>.</span>
+  </footer>
+
+</div>
+<script src="glossary.js"></script>
+<script data-goatcounter="https://icuandyou.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
