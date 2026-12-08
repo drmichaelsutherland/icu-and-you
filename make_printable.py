@@ -55,7 +55,13 @@ HEADER_CSS = """
   .serlink:hover{border-bottom-color:currentColor}
   footer a{color:var(--rust)}
   .pad a{color:var(--rust)}
+  .challenge a.btn{color:#FDF8F5}
 """
+# That last rule is a repair, not decoration. ".pad a" above sets every link in
+# a padded block to rust, and it is appended after the borrowed stylesheet, so
+# it outranks ".btn{color:#FDF8F5}" on specificity as well as order. The reply
+# button is therefore rust lettering on a rust pill: present, clickable, and
+# completely invisible. Every printable in the series has carried it.
 
 
 def read(p):
@@ -204,11 +210,21 @@ def build_challenge(src, no, clues):
         mailto += ("%0A---%0A%0AThinking%20about%20this%20ICU%20AND%20YOU%20post%20"
                    "overall%20%E2%80%94%20was%20it%20useful%20to%20you%2C%20or%20"
                    "would%20it%20be%20useful%20to%20others%3F%0A")
+    # A puzzle may add a question of its own to the challenge box, between the
+    # opening line and the button. The printable used to drop it without
+    # saying so, which made the two versions of the same puzzle disagree.
+    extra = ""
+    m = re.search(r'<div class="challenge">(.*?)<p><a class="btn"', src, re.S)
+    if m:
+        paras = re.findall(r"<p(?![^>]*class=)[^>]*>(.*?)</p>", m.group(1), re.S)
+        for para in paras[1:]:
+            extra += "\n      <p>%s</p>" % para.strip()
+
     return f"""  <div class="pad" style="padding-top:6px">
     <div class="challenge">
       <h2>Sending your answers</h2>
       <p>Finish it, or get as far as you get &mdash; partial sets are welcome and are
-        how I find out which clue was unfair.</p>
+        how I find out which clue was unfair.</p>{extra}
       <p><a class="btn" href="{mailto}">Send your answers</a></p>
       <p class="fallback" style="margin-bottom:9px">{CREDIT}</p>
       <p class="fallback">The button opens a reply straight to me with the clue numbers
@@ -268,9 +284,18 @@ def make_printable(fillable_path):
     # or every regeneration stacks another copy — the live files had four.
     style = re.sub(r"\n\s*\.printlink\{.*?@media print\{ \.printlink\{display:none\} \}\n",
                    "\n", style, flags=re.S)
+    # The strip below used to stop at .serlink:hover, which is not where
+    # HEADER_CSS ends: the "footer a" and ".pad a" lines that follow it were
+    # left behind and another copy added on every run. It now runs to the end
+    # of the block, and tolerates the older endings so an already-stacked file
+    # is cleaned rather than added to.
     style = re.sub(r"\n\s*\.tophome,\.topseries,\.toptopic\{.*?"
-                   r"\.serlink:hover\{border-bottom-color:currentColor\}\n",
+                   r"\.serlink:hover\{border-bottom-color:currentColor\}"
+                   r"(\n\s*footer a\{color:var\(--rust\)\}"
+                   r"\n\s*\.pad a\{color:var\(--rust\)\})?"
+                   r"(\n\s*\.challenge a\.btn\{color:#FDF8F5\})?\n",
                    "\n", style, flags=re.S)
+    assert ".pad a{color:var(--rust)}" not in style, "appended header CSS survived the strip"
 
     page = f"""<!DOCTYPE html>
 <html lang="en-AU">

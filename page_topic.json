@@ -2231,7 +2231,7 @@
    "file": "mind-map-39-christmas-and-icu.html",
    "series": "mind-map",
    "colour": "teal",
-   "also": {
+   "also_link": {
     "file": "mind-map-39-santas-checklist.html",
     "label": "One-page checklist"
    },
@@ -2256,9 +2256,32 @@
    "pos": 4,
    "keywords": "christmas discharge home holiday readmission follow-up loneliness lonely social admission bed pressure deadline song",
    "blurb": "A goal everybody shares and a promise nobody should make. The phrase comes from a 1943 song written from the point of view of a soldier overseas, which spends its whole length saying he is coming and then admits in the last line that he is not \u2014 the BBC banned it for exactly that reason. Ontario counted what happens to people discharged in the Christmas fortnight: 26 extra deaths per hundred thousand within a week, 188 extra readmissions, 483 extra emergency visits, and a follow-up appointment the calendar had already cancelled. And the part that is almost never written down \u2014 the patient who does not want to go, because the house is empty and nobody is going to knock."
+  },
+  {
+   "file": "superpuzzle-56-christmas-and-icu-fillable.html",
+   "series": "superpuzzle",
+   "colour": "rust",
+   "also_link": {
+    "file": "superpuzzle-56-christmas-and-icu.html",
+    "label": "Printable version"
+   },
+   "number": "56",
+   "title": "Christmas and ICU",
+   "topic": "Christmas and ICU",
+   "slug": "christmas",
+   "week": true,
+   "pos": 3,
+   "badge": "Superpuzzle",
+   "link_label": "Open the puzzle",
+   "blurb": "Sixteen clues for the season, and lighter than the rest of the series. Mistletoe and what it was once thought to improve, a houseplant with an undeserved reputation, Christmas in Sinhala and in Malay, what draws the sleigh where it is too hot for reindeer — and four from the unit: the Christmas Eve coronary that peaks at ten at night, the arrhythmia named after a weekend, the wet season’s great mimicker, and what comes out of the remote control and gets swallowed. Fill it in on screen, or print it."
   }
  ],
  "latest": [
+  {
+   "file": "superpuzzle-56-christmas-and-icu-fillable.html",
+   "colour": "rust",
+   "label": "Superpuzzle 56 · Christmas and ICU"
+  },
   {
    "file": "aphorism-43-home-for-christmas.html",
    "colour": "plum",
@@ -2278,11 +2301,6 @@
    "file": "the-first-child.html",
    "colour": "falu striped",
    "label": "Fiction · The first child"
-  },
-  {
-   "file": "ai-and-you-everyone.html",
-   "colour": "graphite striped",
-   "label": "AI and You · for everyone"
   }
  ],
  "topten": [

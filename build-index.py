@@ -211,8 +211,8 @@ def build_this_week(m):
             f'            <h3>{e(p["title"])}</h3>',
             f'            <p>{e(p.get("blurb", ""))}</p>',
             f'            <div class="links"><a class="go" href="{p["file"]}">{e(link)}</a>'
-            + (f'<a class="go" href="{e(p["also"]["file"])}">'
-               f'{e(p["also"]["label"])}</a>' if p.get("also") else "")
+            + (f'<a class="go" href="{e(p["also_link"]["file"])}">'
+               f'{e(p["also_link"]["label"])}</a>' if p.get("also_link") else "")
             + '</div>',
             '          </div>',
             '        </li>',
