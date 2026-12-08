@@ -2285,7 +2285,7 @@
    "series": "news",
    "colour": "nero striped",
    "number": "1",
-   "title": "The other diagnosis",
+   "title": "The other diagnosis (a suspected Ebola case in Australia)",
    "topic": "Any time",
    "slug": "standing",
    "week": false,
@@ -2300,7 +2300,7 @@
   {
    "file": "in-the-news-01-the-other-diagnosis.html",
    "colour": "nero striped",
-   "label": "In The News 1 · The other diagnosis"
+   "label": "In The News 1 · The other diagnosis (a suspected Ebola case in Australia)"
   },
   {
    "file": "superpuzzle-56-christmas-and-icu-fillable.html",
