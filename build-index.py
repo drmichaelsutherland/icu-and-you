@@ -426,14 +426,23 @@ def build_teaser(m):
         return '      <p class="teaser"></p>'
 
     today = datetime.date.today()
+
+    def alive(part):
+        u = part.get("until")
+        if u and datetime.date.fromisoformat(u) < today:
+            TEASER_HIDDEN.append(part["date"])
+            return False
+        return True
+
+    # A line may carry "pair": a second date rendered on the same row after a
+    # divider. The halves expire independently, so a row keeps whichever half
+    # is still to come rather than going stale or disappearing early.
     live = []
     for ln in t.get("lines", []):
-        u = ln.get("until")
-        if u and datetime.date.fromisoformat(u) < today:
-            TEASER_HIDDEN.append(ln["date"])
-            continue
-        live.append(ln)
-    TEASER_SHOWN = len(live)
+        halves = [h for h in (ln, ln.get("pair")) if h and alive(h)]
+        if halves:
+            live.append((ln, halves))
+    TEASER_SHOWN = sum(len(h) for _, h in live)
 
     note = t.get("note")
     # Nothing left to come: show the standing note on its own rather than a
@@ -450,13 +459,17 @@ def build_teaser(m):
 
     out = ['      <p class="teaser">',
            f'        <span class="tz">{e(t["label"])}</span>']
-    for ln in live:
+    for ln, halves in live:
         # "tt" is the large line — the topic. "tm" is the quieter one.
         # Emphasis follows the kind of event, not the position in the list,
         # so the lines stay in date order whatever is coming next.
         cls = "tt" if ln.get("emphasis") else "tm"
-        out.append(f'        <span class="{cls}"><b>{e(ln["date"])}</b> '
-                   f'&nbsp;&mdash;&nbsp; {e(ln["what"])}</span>')
+        if len(halves) > 1:
+            cls += " tp"
+        inner = ('<span class="td">&nbsp;&nbsp;&#183;&nbsp;&nbsp;</span>'.join(
+            f'<b>{e(h["date"])}</b> &nbsp;&mdash;&nbsp; {e(h["what"])}'
+            for h in halves))
+        out.append(f'        <span class="{cls}">{inner}</span>')
     # An optional standing note under the dates, for anything that is about
     # the rhythm rather than about a particular day — a slower stretch over
     # the holidays, say. Set "note" in the manifest, with an optional

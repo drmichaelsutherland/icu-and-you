@@ -1,8 +1,8 @@
 {
  "this_week": {
-  "topic": "Late middle age",
-  "slug": "late-middle-age",
-  "blurb": "Forty-five to sixty. The decade and a half in which the illness that will eventually kill them turns up and introduces itself \u2014 usually here, usually at night, and usually without ever having been named. Coronary heart disease and cancer lead the causes of death, the suicide rate in Australian men peaks in this band rather than in youth, and the patient still looks perfectly well. The history is the diagnostic test, and almost none of it has been written down."
+  "topic": "Christmas and ICU",
+  "slug": "christmas",
+  "blurb": "Christmas Day is not a quiet day, and the reason is more interesting than the one everybody assumes. A fortnight of seasonal material \u2014 some of it proper work in a party hat, some of it not work at all \u2014 built around what actually comes through the door on the day, and what it is about the day rather than the weather that does it."
  },
  "series": {
   "mind-map": [
@@ -1759,7 +1759,7 @@
    "title": "Late middle age",
    "topic": "Late middle age",
    "slug": "late-middle-age",
-   "week": true,
+   "week": false,
    "pos": 2,
    "blurb": "Three stations instead of the usual four, and a new line across the top that is the whole map in one sentence. What the disease turns out to be once it finally declares itself; what nobody has written in the notes \u2014 the drinking, the snoring at night, the stonemason\u2019s decade, the tablet somebody stopped; and what happens next in a patient too young to have recorded a single decision about any of it."
   },
@@ -1771,7 +1771,7 @@
    "title": "Sixty is the new forty",
    "topic": "Late middle age",
    "slug": "late-middle-age",
-   "week": true,
+   "week": false,
    "pos": 4,
    "blurb": "The cohort gains behind the saying are real and very large \u2014 an 82 per cent fall in cardiovascular deaths, daily smoking down from 24.3 to 8.3 per cent. They have also been decelerating for thirty years, fastest in exactly this age band; obesity, early-onset bowel cancer and alcohol have all moved the other way; and the gains were never handed out evenly. The case for, the case against, and the case that it is sound about a population and a guess about a patient."
   },
@@ -1783,7 +1783,7 @@
    "title": "Late middle age",
    "topic": "Late middle age",
    "slug": "late-middle-age",
-   "week": true,
+   "week": false,
    "pos": 3,
    "badge": "Superpuzzle",
    "link_label": "Open the puzzle",
@@ -1797,7 +1797,7 @@
    "title": "Extubation at fifty-five",
    "topic": "Late middle age",
    "slug": "late-middle-age",
-   "week": true,
+   "week": false,
    "pos": 5,
    "blurb": "A double acrostic. FAILED is why the tube came out too soon \u2014 the heart that only fails once the positive pressure comes off, which is nearly six in ten weaning failures; the diaphragm; the load; the phosphate. REPEAT is what has to happen before it comes out again. The same non-invasive ventilation cuts reintubation when it goes on before they fail, and raises mortality when it goes on after."
   },
@@ -1823,7 +1823,7 @@
    "title": "Late middle age",
    "topic": "Late middle age",
    "slug": "late-middle-age",
-   "week": true,
+   "week": false,
    "pos": 6,
    "badge": "Superquiz",
    "link_label": "Take the quiz",
@@ -1879,7 +1879,7 @@
    "title": "Late middle age",
    "topic": "Late middle age",
    "slug": "late-middle-age",
-   "week": true,
+   "week": false,
    "pos": 1,
    "badge": "Bare Bones",
    "link_label": "Open",
@@ -1905,7 +1905,7 @@
    "title": "Late middle age",
    "topic": "Late middle age",
    "slug": "late-middle-age",
-   "week": true,
+   "week": false,
    "pos": 9,
    "badge": "Medical Students",
    "link_label": "Open",
@@ -1961,7 +1961,7 @@
    "title": "Five things everybody knows",
    "topic": "Late middle age",
    "slug": "late-middle-age",
-   "week": true,
+   "week": false,
    "pos": 10,
    "badge": "Myths and Misconceptions",
    "link_label": "Open",
@@ -1975,7 +1975,7 @@
    "title": "The woman who does not smoke",
    "topic": "Late middle age",
    "slug": "late-middle-age",
-   "week": true,
+   "week": false,
    "pos": 11,
    "badge": "Ahlan wa sahlan Lebanon",
    "link_label": "Open",
@@ -2003,7 +2003,7 @@
    "title": "Heparin",
    "topic": "Late middle age",
    "slug": "late-middle-age",
-   "week": true,
+   "week": false,
    "pos": 12,
    "badge": "Drugstore",
    "link_label": "Open",
@@ -2027,7 +2027,7 @@
    "title": "The age it dawns on you",
    "topic": "Late middle age",
    "slug": "late-middle-age",
-   "week": true,
+   "week": false,
    "pos": 13,
    "badge": "For the general public",
    "link_label": "Open",
@@ -2205,9 +2205,27 @@
    "link_label": "Open",
    "keywords": "fiction stories writing contribute submit short story",
    "blurb": "What the fiction shelf is for, and why a fictionalised piece cannot sit in Anecdote City without quietly weakening the promise that series makes \u2014 that the pieces in it happened. What belongs here, why the stories stay All Rights Reserved while the rest of the site is Creative Commons, and an invitation: a lot of people in medicine write fiction and almost nobody shows it to anybody. Under 800 words, and an honest warning that not everything can go up."
+  },
+  {
+   "file": "mind-map-39-christmas-and-icu.html",
+   "series": "mind-map",
+   "colour": "teal",
+   "number": "39",
+   "title": "Christmas and ICU",
+   "topic": "Christmas and ICU",
+   "slug": "christmas",
+   "week": true,
+   "pos": 2,
+   "keywords": "christmas holiday seasonal coronary fibrillation drowning melioidosis heat hypothermia carbon monoxide button battery santa climate tropics desert",
+   "blurb": "Seven stations and a joke at the end. What comes through the door on Christmas Day, starting with the part that travels \u2014 the coronary, the fibrillation, the delay, and whatever came out of the wrapping \u2014 then four climates, because a Christmas in Darwin and a Christmas in the snow fill a unit with different people. Phillips went through fifty-three million death certificates and could not pin the Christmas peak on cold, or food, or grief; what was left was people putting off coming in and a hospital running thin. Ends at the North Pole, with a pre-flight checklist for a 1,700-year-old man who does one night shift a year."
   }
  ],
  "latest": [
+  {
+   "file": "mind-map-39-christmas-and-icu.html",
+   "colour": "teal",
+   "label": "Mind map 39 · Christmas and ICU"
+  },
   {
    "file": "fiction-00-welcome.html",
    "colour": "falu striped",
@@ -2227,11 +2245,6 @@
    "file": "ai-and-you-everyone.html",
    "colour": "graphite striped",
    "label": "AI and You · for everyone"
-  },
-  {
-   "file": "anecdote-city-12-first-timer.html",
-   "colour": "indigo striped",
-   "label": "Anecdote City · First Timer"
   }
  ],
  "topten": [
@@ -2280,25 +2293,23 @@
     "date": "Tuesday 5th January",
     "until": "2027-01-05",
     "what": "The history of intensive care",
-    "emphasis": true
-   },
-   {
-    "date": "Tuesday 19th January",
-    "until": "2027-01-19",
-    "what": "The future of intensive care",
-    "emphasis": true
+    "emphasis": true,
+    "pair": {
+     "date": "Tuesday 19th January",
+     "until": "2027-01-19",
+     "what": "The future of intensive care"
+    }
    },
    {
     "date": "Tuesday 2nd February",
     "until": "2027-02-02",
     "what": "Starting out in ICU",
-    "emphasis": true
-   },
-   {
-    "date": "Tuesday 16th February",
-    "until": "2027-02-16",
-    "what": "The age ladder resumes \u2014 young seniors, 60 to 75",
-    "emphasis": true
+    "emphasis": true,
+    "pair": {
+     "date": "Tuesday 16th February",
+     "until": "2027-02-16",
+     "what": "The age ladder resumes \u2014 young seniors, 60 to 75"
+    }
    }
   ],
   "note_lead": "Holiday pace through December.",
@@ -2339,6 +2350,7 @@
   ]
  },
  "topic_order": [
+  "christmas",
   "late-middle-age",
   "early-middle-age",
   "young-adult",
