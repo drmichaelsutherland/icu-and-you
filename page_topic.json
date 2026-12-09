@@ -2294,9 +2294,27 @@
    "link_label": "Read",
    "keywords": "news ebola malaria bundibugyo congo drc returned traveller fever biocontainment westmead isolation mid north coast media headline vhf falciparum",
    "blurb": "A new series. A traveller home on the Mid North Coast from the Congo, in the middle of the second-largest Ebola outbreak on record, is isolated, taken to the NSW Biocontainment Centre and tested. Two days later: not Ebola, malaria. What went right, four questions the reports never answer, why the malaria test runs alongside the Ebola workup and never after it, and how the story was told — a first possible case that was not the first, a detection that was only a test being ordered, and headlines that led with the diagnosis he did not have."
+  },
+  {
+   "file": "mnemonic-61-once-upon-a-time.html",
+   "series": "mnemonic",
+   "colour": "olive",
+   "number": "61",
+   "title": "Once upon a time (indications for dialysis in the ICU)",
+   "topic": "Christmas and ICU",
+   "slug": "christmas",
+   "week": true,
+   "pos": 5,
+   "keywords": "dialysis renal replacement therapy rrt crrt indications aki acute kidney injury oliguria anuria urea acidosis temperature neuropathy oedema creatinine potassium hyperkalaemia pericarditis overdose encephalopathy myopathy sodium christmas princess poems bellomo starrt-aki akiki",
+   "blurb": "A Christmas mnemonic, first sent to the trainees in December 2024 with one letter left blank. Once upon a time there were no Christmas princess poems: oliguria, urea, acidosis, temperature, neuropathy, oedema, creatinine, a P you have to guess, pericarditis, overdose, encephalopathy, myopathy and sodium. Bellomo\u2019s thresholds from Oh\u2019s Manual, a creatinine unit put right, and why \u201cpotential\u201d is in the title \u2014 STARRT-AKI and AKIKI 2 on starting too early and waiting too long."
   }
  ],
  "latest": [
+  {
+   "file": "mnemonic-61-once-upon-a-time.html",
+   "colour": "olive",
+   "label": "Mnemonic 61 \u00b7 Once upon a time (indications for dialysis)"
+  },
   {
    "file": "in-the-news-01-the-other-diagnosis.html",
    "colour": "nero striped",
