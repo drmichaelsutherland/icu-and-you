@@ -2307,9 +2307,29 @@
    "pos": 5,
    "keywords": "dialysis renal replacement therapy rrt crrt indications aki acute kidney injury oliguria anuria urea acidosis temperature neuropathy oedema creatinine potassium hyperkalaemia pericarditis overdose encephalopathy myopathy sodium christmas princess poems bellomo starrt-aki akiki",
    "blurb": "A Christmas mnemonic, first sent to the trainees in December 2024 with one letter left blank. Once upon a time there were no Christmas princess poems: oliguria, urea, acidosis, temperature, neuropathy, oedema, creatinine, a P you have to guess, pericarditis, overdose, encephalopathy, myopathy and sodium. Bellomo\u2019s thresholds from Oh\u2019s Manual, a creatinine unit put right, and why \u201cpotential\u201d is in the title \u2014 STARRT-AKI and AKIKI 2 on starting too early and waiting too long."
+  },
+  {
+   "file": "screening-room-02-awakenings.html",
+   "series": "screening",
+   "colour": "copper",
+   "number": "2",
+   "title": "Awakenings",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "The Screening Room",
+   "link_label": "Open",
+   "keywords": "awakenings film oliver sacks robin williams robert de niro penny marshall encephalitis lethargica sleeping sickness von economo l-dopa levodopa parkinsonism post-encephalitic catatonia disorders of consciousness amantadine minimally conscious vegetative neurology",
+   "blurb": "Penny Marshall\u2019s 1990 film of Oliver Sacks\u2019s book: the survivors of the 1920s sleeping-sickness epidemic, frozen for decades on a Bronx chronic ward, and the summer of 1969 when L-dopa woke some of them up. An epidemic that still has no cause, a colleague who says the frozen patients cannot be thinking because the alternative would be unthinkable, a mother who liked her son better dependent, and a therapeutic window that closes. And the drug\u2019s descendant in our own units \u2014 amantadine after brain injury, faster and then the same."
   }
  ],
  "latest": [
+  {
+   "file": "screening-room-02-awakenings.html",
+   "colour": "copper",
+   "label": "The Screening Room 2 \u00b7 Awakenings"
+  },
   {
    "file": "mnemonic-61-once-upon-a-time.html",
    "colour": "olive",
