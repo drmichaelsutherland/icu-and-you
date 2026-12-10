@@ -427,9 +427,20 @@ def build_teaser(m):
     """
     global TEASER_HIDDEN, TEASER_SHOWN
     TEASER_HIDDEN, TEASER_SHOWN = [], 0
+
+    # What is on the site right now, above what is coming. Taken from
+    # this_week["topic"], which is the heading of the fortnight's own section,
+    # so it rotates with the fortnight instead of being a second copy to keep
+    # in step. Rendered in all states of the strip: a reader who arrives
+    # between fortnights still wants to know what is up.
+    now = (m.get("this_week") or {}).get("topic")
+    nowrows = ([f'        <span class="tz">Now</span>',
+                f'        <span class="tnow">{e(now)}</span>'] if now else [])
+
     t = m.get("teaser")
     if not t:
-        return '      <p class="teaser"></p>'
+        return ('\n'.join(['      <p class="teaser">'] + nowrows + ['      </p>'])
+                if nowrows else '      <p class="teaser"></p>')
 
     today = datetime.date.today()
 
@@ -456,15 +467,16 @@ def build_teaser(m):
     # site has stopped, which is the one thing the strip exists to deny.
     if not live:
         if not note:
-            return '      <p class="teaser"></p>'
+            return ('\n'.join(['      <p class="teaser">'] + nowrows + ['      </p>'])
+                    if nowrows else '      <p class="teaser"></p>')
         lead = t.get("note_lead")
         inner = (f'<b>{e(lead)}</b> {e(note)}' if lead else e(note))
-        return ('      <p class="teaser">\n'
-                f'        <span class="tn">{inner}</span>\n'
-                '      </p>')
+        return '\n'.join(['      <p class="teaser">'] + nowrows
+                          + [f'        <span class="tn">{inner}</span>',
+                             '      </p>'])
 
-    out = ['      <p class="teaser">',
-           f'        <span class="tz">{e(t["label"])}</span>']
+    out = (['      <p class="teaser">'] + nowrows
+           + [f'        <span class="tz">{e(t["label"])}</span>'])
     for ln, halves in live:
         # "tt" is the large line — the topic. "tm" is the quieter one.
         # Emphasis follows the kind of event, not the position in the list,
