@@ -434,8 +434,13 @@ def build_teaser(m):
     # in step. Rendered in all states of the strip: a reader who arrives
     # between fortnights still wants to know what is up.
     now = (m.get("this_week") or {}).get("topic")
+    # Linked down to the fortnight's own section, which build_this_week
+    # always gives id="week". The whole point of the line is that a reader
+    # should not have to scroll to find out what is current, so it takes them
+    # there in one click; scroll-behavior is already smooth site-wide.
     nowrows = ([f'        <span class="tz">Now</span>',
-                f'        <span class="tnow">{e(now)}</span>'] if now else [])
+                f'        <span class="tnow"><a href="#week">{e(now)}</a></span>']
+               if now else [])
 
     t = m.get("teaser")
     if not t:
