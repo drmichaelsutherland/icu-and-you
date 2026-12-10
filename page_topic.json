@@ -2322,9 +2322,29 @@
    "link_label": "Open",
    "keywords": "awakenings film oliver sacks robin williams robert de niro penny marshall encephalitis lethargica sleeping sickness von economo l-dopa levodopa parkinsonism post-encephalitic catatonia disorders of consciousness amantadine minimally conscious vegetative neurology",
    "blurb": "Penny Marshall\u2019s 1990 film of Oliver Sacks\u2019s book: the survivors of the 1920s sleeping-sickness epidemic, frozen for decades on a Bronx chronic ward, and the summer of 1969 when L-dopa woke some of them up. An epidemic that still has no cause, a colleague who says the frozen patients cannot be thinking because the alternative would be unthinkable, a mother who liked her son better dependent, and a therapeutic window that closes. And the drug\u2019s descendant in our own units \u2014 amantadine after brain injury, faster and then the same."
+  },
+  {
+   "file": "superquiz-68-christmas-and-icu.html",
+   "series": "superquiz",
+   "colour": "wine",
+   "number": "68",
+   "title": "Christmas and ICU",
+   "topic": "Christmas and ICU",
+   "slug": "christmas",
+   "week": true,
+   "pos": 6,
+   "badge": "Superquiz",
+   "link_label": "Take the quiz",
+   "keywords": "christmas myths jingle bells boxing day xmas december 25 galaxy sign chest x-ray micronodules adenocarcinoma egfr cirrhosis coagulopathy rebalanced haemostasis platelets portal hypertension megaloblastic anaemia reticulocytes copper deficiency common bile duct ampulla ampullary adenoma cholangiocarcinoma",
+   "blurb": "Five open-book questions for the season, first set in an earlier form as a Christmas quiz in 2024. Which Christmas myth is not a myth (the answer changed when the emperor story failed to hold up); a chest radiograph full of stars; four blanks to fill on why cirrhosis bleeds and clots; megaloblastic anaemia; and the distal common bile duct and ampulla. Three or more earns a certificate."
   }
  ],
  "latest": [
+  {
+   "file": "superquiz-68-christmas-and-icu.html",
+   "colour": "wine",
+   "label": "Superquiz 68 \u00b7 Christmas and ICU"
+  },
   {
    "file": "screening-room-02-awakenings.html",
    "colour": "copper",
