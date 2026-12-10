@@ -336,6 +336,27 @@ def build_previous(m):
 
 
 def build_latest(m):
+    """Latest posts. Normally the five newest pages, newest first.
+
+    December 2026: the manifest may carry "latest_hold" - an until date, the
+    files to keep listed, and why - so that a seasonal piece can stay in this
+    control while its block runs, instead of being pushed out by whatever went
+    up next. The hold only ever affects what is printed below; "latest" itself
+    is what renders, so nothing here is clever. What matters is that the build
+    says the hold is in force every time it runs, and says loudly when it has
+    lapsed, because audit.py turns it into a problem on the same day.
+    """
+    hold = m.get("latest_hold") or {}
+    if hold.get("until") and hold.get("keep"):
+        today = datetime.date.today()
+        until = datetime.date.fromisoformat(hold["until"])
+        who = ", ".join(hold["keep"])
+        if until < today:
+            print("latest: HOLD LAPSED on %s - %s is still pinned. Remove "
+                  '"latest_hold" and restore the newest pages.' % (hold["until"], who))
+        else:
+            print("latest: holding %s until %s (%d day(s) to run)"
+                  % (who, hold["until"], (until - today).days))
     out = ['        <div class="menu">']
     items = m["latest"]
     # an entry pointing at a section that is switched off would be a dead

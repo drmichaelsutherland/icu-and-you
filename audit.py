@@ -1219,8 +1219,27 @@ def main():
     listed = {x["file"] for x in m.get("latest", [])}
     n_slots = len(m.get("latest", []))
     newest = m["pages"][-n_slots:] if n_slots else []
+    # A "latest_hold" keeps a named page in this control past its turn, so a
+    # seasonal piece is not pushed out by whatever went up next. While it is in
+    # force the pages it displaces are deliberate, not errors. The moment it
+    # lapses they become errors again, and the hold itself becomes one, so an
+    # override made for one December cannot quietly become permanent.
+    import datetime as _dt
+    hold = m.get("latest_hold") or {}
+    held = [f for f in hold.get("keep", []) if f in listed]
+    live = bool(held) and bool(hold.get("until")) and \
+        _dt.date.fromisoformat(hold["until"]) >= _dt.date.today()
+    if hold.get("keep") and hold.get("until") and not live:
+        problems.append(
+            f'page_topic.json: "latest_hold" lapsed on {hold["until"]} and '
+            f'{", ".join(hold["keep"])} is still pinned under Latest posts. '
+            f'Remove "latest_hold" so "latest" follows the newest pages again.')
+    allowance = len(held) if live else 0
     for p in newest:
         if p["file"] in listed:
+            continue
+        if allowance:
+            allowance -= 1
             continue
         label = m["series"][p["series"]][0]
         num = f' {p["number"]}' if p.get("number") else ""

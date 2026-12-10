@@ -2292,11 +2292,6 @@
  ],
  "latest": [
   {
-   "file": "screening-room-02-the-doctor.html",
-   "colour": "copper",
-   "label": "The Screening Room 2 · The Doctor"
-  },
-  {
    "file": "superpuzzle-56-christmas-and-icu-fillable.html",
    "colour": "rust",
    "label": "Superpuzzle 56 · Christmas and ICU"
@@ -2315,8 +2310,20 @@
    "file": "fiction-00-welcome.html",
    "colour": "falu striped",
    "label": "Fiction · what this is"
+  },
+  {
+   "file": "the-first-child.html",
+   "colour": "falu striped",
+   "label": "Fiction · The first child"
   }
  ],
+ "latest_hold": {
+  "until": "2026-12-31",
+  "keep": [
+   "the-first-child.html"
+  ],
+  "why": "The Christmas story stays under Latest posts while the Christmas block runs; screening-room-02-the-doctor.html waits its turn until January."
+ },
  "topten": [
   {
    "file": "top-ten-2026-11-november.html",
