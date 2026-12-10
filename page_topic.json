@@ -2274,9 +2274,28 @@
    "badge": "Superpuzzle",
    "link_label": "Open the puzzle",
    "blurb": "Sixteen clues for the season, and lighter than the rest of the series. Mistletoe and what it was once thought to improve, a houseplant with an undeserved reputation, Christmas in Sinhala and in Malay, what draws the sleigh where it is too hot for reindeer — and four from the unit: the Christmas Eve coronary that peaks at ten at night, the arrhythmia named after a weekend, the wet season’s great mimicker, and what comes out of the remote control and gets swallowed. Fill it in on screen, or print it."
+  },
+  {
+   "file": "screening-room-02-the-doctor.html",
+   "series": "screening",
+   "colour": "copper",
+   "number": "2",
+   "title": "The Doctor",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "The Screening Room",
+   "link_label": "Open",
+   "blurb": "The Screening Room No. 2. William Hurt as a cardiac surgeon who develops a cough and then has to be a patient in his own hospital. The doctor it came from was real, and was told four times that his hoarse voice was something else — a cold, allergies, his overbite, his nerves — before a speech clinic put a camera on his cords. The difference is that he underwent no transformation whatever; a colleague said he needed none. That part was written in. Also an Australian screenwriter, an Australian cinematographer, the man who built the war room in Dr Strangelove designing the waiting rooms, and the protest the whole film is built on — which our own patients are mostly not able to make."
   }
  ],
  "latest": [
+  {
+   "file": "screening-room-02-the-doctor.html",
+   "colour": "copper",
+   "label": "The Screening Room 2 · The Doctor"
+  },
   {
    "file": "superpuzzle-56-christmas-and-icu-fillable.html",
    "colour": "rust",
@@ -2296,11 +2315,6 @@
    "file": "fiction-00-welcome.html",
    "colour": "falu striped",
    "label": "Fiction · what this is"
-  },
-  {
-   "file": "the-first-child.html",
-   "colour": "falu striped",
-   "label": "Fiction · The first child"
   }
  ],
  "topten": [
