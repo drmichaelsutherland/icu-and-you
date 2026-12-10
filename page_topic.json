@@ -131,11 +131,6 @@
    "terracotta",
    "multimedia"
   ],
-  "news": [
-   "In The News",
-   "nero striped",
-   "multimedia"
-  ],
   "public": [
    "For the general public",
    "ocean",
@@ -2247,7 +2242,7 @@
    "week": true,
    "pos": 2,
    "keywords": "christmas holiday seasonal coronary fibrillation drowning melioidosis heat hypothermia carbon monoxide button battery santa climate tropics desert",
-   "blurb": "Six stations and a joke at the end. What comes through the door on Christmas Day, starting with the part that travels \u2014 the coronary, the fibrillation, the delay, and whatever came out of the wrapping \u2014 then three climates, because a Christmas in Darwin and a Christmas in the snow fill a unit with different people. Phillips went through fifty-three million death certificates and could not pin the Christmas peak on cold, or food, or grief; what was left was people putting off coming in and a hospital running thin. Ends at the North Pole, with a pre-flight checklist for a 1,700-year-old man who does one night shift a year."
+   "blurb": "Seven stations and a joke at the end. What comes through the door on Christmas Day, starting with the part that travels \u2014 the coronary, the fibrillation, the delay, and whatever came out of the wrapping \u2014 then, new in this revision, what the day does to an illness somebody already had, which is the same delay arriving as sepsis, as a bleed, as a ketoacidosis, and as the thing almost everybody believes about this date and has wrong. Then three climates, because a Christmas in Darwin and a Christmas in the snow fill a unit with different people. Phillips went through fifty-three million death certificates and could not pin the Christmas peak on cold, or food, or grief; what was left was people putting off coming in and a hospital running thin. Ends at the North Pole, with a pre-flight checklist for a 1,700-year-old man who does one night shift a year."
   },
   {
    "file": "aphorism-43-home-for-christmas.html",
@@ -2279,87 +2274,9 @@
    "badge": "Superpuzzle",
    "link_label": "Open the puzzle",
    "blurb": "Sixteen clues for the season, and lighter than the rest of the series. Mistletoe and what it was once thought to improve, a houseplant with an undeserved reputation, Christmas in Sinhala and in Malay, what draws the sleigh where it is too hot for reindeer — and four from the unit: the Christmas Eve coronary that peaks at ten at night, the arrhythmia named after a weekend, the wet season’s great mimicker, and what comes out of the remote control and gets swallowed. Fill it in on screen, or print it."
-  },
-  {
-   "file": "in-the-news-01-the-other-diagnosis.html",
-   "series": "news",
-   "colour": "nero striped",
-   "number": "1",
-   "title": "The other diagnosis (a suspected Ebola case in Australia)",
-   "topic": "Any time",
-   "slug": "standing",
-   "week": false,
-   "standing": true,
-   "badge": "In The News",
-   "link_label": "Read",
-   "keywords": "news ebola malaria bundibugyo congo drc returned traveller fever biocontainment westmead isolation mid north coast media headline vhf falciparum",
-   "blurb": "A new series. A traveller home on the Mid North Coast from the Congo, in the middle of the second-largest Ebola outbreak on record, is isolated, taken to the NSW Biocontainment Centre and tested. Two days later: not Ebola, malaria. What went right, four questions the reports never answer, why the malaria test runs alongside the Ebola workup and never after it, and how the story was told — a first possible case that was not the first, a detection that was only a test being ordered, and headlines that led with the diagnosis he did not have."
-  },
-  {
-   "file": "mnemonic-61-once-upon-a-time.html",
-   "series": "mnemonic",
-   "colour": "olive",
-   "number": "61",
-   "title": "Once upon a time (indications for dialysis in the ICU)",
-   "topic": "Christmas and ICU",
-   "slug": "christmas",
-   "week": true,
-   "pos": 5,
-   "keywords": "dialysis renal replacement therapy rrt crrt indications aki acute kidney injury oliguria anuria urea acidosis temperature neuropathy oedema creatinine potassium hyperkalaemia pericarditis overdose encephalopathy myopathy sodium christmas princess poems bellomo starrt-aki akiki",
-   "blurb": "A Christmas mnemonic, first sent to the trainees in December 2024 with one letter left blank. Once upon a time there were no Christmas princess poems: oliguria, urea, acidosis, temperature, neuropathy, oedema, creatinine, a P you have to guess, pericarditis, overdose, encephalopathy, myopathy and sodium. Bellomo\u2019s thresholds from Oh\u2019s Manual, a creatinine unit put right, and why \u201cpotential\u201d is in the title \u2014 STARRT-AKI and AKIKI 2 on starting too early and waiting too long."
-  },
-  {
-   "file": "screening-room-02-awakenings.html",
-   "series": "screening",
-   "colour": "copper",
-   "number": "2",
-   "title": "Awakenings",
-   "topic": "Any time",
-   "slug": "standing",
-   "week": false,
-   "standing": true,
-   "badge": "The Screening Room",
-   "link_label": "Open",
-   "keywords": "awakenings film oliver sacks robin williams robert de niro penny marshall encephalitis lethargica sleeping sickness von economo l-dopa levodopa parkinsonism post-encephalitic catatonia disorders of consciousness amantadine minimally conscious vegetative neurology",
-   "blurb": "Penny Marshall\u2019s 1990 film of Oliver Sacks\u2019s book: the survivors of the 1920s sleeping-sickness epidemic, frozen for decades on a Bronx chronic ward, and the summer of 1969 when L-dopa woke some of them up. An epidemic that still has no cause, a colleague who says the frozen patients cannot be thinking because the alternative would be unthinkable, a mother who liked her son better dependent, and a therapeutic window that closes. And the drug\u2019s descendant in our own units \u2014 amantadine after brain injury, faster and then the same."
-  },
-  {
-   "file": "superquiz-68-christmas-and-icu.html",
-   "series": "superquiz",
-   "colour": "wine",
-   "number": "68",
-   "title": "Christmas and ICU",
-   "topic": "Christmas and ICU",
-   "slug": "christmas",
-   "week": true,
-   "pos": 6,
-   "badge": "Superquiz",
-   "link_label": "Take the quiz",
-   "keywords": "christmas myths jingle bells boxing day xmas december 25 galaxy sign chest x-ray micronodules adenocarcinoma egfr cirrhosis coagulopathy rebalanced haemostasis platelets portal hypertension megaloblastic anaemia reticulocytes copper deficiency common bile duct ampulla ampullary adenoma cholangiocarcinoma",
-   "blurb": "Five open-book questions for the season, first set in an earlier form as a Christmas quiz in 2024. Which Christmas myth is not a myth (the answer changed when the emperor story failed to hold up); a chest radiograph full of stars; four blanks to fill on why cirrhosis bleeds and clots; megaloblastic anaemia; and the distal common bile duct and ampulla. Three or more earns a certificate."
   }
  ],
  "latest": [
-  {
-   "file": "superquiz-68-christmas-and-icu.html",
-   "colour": "wine",
-   "label": "Superquiz 68 \u00b7 Christmas and ICU"
-  },
-  {
-   "file": "screening-room-02-awakenings.html",
-   "colour": "copper",
-   "label": "The Screening Room 2 \u00b7 Awakenings"
-  },
-  {
-   "file": "mnemonic-61-once-upon-a-time.html",
-   "colour": "olive",
-   "label": "Mnemonic 61 \u00b7 Once upon a time (indications for dialysis)"
-  },
-  {
-   "file": "in-the-news-01-the-other-diagnosis.html",
-   "colour": "nero striped",
-   "label": "In The News 1 · The other diagnosis (a suspected Ebola case in Australia)"
-  },
   {
    "file": "superpuzzle-56-christmas-and-icu-fillable.html",
    "colour": "rust",

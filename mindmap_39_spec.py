@@ -49,7 +49,51 @@ SPEC = {
             ],
         },
         {
-            "anchor": "II  ·  COLD CLIMATES",
+            "anchor": "II  ·  THE ILLNESS THEY ALREADY HAD",
+            "point": "What the day does to a body that was already struggling",
+            "colour": "rust",
+            "branches": [
+                {"title": "THE DELAY, AND WHAT IT GROWS INTO", "bullets": [
+                    "The chest infection that began before the holiday and waited",
+                    "Urine, chest, biliary tree. The usual places, found late",
+                    "Dehydration underneath it, because nobody drank any water",
+                    "This is the leftover explanation from station I, arriving as sepsis",
+                ]},
+                {"title": "WHAT THE DRINKING DOES LOWER DOWN", "bullets": [
+                    "Holiday heart has a quieter sibling: acute alcoholic pancreatitis",
+                    "Gastritis, and the varices that were always going to bleed",
+                    "A full stomach, a reduced conscious state, and aspiration",
+                    "The anticoagulant and the extra drinks arrive at the same bleed",
+                ]},
+                {"title": "THE MEDICATION THAT STOPPED", "bullets": [
+                    "Ketoacidosis and hyperosmolar states, on sepsis or a missed dose",
+                    "A fortnight of disrupted routine and meals, and a closed pharmacy",
+                    "The script that ran out on the 24th and could not be filled",
+                    "Ask what they have actually taken, not what they are prescribed",
+                ]},
+                {"title": "WHAT WAS SWALLOWED", "bullets": [
+                    "Paracetamol, recreational drugs, and the tablet found in a handbag",
+                    "Staggered or unknown-time ingestion defeats the nomogram",
+                    "Treat on suspicion and establish the timing afterwards",
+                    "Alcohol with all of it, altering the history you are given",
+                ]},
+                {"title": "WHAT EVERYBODY BELIEVES ABOUT THIS DAY", "bullets": [
+                    "That suicide peaks at Christmas. It does not, and the belief persists",
+                    "US deaths: December is the lowest month, August the highest",
+                    "The press has been tracked for 25 years and still mostly repeats it",
+                    "Do not import the date. Our seasons sit opposite theirs",
+                    "One Australian service, 10 years of presentations: Oct–Dec highest",
+                    "November led at 10.5%. June and July were the quietest months",
+                ]},
+                {"title": "ANAPHYLAXIS AT THE TABLE", "bullets": [
+                    "More cooks, unfamiliar food, nuts in things that never had them",
+                    "Intramuscular adrenaline early, and then wait for the second wave",
+                    "A first reaction has to happen somewhere. It may as well be here",
+                ]},
+            ],
+        },
+        {
+            "anchor": "III  ·  COLD CLIMATES",
             "point": "Snow, flame, and the gas you cannot smell",
             "colour": "slate",
             "branches": [
@@ -78,7 +122,7 @@ SPEC = {
             ],
         },
         {
-            "anchor": "III  ·  WARM CLIMATES AND DESERTS",
+            "anchor": "IV  ·  WARM CLIMATES AND DESERTS",
             "point": "An Australian Christmas, coast to centre",
             "colour": "gold",
             "branches": [
@@ -111,7 +155,7 @@ SPEC = {
             ],
         },
         {
-            "anchor": "IV  ·  THE TROPICS",
+            "anchor": "V  ·  THE TROPICS",
             "point": "The wet season is itself a diagnosis",
             "colour": "moss",
             "branches": [
@@ -133,7 +177,7 @@ SPEC = {
             ],
         },
         {
-            "anchor": "V  ·  THE NORTH POLE",
+            "anchor": "VI  ·  THE NORTH POLE",
             "point": "One patient, one shift a year, no cover",
             "colour": "plum",
             "branches": [
@@ -160,7 +204,7 @@ SPEC = {
             ],
         },
         {
-            "anchor": "VI  ·  SANTA’S CHECKLIST",
+            "anchor": "VII  ·  SANTA’S CHECKLIST",
             "point": "Read it out loud before you go",
             "colour": "gold",
             "branches": [
