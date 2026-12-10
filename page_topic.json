@@ -2276,10 +2276,25 @@
    "blurb": "Sixteen clues for the season, and lighter than the rest of the series. Mistletoe and what it was once thought to improve, a houseplant with an undeserved reputation, Christmas in Sinhala and in Malay, what draws the sleigh where it is too hot for reindeer — and four from the unit: the Christmas Eve coronary that peaks at ten at night, the arrhythmia named after a weekend, the wet season’s great mimicker, and what comes out of the remote control and gets swallowed. Fill it in on screen, or print it."
   },
   {
-   "file": "screening-room-02-the-doctor.html",
+   "file": "screening-room-02-awakenings.html",
    "series": "screening",
    "colour": "copper",
    "number": "2",
+   "title": "Awakenings",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "The Screening Room",
+   "link_label": "Open",
+   "keywords": "awakenings film oliver sacks robin williams robert de niro penny marshall encephalitis lethargica sleeping sickness von economo l-dopa levodopa parkinsonism post-encephalitic catatonia disorders of consciousness amantadine minimally conscious vegetative neurology",
+   "blurb": "Penny Marshall\u2019s 1990 film of Oliver Sacks\u2019s book: the survivors of the 1920s sleeping-sickness epidemic, frozen for decades on a Bronx chronic ward, and the summer of 1969 when L-dopa woke some of them up. An epidemic that still has no cause, a colleague who says the frozen patients cannot be thinking because the alternative would be unthinkable, a mother who liked her son better dependent, and a therapeutic window that closes. And the drug\u2019s descendant in our own units \u2014 amantadine after brain injury, faster and then the same."
+  },
+  {
+   "file": "screening-room-03-the-doctor.html",
+   "series": "screening",
+   "colour": "copper",
+   "number": "3",
    "title": "The Doctor",
    "topic": "Any time",
    "slug": "standing",
@@ -2292,24 +2307,24 @@
  ],
  "latest": [
   {
+   "file": "screening-room-03-the-doctor.html",
+   "colour": "copper",
+   "label": "The Screening Room 3 · The Doctor"
+  },
+  {
+   "file": "screening-room-02-awakenings.html",
+   "colour": "copper",
+   "label": "The Screening Room 2 · Awakenings"
+  },
+  {
    "file": "superpuzzle-56-christmas-and-icu-fillable.html",
    "colour": "rust",
    "label": "Superpuzzle 56 · Christmas and ICU"
   },
   {
-   "file": "aphorism-43-home-for-christmas.html",
-   "colour": "plum",
-   "label": "Aphorism 43 · Home for Christmas"
-  },
-  {
    "file": "mind-map-39-christmas-and-icu.html",
    "colour": "teal",
    "label": "Mind map 39 · Christmas and ICU"
-  },
-  {
-   "file": "fiction-00-welcome.html",
-   "colour": "falu striped",
-   "label": "Fiction · what this is"
   },
   {
    "file": "the-first-child.html",
@@ -2320,9 +2335,10 @@
  "latest_hold": {
   "until": "2026-12-31",
   "keep": [
+   "mind-map-39-christmas-and-icu.html",
    "the-first-child.html"
   ],
-  "why": "The Christmas story stays under Latest posts while the Christmas block runs; screening-room-02-the-doctor.html waits its turn until January."
+  "why": "Mind Map 39 and The first child stay under Latest posts while the Christmas block runs. Aphorism 43 is displaced and returns when this lapses."
  },
  "topten": [
   {
