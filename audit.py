@@ -1410,12 +1410,24 @@ def main():
     SAYTAIL = re.compile(r"^\s*,\s+(?:\w+\s+){0,2}" + SAY + r"\b", re.I)
     STRAYQ = re.compile(OPENQ + r"\s|\s" + CLOSEQ + r"|" + CLOSEQ + r"\s+[,.]")
 
+    # Inline elements introduce no whitespace when a browser renders them;
+    # block elements do. Replacing every tag with a space got that wrong and
+    # made the stray-space check fire on correct typography: <em>&ldquo;we
+    # rejoice&rdquo;</em>, became "we rejoice" , on inspection, and the same
+    # went for every quotation mark sitting against </strong>, </b>, </a> or
+    # </cite>. On 11 December 2026 that accounted for all twelve stray-space
+    # reports and not one of them was a real fault. Strip inline tags with
+    # nothing, everything else with a space, which is what the reader sees.
+    INLINE = (r"a|abbr|b|bdi|bdo|cite|code|data|dfn|em|i|kbd|mark|q|rp|rt|ruby"
+              r"|s|samp|small|span|strong|sub|sup|time|u|var|wbr")
+
     def rendered_prose(s):
         """What the reader actually sees: no head, no style, script, svg or
         comment, tags removed and entities resolved."""
         s = re.sub(r"<head\b.*?</head>", "", s, flags=re.S)
         s = re.sub(r"<style>.*?</style>|<script.*?</script>|<svg.*?</svg>"
                    r"|<!--.*?-->", "", s, flags=re.S)
+        s = re.sub(r"</?(?:%s)\b[^>]*>" % INLINE, "", s)
         return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", s)))
 
     def quote_pairs(t):
