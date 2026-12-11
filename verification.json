@@ -1761,6 +1761,96 @@
    "checked": "2026-11-28",
    "interval": "12m",
    "verdict": "flagged"
+  },
+  "sah-wfns-year": {
+   "page": "registrars-05-aneurysmal-subarachnoid-haemorrhage.html",
+   "claim": "The WFNS clinical grading scale dates from 1988, and grades I to V run GCS 15, 13-14 without motor deficit, 13-14 with motor deficit, 7-12, and 3-6",
+   "source": "Report of World Federation of Neurological Surgeons Committee on a Universal Subarachnoid Hemorrhage Grading Scale, Journal of Neurosurgery 1988;68:985-986, as summarised by Radiopaedia",
+   "url": "https://www.radiopaedia.org/articles/wfns-grading-system?lang=us",
+   "checked": "2026-11-30",
+   "interval": "never",
+   "verdict": "corrected",
+   "note": "The presentation dated the scale to 1998. It is 1988. The grade boundaries themselves were given correctly. One variance left as the presentation had it: the original committee report specifies a motor deficit, where several secondary sources render the criterion as any focal neurological deficit."
+  },
+  "sah-nimodipine": {
+   "page": "registrars-05-aneurysmal-subarachnoid-haemorrhage.html",
+   "claim": "Nimodipine 60 mg every four hours, enterally, for 21 days, started within 96 hours of onset; never by a parenteral route",
+   "source": "Approved product information for nimodipine 30 mg capsules, via the US National Library of Medicine DailyMed label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e65d5108-22a2-4d87-a78d-15606f3cc9e2&audience=consumer",
+   "checked": "2026-11-30",
+   "interval": "12m",
+   "verdict": "confirmed",
+   "note": "The presentation gave the frequency as six times daily, which is the same thing, but gave neither the 21-day duration nor the 96-hour window for starting, and both are part of the regimen. Added. The label's warning against intravenous or other parenteral administration is also added, since the page discusses continuing the drug through the hypotension it causes."
+  },
+  "sah-incidence": {
+   "page": "registrars-05-aneurysmal-subarachnoid-haemorrhage.html",
+   "claim": "Worldwide incidence 7.9 per 100 000 person-years; Japan 22.5; risk ratio for women 1.3, 95% CI 0.98 to 1.7",
+   "source": "Etminan N, Chang H, Hackenberg K et al, Worldwide Incidence of Aneurysmal Subarachnoid Hemorrhage According to Region, Time Period, Blood Pressure, and Smoking Prevalence in the Population: A Systematic Review and Meta-analysis, JAMA Neurology 2019;76(5):588-597",
+   "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2722652",
+   "checked": "2026-11-30",
+   "interval": "12m",
+   "verdict": "corrected",
+   "note": "The presentation gave 6.1 per 100 000 worldwide and 28 for Japan. The largest and most recent systematic review gives 7.9 and 22.5, and those are now the figures on the page, with the source named in the text. The female risk ratio of 1.3 is confirmed but its confidence interval crosses one, which the page now says: the excess risk in women is widely quoted and is not statistically secure."
+  },
+  "thy-ptu-pregnancy": {
+   "page": "registrars-06-thyroid-emergencies.html",
+   "claim": "Propylthiouracil is preferred in the first trimester only, with a change to carbimazole thereafter; propylthiouracil carries a boxed warning for severe liver injury",
+   "source": "US Food and Drug Administration Drug Safety Communication, New Boxed Warning on severe liver injury with propylthiouracil, 21 April 2010",
+   "url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/fda-drug-safety-communication-new-boxed-warning-severe-liver-injury-propylthiouracil",
+   "checked": "2026-11-30",
+   "interval": "24m",
+   "verdict": "corrected",
+   "note": "The presentation said propylthiouracil was the treatment of choice during pregnancy, without qualification. It is preferred in and just before the first trimester, because methimazole and carbimazole are associated with congenital abnormality in those weeks; after that the usual practice is to change, because propylthiouracil has carried a boxed warning since April 2010 for severe liver injury and acute liver failure. The FDA counted 34 severe liver injury cases with propylthiouracil against 5 with methimazole to June 2009. The boxed warning was absent from the presentation and is now on the page. The Australian pregnancy category D classification for carbimazole is as the presentation gave it and has not been separately verified here."
+  },
+  "thy-steroid-first": {
+   "page": "registrars-06-thyroid-emergencies.html",
+   "claim": "Hydrocortisone is given before thyroid hormone in myxoedema coma, empirically, until adrenal insufficiency is excluded",
+   "source": "Internet Book of Critical Care, myxedema coma",
+   "url": "https://emcrit.org/ibcc/myxedema",
+   "checked": "2026-11-30",
+   "interval": "24m",
+   "verdict": "corrected",
+   "note": "The presentation listed hydrocortisone 100 mg six-hourly as conditional, 'if adrenal or pituitary insufficiency suspected'. The sequencing is the safety point and the page now states it as such: thyroid hormone given before a corticosteroid can precipitate adrenal crisis, because hypothyroidism of this severity travels with adrenal insufficiency often enough -- pituitary disease, or multifocal autoimmunity -- that it is covered empirically. The source gives 50 mg six-hourly where the presentation gives 100 mg; the presentation's figure, which is also in common use, has been left as hers."
+  },
+  "thy-levothyroxine": {
+   "page": "registrars-06-thyroid-emergencies.html",
+   "claim": "Levothyroxine in myxoedema coma: 200 to 400 micrograms IV as a loading dose, then 1.2 micrograms/kg daily, lower end of the range in the elderly, the underweight and those at risk of cardiac ischaemia",
+   "source": "Internet Book of Critical Care, myxedema coma",
+   "url": "https://emcrit.org/ibcc/myxedema",
+   "checked": "2026-11-30",
+   "interval": "24m",
+   "verdict": "confirmed",
+   "note": "Loading dose, maintenance dose and the dose-reduction criteria all match the presentation."
+  },
+  "sah-mean-age": {
+   "page": "registrars-05-aneurysmal-subarachnoid-haemorrhage.html",
+   "claim": "Mean age at aneurysmal rupture about 55",
+   "source": "Claassen J and Park S, Spontaneous subarachnoid haemorrhage, a review whose abstract gives the mean age of onset as the mid-fifties",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9987649/",
+   "checked": "2026-12-11",
+   "interval": "12m",
+   "verdict": "confirmed",
+   "note": "The mid-fifties is the standing figure and 55 sits inside it. Worth knowing that it has been drifting upwards: the same review cites Nieuwkamp and colleagues, Lancet Neurology 2009, for a rise in mean age from 52 to 62 between 1973 and 2002. The page's point, that this is a working-age disease, survives either figure."
+  },
+  "sah-prehospital": {
+   "page": "registrars-05-aneurysmal-subarachnoid-haemorrhage.html",
+   "claim": "Between 22 and 26 per cent die before reaching hospital",
+   "source": "Claassen and Park, as above, citing Korja and colleagues, Neurology 2016, for up to a quarter not reaching hospital or dying in the emergency department",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9987649/",
+   "checked": "2026-12-11",
+   "interval": "12m",
+   "verdict": "confirmed",
+   "note": "The review says approximately a quarter, which brackets the page's 22 to 26 per cent. The page's own prose, a fifth to a quarter, is the safer statement of the two and is the one to keep if either has to go."
+  },
+  "sah-ards": {
+   "page": "registrars-05-aneurysmal-subarachnoid-haemorrhage.html",
+   "claim": "Acute respiratory distress syndrome observed in up to 3.6 per cent of patients within the first week",
+   "source": "Mazeraud A and colleagues, Acute Distress Respiratory Syndrome After Subarachnoid Hemorrhage: Incidence and Impact on the Outcome in a Large Multicenter, Retrospective Cohort, Neurocritical Care 2020",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7575216/",
+   "checked": "2026-12-11",
+   "interval": "12m",
+   "verdict": "confirmed",
+   "note": "Exact: cumulative incidence by Berlin criteria was 2.2 per cent on day one, 3.2 per cent on day three and 3.6 per cent on day seven, in 851 assessable patients across three European units. Earlier series had reported 11 to 50 per cent, so the page's figure is the conservative modern one and is correctly given as an upper bound within the week. ARDS carried an odds ratio of 3.00 (95% CI 1.16 to 7.72) for poor neurological outcome at unit discharge, which supports the page's wording that it is independently associated with worse outcomes."
   }
  }
 }
