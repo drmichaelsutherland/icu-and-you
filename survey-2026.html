@@ -107,6 +107,9 @@
     font-size:15.5px;line-height:1.6;color:#4A4640}
   .aside b{color:var(--ink)}
   .big{font-size:20px;line-height:1.45;margin:0 0 18px}
+  .arch{font:600 13.5px 'Helvetica Neue',Arial,sans-serif;color:var(--rust);
+    background:var(--rusttint);border-left:3px solid var(--rust);
+    padding:11px 15px;margin:0 0 22px;line-height:1.45}
   #closed{display:none}
   #closed .policy{background:var(--rusttint);border-left-color:var(--rust)}
   #closed .policy b{color:var(--rust)}
@@ -198,7 +201,7 @@
 
 </div>
 <script>
-  /* The form link lives in the href on the button in the markup above, not
+  /* The form link lives in the href on the button in the markup above, not here,
      so the button still works with JavaScript turned off. This script only
      closes the page when the window runs out. */
 
@@ -206,13 +209,31 @@
      the absolute instant so every reader anywhere gets the same answer. */
   var CLOSES = new Date("2026-12-18T13:00:00Z");
 
+  /* Adding ?archive to the address shows the page as it stood while the
+     survey was running, after it has closed -- for showing an accreditation
+     visitor what was asked. Nothing links to it and it is not guessable from
+     the page, so an ordinary reader arriving after Friday still gets the
+     closed notice. The view labels itself, so it can never be mistaken for a
+     survey that is still open. */
+  var ARCHIVE = /(\?|&)archive\b/.test(location.search);
+
   (function () {
     var open = document.getElementById("open");
     var closed = document.getElementById("closed");
-    if (new Date() > CLOSES) {
+    var over = new Date() > CLOSES;
+
+    if (over && !ARCHIVE) {
       open.style.display = "none";
       closed.style.display = "block";
       return;
+    }
+    if (over) {
+      var note = document.createElement("p");
+      note.className = "arch";
+      note.textContent = "Archive view \u2014 this is the page as it stood while "
+        + "the survey was open, from Tuesday 15 to Friday 18 December 2026. "
+        + "The survey itself is closed.";
+      open.insertBefore(note, open.firstChild);
     }
   })();
 </script>
