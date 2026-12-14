@@ -424,6 +424,10 @@ def build_teaser(m):
     visible wording in "date" is left exactly as written -- that is prose, and
     "Tuesday 15th – Friday 18th December" is not a date a machine should be
     parsing. A line with no "until" always shows.
+
+    A line, or either half of a paired line, may also carry "href": the
+    wording in "what" is then rendered as a link to that page, while the date
+    stays plain.
     """
     global TEASER_HIDDEN, TEASER_SHOWN
     TEASER_HIDDEN, TEASER_SHOWN = [], 0
@@ -489,9 +493,19 @@ def build_teaser(m):
         cls = "tt" if ln.get("emphasis") else "tm"
         if len(halves) > 1:
             cls += " tp"
-        inner = ('<span class="td">&nbsp;&nbsp;&#183;&nbsp;&nbsp;</span>'.join(
-            f'<b>{e(h["date"])}</b> &nbsp;&mdash;&nbsp; {e(h["what"])}'
-            for h in halves))
+        # A half may carry "href": the row's wording becomes a link to that
+        # page. Added December 2026 for the feedback survey, whose own page
+        # is deliberately not in the manifest and so appears in no list --
+        # without this the strip could name it but not reach it. The date
+        # stays outside the link; it is not what a reader clicks.
+        def half(h):
+            what = e(h["what"])
+            if h.get("href"):
+                what = f'<a href="{e(h["href"])}">{what}</a>'
+            return f'<b>{e(h["date"])}</b> &nbsp;&mdash;&nbsp; {what}'
+
+        inner = ('<span class="td">&nbsp;&nbsp;&#183;&nbsp;&nbsp;</span>'
+                 .join(half(h) for h in halves))
         out.append(f'        <span class="{cls}">{inner}</span>')
     # An optional standing note under the dates, for anything that is about
     # the rhythm rather than about a particular day — a slower stretch over

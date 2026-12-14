@@ -2374,7 +2374,8 @@
    {
     "date": "Tuesday 15th \u2013 Friday 18th December",
     "until": "2026-12-18",
-    "what": "Site end-of-year feedback survey"
+    "what": "Site end-of-year feedback survey",
+    "href": "survey-2026.html"
    },
    {
     "date": "Tuesday 22nd December",
