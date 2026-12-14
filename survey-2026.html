@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICU AND YOU · End-of-year survey</title>
+<meta name="description" content="An anonymous survey on the ICU education and training programme and this website. Five to ten minutes, open until midnight on Friday 18 December 2026.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1B2A33">
+<meta property="og:site_name" content="ICU AND YOU">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ICU AND YOU · End-of-year survey">
+<meta property="og:description" content="Anonymous, five to ten minutes, and open until midnight on Friday.">
+<meta property="og:image" content="https://icuandyou.com/share-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --paper:#FBF9F5; --ink:#1B2A33; --muted:#6E6B63; --rule:#DED8CC;
+    --teal:#2E6473; --tealtint:#E9F1F3;
+    --rust:#A8442A; --rusttint:#F6EDE7;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#F3EFE8;color:var(--ink);
+    font:400 17px/1.64 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    -webkit-text-size-adjust:100%;}
+  .sheet{max-width:800px;margin:0 auto;background:var(--paper);
+    box-shadow:0 1px 40px rgba(27,42,51,.10)}
+  header.top{padding:46px 40px 28px;border-bottom:1px solid var(--rule)}
+  .tophome{display:inline-block;margin:0 0 16px;padding:7px 16px;border-radius:20px;
+    border:1px solid currentColor;opacity:.62;text-decoration:none;color:inherit;
+    font:600 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.09em;
+    text-transform:uppercase;transition:opacity .12s ease}
+  .tophome:hover{opacity:1}
+  .eyebrow{font:500 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.26em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 13px}
+  .eyebrow a.mast{color:inherit;text-decoration:none;border-bottom:1px solid transparent}
+  .eyebrow a.mast:hover{border-bottom-color:currentColor}
+  h1{font-size:34px;font-weight:400;margin:0 0 8px;letter-spacing:-.015em}
+  .kicker{font-style:italic;color:var(--muted);margin:0;font-size:16.5px}
+
+  .pad{padding:32px 40px}
+  p{margin:0 0 16px}
+  .lede{font-size:18.5px;line-height:1.55}
+
+  h2.sec{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--muted);margin:32px 0 18px;
+    padding-bottom:9px;border-bottom:1px solid var(--rule)}
+
+  .policy{margin:0;padding:22px 26px;background:var(--tealtint);
+    border-left:4px solid var(--teal);border-radius:0 8px 8px 0}
+  .policy ul{list-style:none;margin:0;padding:0}
+  .policy li{padding:9px 0 9px 18px;position:relative;font-size:16.5px;line-height:1.55;
+    border-bottom:1px solid #D5E4EA}
+  .policy li:last-child{border-bottom:0}
+  .policy li::before{content:"";position:absolute;left:0;top:18px;width:7px;height:7px;
+    border-radius:50%;background:var(--teal)}
+  .policy b{font-weight:600;color:var(--teal)}
+
+  .entry{padding:22px 0;border-bottom:1px solid #EDE7DC}
+  .entry:last-of-type{border-bottom:0}
+  .when{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--rust);margin:0 0 6px}
+  .what{font-size:19px;font-weight:400;margin:0 0 8px;line-height:1.35}
+  .where{font:400 14.5px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);margin:0 0 10px}
+  .where a{color:var(--teal)}
+  .detail{margin:0;font-size:16.5px}
+  .detail .was{color:var(--muted)}
+
+  .none{margin:0;padding:26px;background:#F7F4ED;border:1px dashed var(--rule);
+    border-radius:9px;text-align:center;color:var(--muted);font-style:italic;font-size:16.5px}
+
+  .report{margin:0;padding:28px 32px;background:var(--rusttint);border-left:5px solid var(--rust)}
+  .report h2{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--rust);margin:0 0 13px}
+  .ask{font-size:19.5px;line-height:1.5;margin:0 0 12px}
+  .btn{display:inline-block;margin:6px 0 12px;padding:15px 30px;background:var(--rust);
+    color:#FDF8F5;text-decoration:none;border-radius:30px;
+    font:600 15px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.03em}
+  .btn:hover{background:#8A3620}
+  .fallback{font:400 13.5px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);margin:0}
+  .fallback a{color:var(--rust)}
+
+  footer{padding:24px 40px 44px;border-top:1px solid var(--rule);
+    font:400 13px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);text-align:center;line-height:1.7}
+  .home{display:inline-block;margin:0 0 14px;padding:8px 18px;border-radius:20px;
+    border:1px solid var(--rule);background:#F1EEE7;color:var(--teal);text-decoration:none;
+    font:600 12.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.05em}
+  .home:hover{background:var(--teal);border-color:var(--teal);color:#F6FAFB}
+
+  @media (max-width:620px){
+    header.top,.pad,footer{padding-left:20px;padding-right:20px}
+    .report{padding:22px 20px}
+    h1{font-size:27px} body{font-size:16.5px} .ask{font-size:18px}
+  }
+  @media print{ body{background:#fff} .sheet{box-shadow:none;max-width:none} }
+  .mine{display:inline-block;margin:9px 0 0;opacity:.78;font-size:.94em}
+
+  .btn{display:inline-block;margin:6px 0 12px;padding:15px 30px;background:var(--rust);
+    color:#FDF8F5;text-decoration:none;border-radius:30px;
+    font:600 15px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.03em}
+  .btn:hover{background:#8A3620}
+  .aside{margin:0 0 16px;padding:18px 22px;background:#F4F1EA;
+    border-left:4px solid var(--rule);border-radius:0 8px 8px 0;
+    font-size:15.5px;line-height:1.6;color:#4A4640}
+  .aside b{color:var(--ink)}
+  .big{font-size:20px;line-height:1.45;margin:0 0 18px}
+  .nolink{font:600 15px 'Helvetica Neue',Arial,sans-serif;color:var(--rust);
+    margin:6px 0 12px}
+  #closed{display:none}
+  #closed .policy{background:var(--rusttint);border-left-color:var(--rust)}
+  #closed .policy b{color:var(--rust)}
+</style>
+<body>
+<div class="sheet">
+
+  <header class="top">
+    <a class="tophome" href="./">&larr;&nbsp; Home</a>
+    <p class="eyebrow"><a class="mast" href="./">ICU and You</a></p>
+    <h1>The end-of-year survey</h1>
+    <p class="kicker">Anonymous, five to ten minutes, and open until midnight on Friday</p>
+  </header>
+
+  <div class="pad">
+
+    <div id="open">
+      <p class="lede">Once a year it is worth asking what is working and what is not. This is
+        that, and it covers two things together: the ICU education and training programme, and
+        this website.</p>
+
+      <div class="policy">
+        <ul>
+          <li><b>Anonymous.</b> No name, no email address, nothing that identifies you. I see
+            the answers, not who sent them.</li>
+          <li><b>Five to ten minutes.</b> Mostly tick boxes and ratings out of five, with room
+            to write at the end if you want it.</li>
+          <li><b>Open from Tuesday 15 December until midnight on Friday 18 December 2026.</b>
+            Four days, deliberately &mdash; a short window gets answered, a long one gets
+            forgotten.</li>
+          <li><b>Results published in the first newsletter of next year</b>, and on this
+            site.</li>
+        </ul>
+      </div>
+
+      <h2 class="sec">What I am actually asking</h2>
+
+      <p>Which parts you use, which parts you skip, and what is missing. The site has grown a
+        long way past what it was a year ago, and I genuinely do not know which of it earns its
+        keep. The ratings are quick. The boxes at the end &mdash; what is working, what is not,
+        and what you would like next year &mdash; are the part I will read twice.</p>
+
+      <p>A good deal of it will not apply to you, and there is a <b>Not applicable</b> option on
+        every line. Please use it rather than guessing: knowing that something was never read is
+        as useful to me as knowing it was liked.</p>
+
+      <p class="big">It takes less time than this page suggests.</p>
+
+      <p id="btnwrap"><a class="btn" id="go" href="./">Open the survey</a></p>
+
+      <div class="aside">
+        <p><b>Two notes before you go.</b> The survey itself is a Google form, so the button
+          takes you off this site. This site counts page visits with GoatCounter, which uses no
+          cookies and sets nothing on your device &mdash; Google&rsquo;s form is Google&rsquo;s, and runs on
+          their terms rather than mine. That is the trade for something that could be built in a
+          day and will tally the answers for me.</p>
+        <p style="margin:0">And because the written boxes are free text: please do not put
+          anything in them that identifies you, a colleague or a patient. The same rule as the
+          rest of the site.</p>
+      </div>
+    </div>
+
+    <div id="closed">
+      <p class="lede">The survey has closed. Thank you to everybody who filled it in &mdash;
+        particularly those who used the written boxes, which take longer and are worth more.</p>
+      <div class="policy">
+        <ul>
+          <li><b>It ran from Tuesday 15 to Friday 18 December 2026.</b></li>
+          <li><b>The results go out in the first newsletter of next year</b>, and will be posted
+            on this site alongside what I intend to do about them.</li>
+          <li><b>If you missed it</b> and still want to say something, every page here has a
+            reply button, and that route never closes.</li>
+        </ul>
+      </div>
+      <p>There will be another one at the end of next year.</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <a class="home" href="./">&larr; &nbsp;All of ICU AND YOU</a><br>
+    ICU AND YOU &nbsp;&#183;&nbsp; End-of-year survey &nbsp;&#183;&nbsp;
+    <a href="about.html">About</a><br>
+    Educational use only. Not clinical protocol &mdash; local guidance always takes precedence.
+  <br>
+    <span class="mine">Views my own, not those of NSW Health or any other organisation. No identifiable patients &mdash; scenarios are constructed or combined for teaching. <a href="about.html">More</a>.</span>
+  </footer>
+
+</div>
+<script>
+  /* The survey link. Replace the placeholder with the Google form's share
+     link and nothing else needs touching. While it is still the placeholder
+     the button is swapped for a line of text, so the page cannot go up with
+     a dead button on it. */
+  var FORM_URL = "PASTE-THE-GOOGLE-FORM-LINK-HERE";
+
+  /* Midnight at the end of Friday 18 December 2026, Sydney time, written as
+     the absolute instant so every reader anywhere gets the same answer. */
+  var CLOSES = new Date("2026-12-18T13:00:00Z");
+
+  (function () {
+    var open = document.getElementById("open");
+    var closed = document.getElementById("closed");
+    if (new Date() > CLOSES) {
+      open.style.display = "none";
+      closed.style.display = "block";
+      return;
+    }
+    var go = document.getElementById("go");
+    if (FORM_URL.indexOf("PASTE") === 0) {
+      var p = document.createElement("p");
+      p.className = "nolink";
+      p.textContent = "The survey link will be here on Tuesday morning.";
+      go.parentNode.replaceChild(p, go);
+    } else {
+      go.setAttribute("href", FORM_URL);
+      go.setAttribute("rel", "noopener");
+    }
+  })();
+</script>
+<script data-goatcounter="https://icuandyou.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

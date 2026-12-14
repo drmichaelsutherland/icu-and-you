@@ -78,6 +78,20 @@
   .tn{margin-top:5px;padding-top:6px;border-top:1px solid #E4DCCE;max-width:44ch;
     font:400 12.5px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);line-height:1.5}
   .tn b{color:var(--rust);font-weight:600}
+  .svybar{display:none;margin:0;padding:17px 40px;background:var(--rusttint);
+    border-bottom:1px solid #E7D6CC}
+  .svybar p{margin:0;font:400 15.5px 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    color:var(--ink);line-height:1.5;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+  .svybar .lab{font:600 10.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--rust)}
+  .svybar .go{margin-left:auto;padding:8px 18px;border-radius:20px;background:var(--rust);
+    color:#FDF8F5;text-decoration:none;white-space:nowrap;
+    font:600 12.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.04em}
+  .svybar .go:hover{background:#8A3620}
+  @media (max-width:620px){
+    .svybar{padding-left:20px;padding-right:20px}
+    .svybar .go{margin-left:0;margin-top:9px}
+  }
   .tnow{font:400 15.5px 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
     color:var(--ink);line-height:1.35;margin:1px 0 10px;padding-bottom:10px;
     border-bottom:1px solid #E4DCCE;max-width:44ch}
@@ -487,7 +501,7 @@
   .arab{font-family:'SF Arabic','Geeza Pro','Noto Naskh Arabic','Traditional Arabic','Segoe UI',serif;
     font-size:1.08em;unicode-bidi:isolate;direction:rtl}
 </style>
-<!-- BUILD-STAMP 2026-12-11 04:13 UTC | pages:163 -->
+<!-- BUILD-STAMP 2026-12-13 19:44 UTC | pages:163 -->
 </head>
 <body>
 <div class="sheet" id="top">
@@ -503,6 +517,12 @@
     </div>
   </header>
 
+<div class="svybar" id="svybar">
+  <p><span class="lab">Anonymous survey</span>
+    <span>Feedback on the ICU education and training programme and this website &mdash;
+      five to ten minutes, open until midnight on Friday.</span>
+    <a class="go" href="survey-2026.html">Take the survey</a></p>
+</div>
   <div class="strip">
     <div class="jumprow">
 <!-- BUILD:TEASER -->
@@ -1497,6 +1517,20 @@
     landUnder(first);
   })();
 })();
+</script>
+<script>
+  /* The survey banner shows only inside its window: midnight Tuesday 15
+     December to midnight at the end of Friday 18 December, Sydney time,
+     written as absolute instants so a reader anywhere gets the same answer.
+     Loaded before the window it stays hidden and appears on the day; after
+     it, it disappears. Delete this block and the .svybar markup in January. */
+  (function () {
+    var now = new Date();
+    if (now >= new Date("2026-12-14T13:00:00Z") && now <= new Date("2026-12-18T13:00:00Z")) {
+      var b = document.getElementById("svybar");
+      if (b) { b.style.display = "block"; }
+    }
+  })();
 </script>
 <script data-goatcounter="https://icuandyou.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
