@@ -107,8 +107,6 @@
     font-size:15.5px;line-height:1.6;color:#4A4640}
   .aside b{color:var(--ink)}
   .big{font-size:20px;line-height:1.45;margin:0 0 18px}
-  .nolink{font:600 15px 'Helvetica Neue',Arial,sans-serif;color:var(--rust);
-    margin:6px 0 12px}
   #closed{display:none}
   #closed .policy{background:var(--rusttint);border-left-color:var(--rust)}
   #closed .policy b{color:var(--rust)}
@@ -157,7 +155,8 @@
 
       <p class="big">It takes less time than this page suggests.</p>
 
-      <p id="btnwrap"><a class="btn" id="go" href="./">Open the survey</a></p>
+      <p id="btnwrap"><a class="btn" id="go" rel="noopener"
+       href="https://docs.google.com/forms/d/e/1FAIpQLSfVrP7ZE_JcFc25tFXqSrleu-irUOGBLbi-BZaQg1eYtvvF2g/viewform">Open the survey</a></p>
 
       <div class="aside">
         <p><b>Two notes before you go.</b> The survey itself is a Google form, so the button
@@ -199,11 +198,9 @@
 
 </div>
 <script>
-  /* The survey link. Replace the placeholder with the Google form's share
-     link and nothing else needs touching. While it is still the placeholder
-     the button is swapped for a line of text, so the page cannot go up with
-     a dead button on it. */
-  var FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfVrP7ZE_JcFc25tFXqSrleu-irUOGBLbi-BZaQg1eYtvvF2g/viewform";
+  /* The form link lives in the href on the button in the markup above, not
+     so the button still works with JavaScript turned off. This script only
+     closes the page when the window runs out. */
 
   /* Midnight at the end of Friday 18 December 2026, Sydney time, written as
      the absolute instant so every reader anywhere gets the same answer. */
@@ -216,16 +213,6 @@
       open.style.display = "none";
       closed.style.display = "block";
       return;
-    }
-    var go = document.getElementById("go");
-    if (FORM_URL.indexOf("PASTE") === 0) {
-      var p = document.createElement("p");
-      p.className = "nolink";
-      p.textContent = "The survey link will be here on Tuesday morning.";
-      go.parentNode.replaceChild(p, go);
-    } else {
-      go.setAttribute("href", FORM_URL);
-      go.setAttribute("rel", "noopener");
     }
   })();
 </script>
