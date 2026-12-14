@@ -131,6 +131,11 @@
    "terracotta",
    "multimedia"
   ],
+  "news": [
+   "In The News",
+   "nero striped",
+   "multimedia"
+  ],
   "public": [
    "For the general public",
    "ocean",
@@ -2276,6 +2281,49 @@
    "blurb": "Sixteen clues for the season, and lighter than the rest of the series. Mistletoe and what it was once thought to improve, a houseplant with an undeserved reputation, Christmas in Sinhala and in Malay, what draws the sleigh where it is too hot for reindeer — and four from the unit: the Christmas Eve coronary that peaks at ten at night, the arrhythmia named after a weekend, the wet season’s great mimicker, and what comes out of the remote control and gets swallowed. Fill it in on screen, or print it."
   },
   {
+   "file": "in-the-news-01-the-other-diagnosis.html",
+   "series": "news",
+   "colour": "nero striped",
+   "number": "1",
+   "title": "The other diagnosis (a suspected Ebola case in Australia)",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "In The News",
+   "link_label": "Open",
+   "keywords": "ebola malaria congo drc bundibugyo viral haemorrhagic fever biocontainment westmead nsw health mid north coast isolation travel history notifiable quarantine news reporting typhoid returned traveller",
+   "blurb": "A resident of the Mid North Coast comes home from the Democratic Republic of the Congo unwell, is isolated as a possible case of Ebola, moved to the NSW Biocontainment Centre at Westmead by specialised ambulance, and two days later tests negative for Ebola and positive for malaria. What happened across three days, what went right, what the reports do not say, what a clinician takes from it, and how the story was told. Written from public reporting only, and dated."
+  },
+  {
+   "file": "mnemonic-61-once-upon-a-time.html",
+   "series": "mnemonic",
+   "colour": "olive",
+   "number": "61",
+   "title": "Once upon a time",
+   "topic": "Christmas and ICU",
+   "slug": "christmas",
+   "week": true,
+   "pos": 5,
+   "keywords": "dialysis renal replacement therapy crrt indications oliguria anuria urea acidosis temperature neuropathy oedema creatinine potassium hyperkalaemia pericarditis overdose lithium methanol salicylate encephalopathy myopathy sodium hypernatraemia hyponatraemia christmas bellomo ronco starrt-aki",
+   "blurb": "A Christmas sentence carrying the potential indications for dialysis, first sent to the trainees by email in December 2024 with one letter left blank and an invitation to guess it. Once upon a time there were no Christmas princess poems: oliguria, urea, acidosis, temperature, then neuropathy and oedema, then creatinine, then the P you still have to guess, then pericarditis, overdose, encephalopathy, myopathy and sodium. The thresholds are Bellomo’s, from Oh’s Intensive Care Manual, and they move with the source — an earlier list with Ronco put urea at 30 rather than 35. Creatinine is micromoles, not millimoles, which the widely copied summary gets wrong. And why “potential” is in the title: a list of indications says when the kidneys have run out of time, not that the machine should start the moment a number crosses a line."
+  },
+  {
+   "file": "superquiz-68-christmas-and-icu.html",
+   "series": "superquiz",
+   "colour": "wine",
+   "number": "68",
+   "title": "Christmas and ICU",
+   "topic": "Christmas and ICU",
+   "slug": "christmas",
+   "week": true,
+   "pos": 6,
+   "badge": "Superquiz",
+   "link_label": "Take the quiz",
+   "keywords": "christmas myths jingle bells boxing day xmas chest radiograph galaxy cirrhosis variceal bleeding megaloblastic anaemia b12 folate common bile duct ampulla quiz",
+   "blurb": "Five open-book questions for the season. Which of four Christmas stories is not a myth — the answer being that Jingle Bells was never written as a Christmas song, published in 1857 as a sleigh song whose words do not mention the day. Then a chest radiograph with a galaxy in it, gaps to fill on bleeding in cirrhosis, megaloblastic anaemia, and the distal common bile duct and ampulla. Three or more earns a certificate."
+  },
+  {
    "file": "screening-room-02-awakenings.html",
    "series": "screening",
    "colour": "copper",
@@ -2302,7 +2350,7 @@
    "standing": true,
    "badge": "The Screening Room",
    "link_label": "Open",
-   "blurb": "The Screening Room No. 2. William Hurt as a cardiac surgeon who develops a cough and then has to be a patient in his own hospital. The doctor it came from was real, and was told four times that his hoarse voice was something else — a cold, allergies, his overbite, his nerves — before a speech clinic put a camera on his cords. The difference is that he underwent no transformation whatever; a colleague said he needed none. That part was written in. Also an Australian screenwriter, an Australian cinematographer, the man who built the war room in Dr Strangelove designing the waiting rooms, and the protest the whole film is built on — which our own patients are mostly not able to make."
+   "blurb": "William Hurt as a cardiac surgeon who develops a cough and then has to be a patient in his own hospital. The doctor it came from was real, and was told four times that his hoarse voice was something else — a cold, allergies, his overbite, his nerves — before a speech clinic put a camera on his cords. The difference is that he underwent no transformation whatever; a colleague said he needed none. That part was written in. Also an Australian screenwriter, an Australian cinematographer, the man who built the war room in Dr Strangelove designing the waiting rooms, and the protest the whole film is built on — which our own patients are mostly not able to make."
   }
  ],
  "latest": [
@@ -2317,9 +2365,9 @@
    "label": "The Screening Room 2 · Awakenings"
   },
   {
-   "file": "superpuzzle-56-christmas-and-icu-fillable.html",
-   "colour": "rust",
-   "label": "Superpuzzle 56 · Christmas and ICU"
+   "file": "in-the-news-01-the-other-diagnosis.html",
+   "colour": "nero striped",
+   "label": "In The News 1 · The other diagnosis"
   },
   {
    "file": "mind-map-39-christmas-and-icu.html",
