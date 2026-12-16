@@ -2351,9 +2351,29 @@
    "badge": "The Screening Room",
    "link_label": "Open",
    "blurb": "William Hurt as a cardiac surgeon who develops a cough and then has to be a patient in his own hospital. The doctor it came from was real, and was told four times that his hoarse voice was something else — a cold, allergies, his overbite, his nerves — before a speech clinic put a camera on his cords. The difference is that he underwent no transformation whatever; a colleague said he needed none. That part was written in. Also an Australian screenwriter, an Australian cinematographer, the man who built the war room in Dr Strangelove designing the waiting rooms, and the protest the whole film is built on — which our own patients are mostly not able to make."
+  },
+  {
+   "file": "anecdote-city-13-idiopathic.html",
+   "keywords": "coma unresponsive glasgow coma score gcs caloric oculovestibular nystagmus brainstem psychogenic functional neurological disorder conversion catatonia intubation laryngoscopy emergency department idiopathic eyelids",
+   "series": "anecdote",
+   "colour": "indigo striped",
+   "number": "13",
+   "title": "Idiopathic",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "Anecdote City",
+   "link_label": "Open",
+   "blurb": "A 25-year-old goes out to his car before dawn for an early start on a building site, and his father finds him slumped in the driver’s seat, breathing, with a pulse, and responding to nothing at all. A registrar studying for his final exams works through the night: scan, bloods, films, drug screens, infectious disease tests, nailbed pressure, sternal rub. Nothing, nothing, nothing. The diagnosis finally arrives at the tip of a laryngoscope, in two words. With a note on the bedside test that would have answered it in two minutes, on the eyelids as the giveaway, and on why psychogenic has never meant pretending."
   }
  ],
  "latest": [
+  {
+   "file": "anecdote-city-13-idiopathic.html",
+   "colour": "indigo striped",
+   "label": "Anecdote City 13 · Idiopathic"
+  },
   {
    "file": "screening-room-03-the-doctor.html",
    "colour": "copper",
@@ -2363,11 +2383,6 @@
    "file": "screening-room-02-awakenings.html",
    "colour": "copper",
    "label": "The Screening Room 2 · Awakenings"
-  },
-  {
-   "file": "in-the-news-01-the-other-diagnosis.html",
-   "colour": "nero striped",
-   "label": "In The News 1 · The other diagnosis"
   },
   {
    "file": "mind-map-39-christmas-and-icu.html",
