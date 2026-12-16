@@ -2385,6 +2385,11 @@
    "label": "The Screening Room 2 · Awakenings"
   },
   {
+   "file": "in-the-news-01-the-other-diagnosis.html",
+   "colour": "nero striped",
+   "label": "In The News 1 · The other diagnosis"
+  },
+  {
    "file": "mind-map-39-christmas-and-icu.html",
    "colour": "teal",
    "label": "Mind map 39 · Christmas and ICU"
@@ -2399,9 +2404,10 @@
   "until": "2026-12-31",
   "keep": [
    "mind-map-39-christmas-and-icu.html",
-   "the-first-child.html"
+   "the-first-child.html",
+   "in-the-news-01-the-other-diagnosis.html"
   ],
-  "why": "Mind Map 39 and The first child stay under Latest posts while the Christmas block runs. Aphorism 43 is displaced and returns when this lapses."
+  "why": "Mind Map 39 and The first child stay under Latest posts while the Christmas block runs. In The News No. 1 is held too: it went live on 10 December but its manifest entry was lost, so it appeared in no list on the site until 15 December and has had no proper turn. Latest posts runs to six rather than five while this is in force, and goes back to five, newest first, when it lapses."
  },
  "topten": [
   {
