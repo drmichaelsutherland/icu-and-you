@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICU AND YOU &middot; For the general public No. 6 &mdash; The indigestion that started at lunch</title>
+<meta name="description" content="For the general public 6: Swedish researchers looked at 283,014 heart attacks and found Christmas Eve the riskiest day of the year, peaking at about ten at night. It is not the food or the drink &mdash; New Year&rsquo;s Eve is one of the quieter nights. It is that people put off coming in. What the warning signs really are, what to do, and why it does not matter if it turns out to be nothing.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="theme-color" content="#1B2A33">
+<meta property="og:site_name" content="ICU AND YOU">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ICU AND YOU &middot; For the general public No. 6 &mdash; The indigestion that started at lunch">
+<meta property="og:description" content="Christmas Eve is the riskiest day of the year for a heart attack, and the reason is not the pudding. It is the waiting.">
+<meta property="og:image" content="https://icuandyou.com/share-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --paper:#FAFCFD; --ink:#1B262B; --muted:#5E6E75; --rule:#D5E1E7;
+    --rose:#1F6F8B; --rosetint:#EAF3F7;
+    --sky:#2E6E8E; --skytint:#E7F1F6;
+    --rust:#A8442A; --rusttint:#F9EDE7;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#E7EFF3;color:var(--ink);
+    font:400 17px/1.64 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    -webkit-text-size-adjust:100%;}
+  .sheet{max-width:800px;margin:0 auto;background:var(--paper);
+    box-shadow:0 1px 40px rgba(42,31,35,.10);}
+
+  header.top{padding:42px 40px 28px;border-bottom:2px solid var(--rose)}
+  .topseries,.tophome{display:inline-block;margin:0 0 16px 9px;padding:7px 16px;border-radius:20px;
+    border:1px solid currentColor;opacity:.62;text-decoration:none;color:inherit;
+    font:600 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.09em;
+    text-transform:uppercase;transition:opacity .12s ease}
+  .tophome{margin-left:0}
+  .topseries:hover,.tophome:hover{opacity:1}
+  .eyebrow{font:500 11.5px/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+  .eyebrow a.mast,.eyebrow a.serlink{color:inherit;text-decoration:none;
+    border-bottom:1px solid transparent}
+  .eyebrow a.mast:hover,.eyebrow a.serlink:hover{border-bottom-color:currentColor}
+  h1{font-size:35px;line-height:1.14;margin:0 0 8px;font-weight:400;letter-spacing:-.012em}
+  .kicker{color:var(--muted);margin:0;font-size:16.5px}
+
+  .pad{padding:34px 40px}
+  .plain p{font-size:17.5px;line-height:1.68}
+  p{margin:0 0 17px}
+  .lede{font-size:20.5px;line-height:1.5;margin:0 0 22px}
+
+  h2.sub{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--rose);margin:30px 0 15px;
+    padding-bottom:8px;border-bottom:1px solid var(--rule)}
+
+  ul.pts{list-style:none;margin:0 0 18px;padding:0}
+  ul.pts li{display:flex;gap:13px;padding:11px 0;border-bottom:1px solid #E6EDF1;
+    font-size:16.5px;line-height:1.5}
+  ul.pts li:last-child{border-bottom:0}
+  ul.pts b{flex:0 0 156px;font:600 14.5px 'Helvetica Neue',Arial,sans-serif;
+    color:var(--rose);line-height:1.4}
+
+  .say{margin:0 0 18px;padding:22px 26px;background:var(--skytint);
+    border-left:4px solid var(--sky);border-radius:0 8px 8px 0}
+  .say .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--sky);margin:0 0 9px}
+  .say p:last-child{margin:0}
+
+  .note{margin:0 0 18px;padding:20px 24px;background:var(--rosetint);
+    border-left:4px solid var(--rose);border-radius:0 8px 8px 0}
+  .note p:last-child{margin:0}
+
+  .urgent{margin:0 0 20px;padding:24px 28px;background:#FDF0EA;
+    border:2px solid var(--rust);border-radius:10px}
+  .urgent .lab{display:block;font:600 11.5px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--rust);margin:0 0 11px}
+  .urgent ul{margin:0 0 12px;padding:0 0 0 20px}
+  .urgent li{margin:0 0 7px;font-size:16.5px;line-height:1.5}
+  .urgent p:last-child{margin:0}
+
+  .welcome{margin:0 0 24px;padding:22px 26px;background:#F2F7F4;
+    border-left:4px solid #2E7D5B;border-radius:0 8px 8px 0}
+  .welcome .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;color:#2E7D5B;margin:0 0 9px}
+  .welcome p:last-child{margin:0}
+
+  .challenge{margin:0;padding:28px 32px;background:var(--rusttint);border-left:5px solid var(--rust)}
+  .challenge h2{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--rust);margin:0 0 13px}
+  .ask{font-size:19px;line-height:1.5;font-style:italic;margin:0 0 15px}
+  .btn{display:inline-block;margin:6px 0 12px;padding:15px 30px;background:var(--rust);
+    color:#FDF6F5;text-decoration:none;border-radius:30px;font-style:normal;
+    font:600 15px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.03em}
+  .btn:hover{background:#7F3220}
+  .btn:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+  .fallback{font:400 13.5px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);margin:0}
+  .fallback a{color:var(--rust)}
+
+  .subline{margin:0 0 14px;padding:0 0 13px;border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 14.5px/1.55 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    max-width:56ch;margin-left:auto;margin-right:auto}
+  .subline a{font-weight:500;border-bottom:1px solid currentColor;
+    text-decoration:none;color:inherit}
+  .firstpub{display:block;margin:0 0 10px;padding-bottom:9px;
+    border-bottom:1px solid currentColor;border-color:rgba(0,0,0,.09);
+    font:400 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.06em;opacity:.72}
+
+  footer{padding:24px 40px 42px;border-top:1px solid var(--rule);
+    font:400 13px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);
+    text-align:center;line-height:1.7}
+  .home{display:inline-block;margin:0 0 14px;padding:8px 18px;border-radius:20px;
+    border:1px solid var(--rule);background:#EEF4F7;color:var(--rose);text-decoration:none;
+    font:600 12.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.05em}
+  .home:hover{background:var(--rose);border-color:var(--rose);color:#FBFDFE}
+  .mine{display:inline-block;margin:9px 0 0;opacity:.78;font-size:.94em}
+  .srcs{font-size:12.5px;line-height:1.6}
+  .srcs a{color:inherit}
+
+  @media (max-width:640px){
+    header.top,.pad,footer{padding-left:20px;padding-right:20px}
+    .challenge{padding:22px 20px}
+    h1{font-size:27px} body{font-size:16.5px} .lede{font-size:18.5px} .ask{font-size:17.5px}
+    ul.pts li{flex-direction:column;gap:3px} ul.pts b{flex:none}
+  }
+
+  .takehome{margin:28px 0 0;padding:26px 30px;background:#F2F7F4;
+    border:2px solid #2E7D5B;border-radius:10px}
+  .takehome .lab{display:block;font:600 11.5px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;color:#2E7D5B;margin:0 0 14px}
+  .takehome ol{list-style:none;counter-reset:th;margin:0;padding:0}
+  .takehome li{counter-increment:th;position:relative;padding:12px 0 12px 44px;
+    border-bottom:1px solid #DCE8E1;font-size:16.5px;line-height:1.55}
+  .takehome li:last-child{border-bottom:0;padding-bottom:0}
+  .takehome li::before{content:counter(th);position:absolute;left:0;top:12px;
+    width:28px;height:28px;border-radius:50%;background:#2E7D5B;color:#F2F7F4;
+    font:600 13px 'Helvetica Neue',Arial,sans-serif;display:flex;align-items:center;
+    justify-content:center}
+  @media (max-width:640px){ .takehome{padding:22px 20px} }
+  @media print{ body{background:#fff} .sheet{box-shadow:none;max-width:none} }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="top">
+    <a class="tophome" href="./">&larr;&nbsp; Home</a>
+    <a class="topseries" href="./?s=public">More for the general public</a>
+    <p class="eyebrow"><a class="mast" href="./">ICU and You</a> &nbsp;&#183;&nbsp;
+      <a class="serlink" href="./?s=public">For the general public</a> &nbsp;&#183;&nbsp; Number 6</p>
+    <h1>The indigestion that started at lunch</h1>
+    <p class="kicker">Why Christmas Eve tops the list for heart attacks, and why the reason is not the one you would guess</p>
+  </header>
+
+  <div class="pad plain">
+    <div class="welcome">
+      <span class="lab">Who this is for</span>
+      <p>Anyone at all. No medicine is assumed and none is required. This is the piece on this site
+        I would most like people to read <em>before</em> Christmas Day rather than after it.</p>
+      <p>I am an intensive care specialist in a regional unit. It is not about a disease so much as
+        about a decision &mdash; the one people make, every year, to wait.</p>
+      <p>The figures and the telephone numbers are Australian. If you are reading this somewhere
+        else, the shape of it will be the same; those will not.</p>
+    </div>
+
+    <p class="lede">Somebody will read this, and then on Christmas Day they will feel something in
+      their chest at about one in the afternoon, and they will not say anything until ten at night.
+      I would like to talk you out of it now, while nothing is happening and you are in a position
+      to think clearly.</p>
+
+    <h2 class="sub">The night it happens</h2>
+
+    <p>Swedish researchers did something unusually clean. They took every heart attack reported to
+      their national registry over sixteen years &mdash; 283,014 of them &mdash; and simply asked
+      when they happened.</p>
+
+    <p>Christmas Eve came out on top. Not Christmas Day, not New Year, not any other date in the
+      calendar they looked at. On Christmas Eve, heart attacks ran about thirty-seven per cent above
+      what the time of year would otherwise predict. And they did not peak in the small hours, which
+      is when heart attacks usually peak. They peaked at about ten o&rsquo;clock at night.</p>
+
+    <p>The same shape turns up in American death certificates, where Christmas Day, Boxing Day and
+      New Year&rsquo;s Day sit at the top of the year for cardiac deaths. Different country,
+      different system, same few days.</p>
+
+    <h2 class="sub">It is not the party</h2>
+
+    <p>Everybody has the explanation ready: the drink, the ham, the pudding, the late night, the
+      family. It is a good theory and the data do not support it.</p>
+
+    <p>Because in the same Swedish figures, <strong>New Year&rsquo;s Eve is not raised at all.</strong>
+      If anything it sits slightly below expected. If this were about rich food, alcohol and being up
+      past midnight, New Year&rsquo;s Eve would be the worst night of the year, and it is one of the
+      quieter ones.</p>
+
+    <p>Look instead at who it happened to. The effect was strongest in people over seventy-five, in
+      people with diabetes, and in people who already knew they had heart disease. In other words,
+      the people with the most reason to take a symptom seriously, and the most reason to go in
+      early.</p>
+
+    <h2 class="sub">What ten o&rsquo;clock at night actually means</h2>
+
+    <p>Ten at night is not when it starts. Ten at night is when the day is finally over.</p>
+
+    <p>The presents are done. The lunch is done. The dishes are done. The visitors have gone or have
+      gone to bed, the kitchen is quiet, and for the first time in twelve hours there is nobody who
+      needs anything. That is the hour at which a person stops having reasons to ignore what their
+      chest has been telling them since lunchtime.</p>
+
+    <p>The heart attack did not wait for ten o&rsquo;clock. The person did.</p>
+
+    <h2 class="sub">How long people wait, which is longer than you think</h2>
+
+    <p>The Australian work on this is not recent, but it has been consistent for thirty years. In a
+      study from the mid-1990s, Australians having a heart attack took a median of
+      <strong>six and a half hours</strong> to reach hospital. A later study of people with chest
+      pain put it at a bit over three hours. Not minutes. Hours.</p>
+
+    <p>Country people wait about half an hour longer than city people, on top of a longer drive.</p>
+
+    <p>And here is the one that ought to stop all of us. People who already know they have heart
+      disease do not get there any faster than anybody else. Knowing is not the problem.</p>
+
+    <h2 class="sub">The reasons people give themselves</h2>
+
+    <p>These are not stupid reasons. They are the reasons you would give, and I would give. Written
+      down in December, with nothing at stake, they look thinner than they do on the day.</p>
+
+    <p><strong>It does not feel like it does on television.</strong> More than a third of heart
+      attacks come without the crushing chest pain everybody is waiting for. It can be an ache, a
+      heaviness, a tightness, a pressure, a feeling of indigestion that will not shift.</p>
+
+    <p><strong>I do not want to make a fuss.</strong> Embarrassment is a documented cause of delay.
+      So is not wanting to bother anybody.</p>
+
+    <p><strong>I am not going to be the one who ruined Christmas.</strong> Which is, I promise you,
+      the single most expensive sentence in this piece.</p>
+
+    <p><strong>The house is full, and whoever would drive has had a drink.</strong> Both true, and
+      neither is an argument for waiting, for a reason I will come to.</p>
+
+    <p><strong>It is probably the prawns.</strong> Or the ham, or the heat, or lifting the esky. It
+      might well be. That is a thing to find out, not a thing to assume at ten at night with the
+      lights off.</p>
+
+    <p><strong>I will see how I am in the morning.</strong> This is the one that kills people.</p>
+
+    <p><strong>I will ring the doctor first.</strong> Ringing a general practitioner before an
+      ambulance is associated with nearly an hour of extra delay. Your GP is excellent and is not
+      carrying a defibrillator in the car.</p>
+
+    <h2 class="sub">What you are actually looking for</h2>
+
+    <p>The Heart Foundation lists the warning signs as pain or discomfort in the chest, pain in the
+      arm or shoulder, shortness of breath, feeling sick, sweaty or dizzy, and pain in the back,
+      neck or jaw. The less obvious ones on that list are particularly common in women.</p>
+
+    <p>It may not be pain at all. People describe heaviness, tightness, pressure, fullness, a band,
+      a weight. Plenty of them describe indigestion.</p>
+
+    <div class="urgent">
+      <span class="lab">What to do</span>
+      <p><strong>Tell somebody how you feel.</strong> Out loud, to a person in the room. That is the
+        Heart Foundation&rsquo;s first step and it is the one people skip.</p>
+      <p><strong>If it is severe, if it is getting worse, or if it has not gone after ten minutes,
+        ring 000 and ask for an ambulance.</strong></p>
+      <p><strong>Do not drive, and do not be driven.</strong> An ambulance is not a lift to hospital.
+        It is the treatment arriving in your driveway, with an ECG and a defibrillator and people who
+        use both every day. About a quarter of those who die of a heart attack do so within an hour
+        of the first symptom, and a car cannot do anything about that. An ambulance can.</p>
+      <p><strong>Then make it easy for them.</strong> Unlock the front door. Put the outside light
+        on. Have somebody wave them down, and put the list of medicines where it can be picked
+        up.</p>
+    </div>
+
+    <h2 class="sub">And if it turns out to be nothing</h2>
+
+    <p>Then it turns out to be nothing, and that is a good night, not a wasted one.</p>
+
+    <p>Nobody minds. The paramedics do not mind; this is the work, and they would far rather come
+      out to reflux than to the other thing an hour too late. The emergency department does not
+      mind. Most of the chest pain that walks through the door on Christmas Day is not a heart
+      attack, and everybody there knows it, and they want to see it anyway, because the only way to
+      find the ones that matter is to look at all of them.</p>
+
+    <p>You will not be the first that night. You will probably not be the first that hour.</p>
+
+    <p>And on the other side of it: nobody remembers the Christmas lunch that got interrupted. They
+      remember the other one, in detail, for the rest of their lives.</p>
+
+    <div class="say">
+      <span class="lab">If you remember one thing from this page</span>
+      <p>If something in your chest started hours ago and you are still weighing it up &mdash; the
+        weighing up is the dangerous part. Not the pain. The deciding.</p>
+    </div>
+
+    <div class="takehome">
+      <span class="lab">Take home</span>
+      <ol>
+        <li><strong>Christmas Eve is the riskiest day of the year</strong> in the best data we have,
+          and it peaks at about ten at night, hours after the trouble started.</li>
+        <li><strong>It is not the food or the drink.</strong> New Year&rsquo;s Eve is not raised at
+          all. It is the waiting.</li>
+        <li><strong>It often does not feel like the television version.</strong> Heaviness,
+          tightness, breathlessness, sweating, jaw or back or arm, feeling awful and not knowing
+          why.</li>
+        <li><strong>Severe, getting worse, or more than ten minutes &mdash; ring 000.</strong> Say
+          the words &ldquo;chest pain&rdquo; and let them decide.</li>
+        <li><strong>Ambulance, not the car, and not the GP first.</strong> The treatment comes to
+          you, and ringing around first costs about an hour.</li>
+        <li><strong>If you are the well one in the room, ask.</strong> People who will not say
+          anything unprompted will usually answer a direct question.</li>
+      </ol>
+    </div>
+
+    <div class="challenge">
+      <h2>Ask me anything</h2>
+      <p class="ask">Really &mdash; anything. There is no such thing as a question that is too
+        basic.</p>
+      <p>And this one has a question of its own, which I would like answered honestly rather than
+        tidily. Have you ever waited? Sat with something that did not feel right, and decided to see
+        how you were in the morning?</p>
+      <p>If so, I would like to know what you told yourself at the time. Not what you concluded
+        afterwards &mdash; the actual sentence, on the night. I think those sentences are the most
+        useful things anybody could put into a page like this one, and they cannot come from me,
+        because I have only ever heard them second-hand, in a resuscitation bay, from somebody&rsquo;s
+        husband or daughter explaining why it took so long.</p>
+      <p>I cannot give advice about a particular person or a particular illness, and I will say so
+        plainly if that is what is being asked. Everything else is fair game.</p>
+      <p><a class="btn" href="mailto:icuandyou@icloud.com?subject=For%20the%20general%20public%206%20-%20a%20question&body=My%20question%3A%0D%0A%0D%0A%0D%0AHave%20you%20ever%20waited%3F%20What%20did%20you%20tell%20yourself%20at%20the%20time%20%E2%80%94%20the%20actual%20sentence%2C%20on%20the%20night%3A%0D%0A%0D%0A%0D%0AWhat%20finally%20made%20you%20go%2C%20or%20made%20somebody%20make%20you%20go%3A%0D%0A%0D%0A%0D%0A---%0D%0A%0D%0AName%20%28optional%29%3A%0D%0A%0D%0A---%0D%0A%0D%0AThinking%20about%20this%20ICU%20AND%20YOU%20post%20overall%20%E2%80%94%20was%20it%20useful%20to%20you%2C%20or%20would%20it%20be%20useful%20to%20others%3F%0D%0A">Send me a question</a></p>
+      <p class="fallback" style="margin-bottom:9px">How you are credited is entirely your call &mdash; by name, by initials, or not at all &mdash; whether you write the piece or I do, and whether I quote you or simply say who sent something in; nothing of yours goes up with your name on it unless you have said yes.</p>
+      <p class="fallback">The button opens a reply straight to me. If your device blocks it, write to
+        <a href="mailto:icuandyou@icloud.com">icuandyou@icloud.com</a> instead.</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <span class="firstpub">First published December 2026</span>
+    <p class="subline">Two emails a week &mdash; the Friday newsletter for all subscribers, and, for clinical subscribers,
+      the mind map and puzzles the moment they go up on Tuesday. Occasional announcements of new
+      features as they arrive. What went up and why it mattered, the best of your replies, and
+      original feature stories, news and views. <a href="https://joinlist.com/f/5adad2d6">Come and join us</a>.</p>
+    <a class="home" href="./">&larr; &nbsp;All of ICU AND YOU</a><br>
+    ICU AND YOU &nbsp;&#183;&nbsp; For the general public No. 6<br>
+    <span class="srcs">The Christmas Eve figures are Moman A Mohammad and colleagues,
+      <cite>Christmas, national holidays, sport events, and time factors as triggers of acute
+      myocardial infarction: SWEDEHEART observational study 1998&ndash;2013</cite>,
+      <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6289164/"><em>BMJ</em> 2018;363:k4811</a>
+      &mdash; 283,014 infarctions, Christmas Eve incidence rate ratio 1.37 (95% confidence interval
+      1.29 to 1.46), the highest of any period studied, peaking around 10 pm, and strongest in
+      patients aged 75 and over, those with diabetes and those with existing coronary disease. New
+      Year&rsquo;s Eve was not raised (0.92, 0.86 to 0.99). The American pattern is David P Phillips
+      and colleagues, <cite>Cardiac mortality is higher around Christmas and New Year&rsquo;s than at
+      any other time</cite>, <em>Circulation</em> 2004;110:3781&ndash;3788. The waiting times, the
+      reasons for delay, the extra delay after ringing a general practitioner, and the figure of
+      about a quarter of deaths occurring within an hour of the first symptom are Judith C Finn and
+      colleagues for the Heart Foundation&rsquo;s Chest Pain Every Minute Counts working group,
+      <a href="https://www.mja.com.au/journal/2007/187/5/patient-delay-responding-symptoms-possible-heart-attack-can-we-reduce-time-care"><cite>Patient
+      delay in responding to symptoms of possible heart attack</cite></a>, <em>Medical Journal of
+      Australia</em> 2007;187(5):293&ndash;298. The warning signs and the action plan are the
+      <a href="https://www.heartfoundation.org.au/your-heart/heart-attack-warning-signs">Heart
+      Foundation</a>.</span><br>
+        General information only. This is not medical advice and cannot take account of any individual person
+    or illness. If you are worried about yourself or somebody else now, ring your doctor, healthdirect on
+    1800&nbsp;022&nbsp;222, or 000.<br>
+    <span class="mine">Views my own, not those of NSW Health or any other organisation. No identifiable
+    patients &mdash; scenarios are constructed or combined for teaching. <a href="about.html">More</a>.</span>
+  </footer>
+
+</div>
+<script src="glossary.js" defer></script>
+<script data-goatcounter="https://icuandyou.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

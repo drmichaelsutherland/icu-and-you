@@ -2366,9 +2366,28 @@
    "badge": "Anecdote City",
    "link_label": "Open",
    "blurb": "A 25-year-old goes out to his car before dawn for an early start on a building site, and his father finds him slumped in the driver’s seat, breathing, with a pulse, and responding to nothing at all. A registrar studying for his final exams works through the night: scan, bloods, films, drug screens, infectious disease tests, nailbed pressure, sternal rub. Nothing, nothing, nothing. The diagnosis finally arrives at the tip of a laryngoscope, in two words. With a note on the bedside test that would have answered it in two minutes, on the eyelids as the giveaway, and on why psychogenic has never meant pretending."
+  },
+  {
+   "file": "public-06-the-indigestion-that-started-at-lunch.html",
+   "series": "public",
+   "colour": "ocean",
+   "number": "6",
+   "title": "The indigestion that started at lunch",
+   "topic": "Christmas and ICU",
+   "slug": "christmas",
+   "week": true,
+   "pos": 10,
+   "badge": "For the general public",
+   "link_label": "Open",
+   "blurb": "Swedish researchers took every heart attack in their national registry over sixteen years, 283,014 of them, and asked when they happened. Christmas Eve came out highest of any day in the year, about thirty-seven per cent above expectation, peaking not in the small hours but at ten at night. It is not the food and it is not the drink — New Year’s Eve is one of the quieter nights. Ten o’clock is simply the hour the day finally ends and a person stops having reasons to ignore what their chest has been saying since lunchtime. Written for anyone at all: how long Australians actually wait, the reasons they give themselves, what the warning signs really are, what to do, and why it does not matter in the least if it turns out to be nothing."
   }
  ],
  "latest": [
+  {
+   "file": "public-06-the-indigestion-that-started-at-lunch.html",
+   "colour": "ocean",
+   "label": "For the general public 6 · The indigestion that started at lunch"
+  },
   {
    "file": "anecdote-city-13-idiopathic.html",
    "colour": "indigo striped",
@@ -2378,11 +2397,6 @@
    "file": "screening-room-03-the-doctor.html",
    "colour": "copper",
    "label": "The Screening Room 3 · The Doctor"
-  },
-  {
-   "file": "screening-room-02-awakenings.html",
-   "colour": "copper",
-   "label": "The Screening Room 2 · Awakenings"
   },
   {
    "file": "in-the-news-01-the-other-diagnosis.html",
