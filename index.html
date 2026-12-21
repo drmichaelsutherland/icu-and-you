@@ -61,6 +61,10 @@
   .lockup{display:flex;align-items:center;gap:26px}
   .lockup .logo{flex:none;width:auto;height:96px;display:block}
   .lockup .words{flex:1;min-width:0}
+  /* Christmas 2026. The sprig hides itself after Twelfth Night; the markup and
+     these two rules can come out with the survey bar in January. */
+  .holly{flex:none;display:none;width:84px;margin:-18px -6px 0 10px;opacity:.9}
+  .holly svg{display:block;width:100%;height:auto}
   .eyebrow{font:500 11.5px/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:.26em;
     text-transform:uppercase;color:var(--muted);margin:0 0 14px}
   h1{font-size:38px;line-height:1.12;margin:0 0 10px;font-weight:400;letter-spacing:-.015em}
@@ -458,6 +462,7 @@
     details.sugg{margin-left:18px;margin-right:18px}
     .tt{font-size:17.5px}
     .lockup{flex-direction:column;align-items:flex-start;gap:14px}
+    .holly{display:none !important}
     .lockup .logo{height:74px}
     .item{flex-direction:column;gap:10px}
     .badge{flex:none;text-align:left;padding-top:0}
@@ -502,7 +507,7 @@
   .arab{font-family:'SF Arabic','Geeza Pro','Noto Naskh Arabic','Traditional Arabic','Segoe UI',serif;
     font-size:1.08em;unicode-bidi:isolate;direction:rtl}
 </style>
-<!-- BUILD-STAMP 2026-12-21 01:43 UTC | pages:169 -->
+<!-- BUILD-STAMP 2026-12-21 02:05 UTC | pages:168 -->
 </head>
 <body>
 <div class="sheet" id="top">
@@ -515,6 +520,7 @@
         <h1>ICU and You</h1>
         <p class="kicker">A comprehensive intensive care education programme, a topic at a time &mdash; Coffs Harbour Health Campus</p>
       </div>
+      <div class="holly" id="holly"><svg viewBox="-2 -36 92 74" width="92" height="74" aria-hidden="true"><g stroke="#2F5A3C" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M80,-32 C70,-26 61,-16 57,-4" stroke-width="1.5"/><g transform="translate(56,-3) rotate(158) scale(.92)"><path d="M0,0Q4,-4.6 8,-6.2 L12.5,-11.8 Q14.2,-6.2 17.6,-5.4Q20.2,-5.8 22.2,-7.4 L26.8,-12.4 Q28.4,-6.6 31.8,-5.4Q34.2,-5.6 36.2,-6.6 L40.4,-10.2 Q43.2,-5 46,0Q43.2,5 40.4,10.2 L36.2,6.6 Q34.2,5.6 31.8,5.4Q28.4,6.6 26.8,12.4 L22.2,7.4 Q20.2,5.8 17.6,5.4Q14.2,6.2 12.5,11.8 L8,6.2 Q4,4.6 0,0 Z" fill="#DCE8DC" stroke-width=".9"/><path d="M4,0 Q25,-1.2 42,0" stroke-width=".7" opacity=".45"/></g><g transform="translate(55,-6) rotate(206) scale(.78)"><path d="M0,0Q4,-4.6 8,-6.2 L12.5,-11.8 Q14.2,-6.2 17.6,-5.4Q20.2,-5.8 22.2,-7.4 L26.8,-12.4 Q28.4,-6.6 31.8,-5.4Q34.2,-5.6 36.2,-6.6 L40.4,-10.2 Q43.2,-5 46,0Q43.2,5 40.4,10.2 L36.2,6.6 Q34.2,5.6 31.8,5.4Q28.4,6.6 26.8,12.4 L22.2,7.4 Q20.2,5.8 17.6,5.4Q14.2,6.2 12.5,11.8 L8,6.2 Q4,4.6 0,0 Z" fill="#CBDFCB" stroke-width=".9"/><path d="M4,0 Q25,-1.2 42,0" stroke-width=".7" opacity=".45"/></g></g><g fill="#A8442A" stroke="#7E301F" stroke-width=".6"><circle cx="59" cy="-7.5" r="3"/><circle cx="64.6" cy="-5" r="3"/><circle cx="60.4" cy="-1.4" r="3"/></g><g fill="#fff" opacity=".4"><circle cx="58" cy="-8.6" r=".85"/><circle cx="63.6" cy="-6.1" r=".85"/><circle cx="59.4" cy="-2.5" r=".85"/></g></svg></div>
     </div>
   </header>
 
@@ -597,7 +603,7 @@
           <button class="mi" data-t="neonatology"><i class="md topic"></i>Neonatology<span class="tcount">10</span></button>
           <button class="mi" data-t="transplantation"><i class="md topic"></i>Transplantation<span class="tcount">4</span></button>
           <button class="mi" data-t="organ-donation"><i class="md topic"></i>Organ donation<span class="tcount">6</span></button>
-          <button class="mi" data-t="standing"><i class="md topic"></i>Any time<span class="tcount">47</span></button>
+          <button class="mi" data-t="standing"><i class="md topic"></i>Any time<span class="tcount">46</span></button>
         </div>
 <!-- /BUILD:TOPICS -->
       </details>
@@ -1034,7 +1040,7 @@
         <summary>
           <span class="tname">Any time. Not tied to a particular topic grouping</span>
           <span class="tdots"><i class="dot terracotta" title="ICU Book Club"></i><i class="dot nero striped" title="In The News"></i><i class="dot claret striped" title="Senior Intensivists&#x27; Salon"></i><i class="dot amethyst" title="Procedures"></i><i class="dot falu" title="Swedeside"></i><i class="dot laurel" title="Notable Doctors"></i><i class="dot copper" title="The Screening Room"></i><i class="dot graphite striped" title="AI and You"></i><i class="dot falu striped" title="Fiction"></i><i class="dot ocean" title="For the general public"></i><i class="dot pine" title="CICM First Part"></i><i class="dot juniper" title="ACRRM StAMPS"></i><i class="dot heather striped" title="Your Presentations"></i><i class="dot indigo striped" title="Anecdote City"></i></span>
-          <span class="tcount">47 pieces</span>
+          <span class="tcount">46 pieces</span>
         </summary>
         <ul class="rows">
             <li class="row terracotta" data-series="bookclub" data-k="access almost and around bbc body book brains built cape column culture decoration draw every forming fringe has have instrument interiors jonathan london lying machinery metaphor miller miller&#x27;s new not our out own rigoletto textbooks that the thirteen-part was what whatever you"><span class="rs">ICU Book Club</span><span class="rn">1</span><a class="rt" href="book-club-01-the-body-in-question.html">The Body in Question</a></li>
@@ -1059,7 +1065,7 @@
             <li class="row graphite striped" data-series="ai" data-k="almost already and appointment appointments are ask asking being calm carer chatbot consent conversation conversations decoder disagreement eleven family five forget forgot four fourteen genuinely get good hardest have having healthdirect instead into jargon keep knowing letter letters licensed machine medical mentions messily minutes monday never news-story nobody not numbers one ones parts patient probably prompt prompts put question ring seen simplicity something symptoms ten tend that the these they things thorough tools typed uncertain understood victoria what which with words worth you your"><span class="rs">AI and You</span><span class="rn">2</span><a class="rt" href="ai-and-you-everyone.html">AI and You — for everyone</a></li>
             <li class="row falu striped" data-series="fiction" data-k="all almost and anecdote anybody belongs can cannot city comment commons contribute creative eve everything fiction fictionalised for happened have here honest invitation lot makes medicine nobody not observer people piece pieces promise quietly reserved rest rights series shelf short shows sit site stay stories story submit that the under warning weakening what while why without words write writing you"><span class="rs">Fiction</span><span class="rn">0</span><a class="rt" href="fiction-00-welcome.html">Fiction — what this is</a></li>
             <li class="row falu striped" data-series="fiction" data-k="about absolutely altered and anywhere assess assessed because bed bobby buick calhoun carmel cerebral child christmas cornwell could crutches cry dad daughter decided despite dickens didn’t disability done drawn earlier edge eleven eve every family father fiction first for from grandma had handicapped hands has have head her his home individually jack jill john life lizabeth lizzie lizzie’s margie medical mrs mum names night not nothing observer officials only out paediatrician palsy park perthes published reprint robert same scheduled school seat seen set shift since sits story stringer teach ten terrible that the told was wheelchair who will with written years you"><span class="rs">Fiction</span><span class="rn">1</span><a class="rt" href="the-first-child.html">The first child</a></li>
-            <li class="row ocean" data-series="public" data-k="about actually against and answer australian australians autobiography availability become between biggest billions buried can cent charles choices complete consent corporate death deciding decision delusion dictated die donate donation donors else’s essay evening exactly experiences figures five for four gap god happen harper’s have hospital important initially interesting itself learn like limited list lives looks magazine mark matters medicare member much national neider neider’s next not note nothing number one only organ organs people per personally piece rate recorded register registered require richard scarcity simply somebody speaks special subject suffered support target that the then think this those three transplants twain two waiting what who why with years you yours"><span class="rs">For the general public</span><span class="rn">7</span><a class="rt" href="public-07-nothing-to-do-with-me.html">I thought it had nothing to do with me (organ donation)</a></li>
+            <li class="row ocean" data-series="public" data-k="about actually against and answer australian australians autobiography availability become between biggest billions buried can cent charles choices complete consent corporate death deciding decision delusion dictated die donate donation donors else’s essay evening exactly experiences figures five for four gap god happen harper’s have hospital important initially interesting itself learn like limited list lives looks magazine mark matters medicare member much national neider neider’s next not note nothing number one only organ organs people per personally piece rate recorded register registered require richard scarcity simply somebody speaks special subject support target that the then think this those three transplants twain two waiting what who why with years you yours"><span class="rs">For the general public</span><span class="rn">7</span><a class="rt" href="public-07-nothing-to-do-with-me.html">I thought it had nothing to do with me (organ donation)</a></li>
             <li class="row pine" data-series="cicm-first" data-k="accredited and application are avoided axes breadth candidates chance cicm component diagrams discover eligibility examining fee focus for format gate graphs handwriting heroic marker multiple necessary not organised recall rewarding sane sittings that the they vague venues you"><span class="rs">CICM First Part</span><span class="rn">1</span><a class="rt" href="exam-cicm-first-01-the-shape-of-the-thing.html">The shape of the thing</a></li>
             <li class="row pine" data-series="cicm-first" data-k="anaesthesia anaesthetist and antidotes are birkett boron boulpaep breadth calculate candidates cellular cicm classify compare concepts contexts define entries flagged for gastrointestinal haematological immunology multiplies not objectives online outline pharmacokinetics relate subsections texts that the verbs what you"><span class="rs">CICM First Part</span><span class="rn">2</span><a class="rt" href="exam-cicm-first-02-the-syllabus.html">The syllabus, in one sitting</a></li>
             <li class="row pine" data-series="cicm-first" data-k="afferent and anion anzca are bank banks blog books candidates college&#x27;s component constant cortisol curve deranged diastole explanations for heparin library mmhg multiple not options paco paid portal prep preparing readiness shifts shunt that the tool which you"><span class="rs">CICM First Part</span><span class="rn">3</span><a class="rt" href="exam-cicm-first-03-the-mcq-paper.html">Fifty minutes, fifty questions</a></li>
@@ -1069,7 +1075,6 @@
             <li class="row heather striped" data-series="registrars" data-k="adaptive against alveolar and any breath breaths circuit compliance cycle define delivered drawn dynamic dyssynchrony each effort expiratory figures filters flow for four from getting gives guaranteed guarantees hyperinflation inside inspiration inspiratory izard machine mechanical mills mode modes not off original oxygenation patient peep physiology plateau pressure reading resistance settings simv tarun that the tidal trigger twelve variables ventilation ventilator ventilators volume waveform weaning what you"><span class="rs">Your Presentations</span><span class="rn">3</span><a class="rt" href="registrars-03-ventilators.html">Ventilators</a></li>
             <li class="row heather striped" data-series="registrars" data-k="actually agency alteplase and anticoagulant anticoagulation antiplatelets are basilar bleeds blood bloods branch can carotid catch contraindication core covers criteria decides deficit different directions dysarthria each few figures first for four haemorrhagic haydon hospital hours how hunter innovation item its john last likely most motor nihss normal not numbers opposite original out patient penumbra perfusion plus point posterior pressure pressures question rather reach reachable referral regional sarah situations someone stroke study systolic targets telestroke telling tenecteplase than that the thing three thrombolysed thrombolysis time treatments two was what when which why with word you"><span class="rs">Your Presentations</span><span class="rn">4</span><a class="rt" href="registrars-04-acute-stroke.html">Acute stroke management</a></li>
             <li class="row heather striped" data-series="registrars" data-k="actually afterwards and aneurysm aneurysmal angiographic antifibrinolytics anywhere are arrives beginning behave bundle cardiogenic cardiopulmonary care cerebral coma correct day days delayed different diffuse does dose else enteral euvolaemic first-line fisher fluid for fortnight glasgow grade grading greenaway haemorrhage harm here holding hydrocephalus hyponatraemia intensive intracranial jobs kills kind like lungs management missed molly neurogenic nimodipine not oedema order osmotic out pressure preventing problem pulmonary re-bleed refractory restriction rupture scales seizures set siadh sodium subarachnoid surviving that the they three tiers twenty-one two unsecured vasospasm what where why with without worldwide you"><span class="rs">Your Presentations</span><span class="rn">5</span><a class="rt" href="registrars-05-aneurysmal-subarachnoid-haemorrhage.html">Aneurysmal subarachnoid haemorrhage</a></li>
-            <li class="row heather striped" data-series="registrars"><span class="rs">Your Presentations</span><span class="rn">6</span><a class="rt" href="registrars-06-thyroid-emergencies.html">Thyroid emergencies</a></li>
             <li class="row indigo striped" data-series="anecdote" data-k="about and are backlog certain chair charon columbia few for forty from going group have hundred hundred-odd identifies its manic monday more myself narrative new not one ones out own practice rita room said saves somebody somebody’s something stationery stories stranger tearoom than that the thing through time turned unexpected were where worked wrong years you yours"><span class="rs">Anecdote City</span><span class="rn">0</span><a class="rt" href="anecdote-city-00-welcome.html">Welcome to Anecdote City</a></li>
             <li class="row indigo striped" data-series="anecdote" data-k="absolutely acute and asthma bronchoscope called certain consultant could didn’t domain for fortunately goo gothic guy her humidification impossible instrument intensivists kill lumps lungs manic monday morning nobody one oxygenate registrar rock severe super the there they tidal tubed ventilate volume was were with woman would you young"><span class="rs">Anecdote City</span><span class="rn">1</span><a class="rt" href="anecdote-city-01-manic-monday.html">Manic Monday</a></li>
             <li class="row indigo striped" data-series="anecdote" data-k="after all and anglo are bangkok battlecruiser berlin bow checking chérie cloaked conference contactable conversational delegates described doppelgänger evasive for french gazing g’day has having intensely intently japanese klingon learning lifelong lifelong-learner little loafing lunch mean might more navels none osaka own policies presentation seems some speaker speakers strategies style than that the their then unavailable very which you"><span class="rs">Anecdote City</span><span class="rn">2</span><a class="rt" href="anecdote-city-02-the-brain-is-a-person-too.html">The Brain Is a Person Too</a></li>
@@ -1559,6 +1564,14 @@
       var b = document.getElementById("svybar");
       if (b) { b.style.display = "block"; }
     }
+  })();
+
+  /* The holly on the masthead. Shows until the end of Twelfth Night, Sydney
+     time, and then takes itself down. */
+  (function () {
+    var OVER = new Date("2027-01-06T13:00:00Z");
+    var h = document.getElementById("holly");
+    if (h && new Date() < OVER) { h.style.display = "block"; }
   })();
 </script>
 <script data-goatcounter="https://icuandyou.goatcounter.com/count"
