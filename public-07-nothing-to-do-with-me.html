@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICU AND YOU &middot; For the general public No. 7 &mdash; I thought it had nothing to do with me</title>
+<meta name="description" content="For the general public 7: an essay on organ donation. Only about two per cent of hospital deaths can yield organs, which is exactly why consent matters so much &mdash; and Australia&rsquo;s consent rate is 53 per cent against a national target of 70. Four in five Australians support donation; one in three have registered. On death, on why we will not talk about it, and on the few minutes that decide what your family will be asked to decide for you.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="theme-color" content="#1B2A33">
+<meta property="og:site_name" content="ICU AND YOU">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ICU AND YOU &middot; For the general public No. 7 &mdash; I thought it had nothing to do with me">
+<meta property="og:description" content="I thought organ donation had nothing to do with me. It has everything to do with me, and with everyone else.">
+<meta property="og:image" content="https://icuandyou.com/share-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --paper:#FAFCFD; --ink:#1B262B; --muted:#5E6E75; --rule:#D5E1E7;
+    --rose:#1F6F8B; --rosetint:#EAF3F7;
+    --sky:#2E6E8E; --skytint:#E7F1F6;
+    --rust:#A8442A; --rusttint:#F9EDE7;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#E7EFF3;color:var(--ink);
+    font:400 17px/1.64 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    -webkit-text-size-adjust:100%;}
+  .sheet{max-width:800px;margin:0 auto;background:var(--paper);
+    box-shadow:0 1px 40px rgba(42,31,35,.10);}
+
+  header.top{padding:42px 40px 28px;border-bottom:2px solid var(--rose)}
+  .topseries,.tophome{display:inline-block;margin:0 0 16px 9px;padding:7px 16px;border-radius:20px;
+    border:1px solid currentColor;opacity:.62;text-decoration:none;color:inherit;
+    font:600 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.09em;
+    text-transform:uppercase;transition:opacity .12s ease}
+  .tophome{margin-left:0}
+  .topseries:hover,.tophome:hover{opacity:1}
+  .eyebrow{font:500 11.5px/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+  .eyebrow a.mast,.eyebrow a.serlink{color:inherit;text-decoration:none;
+    border-bottom:1px solid transparent}
+  .eyebrow a.mast:hover,.eyebrow a.serlink:hover{border-bottom-color:currentColor}
+  h1{font-size:35px;line-height:1.14;margin:0 0 8px;font-weight:400;letter-spacing:-.012em}
+  .kicker{color:var(--muted);margin:0;font-size:16.5px}
+
+  .pad{padding:34px 40px}
+  .plain p{font-size:17.5px;line-height:1.68}
+  p{margin:0 0 17px}
+  .lede{font-size:20.5px;line-height:1.5;margin:0 0 22px}
+
+  h2.sub{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--rose);margin:30px 0 15px;
+    padding-bottom:8px;border-bottom:1px solid var(--rule)}
+
+  ul.pts{list-style:none;margin:0 0 18px;padding:0}
+  ul.pts li{display:flex;gap:13px;padding:11px 0;border-bottom:1px solid #E6EDF1;
+    font-size:16.5px;line-height:1.5}
+  ul.pts li:last-child{border-bottom:0}
+  ul.pts b{flex:0 0 156px;font:600 14.5px 'Helvetica Neue',Arial,sans-serif;
+    color:var(--rose);line-height:1.4}
+
+  .say{margin:0 0 18px;padding:22px 26px;background:var(--skytint);
+    border-left:4px solid var(--sky);border-radius:0 8px 8px 0}
+  .say .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--sky);margin:0 0 9px}
+  .say p:last-child{margin:0}
+
+  .note{margin:0 0 18px;padding:20px 24px;background:var(--rosetint);
+    border-left:4px solid var(--rose);border-radius:0 8px 8px 0}
+  .note p:last-child{margin:0}
+
+  .urgent{margin:0 0 20px;padding:24px 28px;background:#FDF0EA;
+    border:2px solid var(--rust);border-radius:10px}
+  .urgent .lab{display:block;font:600 11.5px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--rust);margin:0 0 11px}
+  .urgent ul{margin:0 0 12px;padding:0 0 0 20px}
+  .urgent li{margin:0 0 7px;font-size:16.5px;line-height:1.5}
+  .urgent p:last-child{margin:0}
+
+  .welcome{margin:0 0 24px;padding:22px 26px;background:#F2F7F4;
+    border-left:4px solid #2E7D5B;border-radius:0 8px 8px 0}
+  .welcome .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;color:#2E7D5B;margin:0 0 9px}
+  .welcome p:last-child{margin:0}
+
+.donate{display:flex;gap:22px;align-items:center;flex-wrap:wrap;
+      margin:28px 0 0;padding:22px 26px;background:#EEF3F0;
+      border-left:4px solid #0F6E56;border-radius:0 8px 8px 0}
+  .donate{gap:16px;padding:18px}
+  .donate .qr{flex:none;width:118px;height:118px;background:#fff;
+      padding:7px;border-radius:8px;border:1px solid #CFE0D8}
+  .donate .qr{width:96px;height:96px}
+  .donate .qr svg{display:block;width:100%;height:100%}
+  .dt{flex:1 1 240px;min-width:0}
+  .dk{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+      letter-spacing:.18em;text-transform:uppercase;color:#0F6E56;margin:0 0 8px}
+  .fine{font-size:13.5px;color:#5A7169}
+  .challenge{margin:0;padding:28px 32px;background:var(--rusttint);border-left:5px solid var(--rust)}
+  .challenge h2{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--rust);margin:0 0 13px}
+  .ask{font-size:19px;line-height:1.5;font-style:italic;margin:0 0 15px}
+  .btn{display:inline-block;margin:6px 0 12px;padding:15px 30px;background:var(--rust);
+    color:#FDF6F5;text-decoration:none;border-radius:30px;font-style:normal;
+    font:600 15px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.03em}
+  .btn:hover{background:#7F3220}
+  .btn:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+  .fallback{font:400 13.5px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);margin:0}
+  .fallback a{color:var(--rust)}
+
+  .subline{margin:0 0 14px;padding:0 0 13px;border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 14.5px/1.55 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    max-width:56ch;margin-left:auto;margin-right:auto}
+  .subline a{font-weight:500;border-bottom:1px solid currentColor;
+    text-decoration:none;color:inherit}
+  .firstpub{display:block;margin:0 0 10px;padding-bottom:9px;
+    border-bottom:1px solid currentColor;border-color:rgba(0,0,0,.09);
+    font:400 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.06em;opacity:.72}
+
+  footer{padding:24px 40px 42px;border-top:1px solid var(--rule);
+    font:400 13px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);
+    text-align:center;line-height:1.7}
+  .home{display:inline-block;margin:0 0 14px;padding:8px 18px;border-radius:20px;
+    border:1px solid var(--rule);background:#EEF4F7;color:var(--rose);text-decoration:none;
+    font:600 12.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.05em}
+  .home:hover{background:var(--rose);border-color:var(--rose);color:#FBFDFE}
+  .mine{display:inline-block;margin:9px 0 0;opacity:.78;font-size:.94em}
+  .srcs{font-size:12.5px;line-height:1.6}
+  .srcs a{color:inherit}
+
+  @media (max-width:640px){
+    header.top,.pad,footer{padding-left:20px;padding-right:20px}
+    .challenge{padding:22px 20px}
+    h1{font-size:27px} body{font-size:16.5px} .lede{font-size:18.5px} .ask{font-size:17.5px}
+    ul.pts li{flex-direction:column;gap:3px} ul.pts b{flex:none}
+  }
+
+  .takehome{margin:28px 0 0;padding:26px 30px;background:#F2F7F4;
+    border:2px solid #2E7D5B;border-radius:10px}
+  .takehome .lab{display:block;font:600 11.5px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;color:#2E7D5B;margin:0 0 14px}
+  .takehome ol{list-style:none;counter-reset:th;margin:0;padding:0}
+  .takehome li{counter-increment:th;position:relative;padding:12px 0 12px 44px;
+    border-bottom:1px solid #DCE8E1;font-size:16.5px;line-height:1.55}
+  .takehome li:last-child{border-bottom:0;padding-bottom:0}
+  .takehome li::before{content:counter(th);position:absolute;left:0;top:12px;
+    width:28px;height:28px;border-radius:50%;background:#2E7D5B;color:#F2F7F4;
+    font:600 13px 'Helvetica Neue',Arial,sans-serif;display:flex;align-items:center;
+    justify-content:center}
+  @media (max-width:640px){ .takehome{padding:22px 20px} }
+  @media print{ body{background:#fff} .sheet{box-shadow:none;max-width:none} }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="top">
+    <a class="tophome" href="./">&larr;&nbsp; Home</a>
+    <a class="topseries" href="./?s=public">More for the general public</a>
+    <p class="eyebrow"><a class="mast" href="./">ICU and You</a> &nbsp;&#183;&nbsp;
+      <a class="serlink" href="./?s=public">For the general public</a> &nbsp;&#183;&nbsp; Number 7</p>
+    <h1>I thought it had nothing to do with me</h1>
+    <p class="kicker">Organ donation, the one number that decides how many transplants happen, and why not deciding is itself a decision</p>
+  </header>
+
+  <div class="pad plain">
+    <div class="welcome">
+      <span class="lab">Who this is for</span>
+      <p>Anyone at all. No medicine is assumed and none is required.</p>
+      <p>It is about organ donation, which is a subject most people have decided
+        is somebody else&rsquo;s business. I thought so too, for years, and this is
+        the account of how I stopped thinking it.</p>
+      <p><strong>A declaration.</strong> I am an intensive care specialist and an
+        Organ Donation Medical Specialist, and my research includes organ donor
+        registration. I have an interest in this subject and you should know that
+        while you read me on it.</p>
+    </div>
+
+    <p class="lede">For me, organ donation has been a bit of a journey, and I
+      suspect it is that way for a lot of people, or possibly everyone.</p>
+
+    <p>At the start, there is a sense that yes, it is interesting and important,
+      but it doesn&rsquo;t really have a lot to do with me personally, with my
+      professional life, or my life in general. Let&rsquo;s face it, it is all
+      about death and dying, and who wants to talk about that?</p>
+
+    <p>Initially it was about the very occasional patient who died in ICU while on
+      a ventilator, and if all of the stars and planets aligned, then yes, someone
+      could get a transplant.</p>
+
+    <p>Then as I started to learn more about it, I realised that the donations and
+      transplants don&rsquo;t just &ldquo;happen&rdquo;. They require a precise
+      series of steps, a complex sequence of stages, and careful
+      considerations.</p>
+
+    <h2 class="sub">The waiting list, and what is really holding it up</h2>
+
+    <p>Then I thought about the potential recipients. On the waiting list. Some
+      receive an organ, and many don&rsquo;t. What is the problem?</p>
+
+    <p>Availability of organs from people who have died is limited, but it is not
+      the biggest current problem. Very few people can become organ donors at all:
+      only around two per cent of those who die in an Australian hospital die in
+      circumstances where it is possible. In 2024 that meant about 1,630 people out
+      of some 89,000 hospital deaths.</p>
+
+    <p>That scarcity is precisely why the next number matters so much. Of those
+      1,630, families were asked in 1,450 cases, and 767 said yes. A national
+      consent rate of <strong>53 per cent</strong>, down from 55 the year before.
+      The national target is 70 per cent, which would put Australia among the
+      best in the world. Because the pool of possible donors is so small, every
+      conversation that ends in no is a large fraction of the whole year.</p>
+
+    <p>The biggest hindrance, in other words, is the low rate of consent for organ
+      donation. Grieving families, in their time of terrible stress, often decline
+      consent for donation. Sure, if the person has registered as a donor, the
+      families will tend to honour that wish &mdash; around eight in ten agree when
+      their family member was registered, and around four in ten when they were not
+      and the family does not know what was wanted.</p>
+
+    <p>But &hellip; not many people have registered. Four in five Australians say
+      they support organ donation. One in three have registered. The whole of this
+      essay sits in the gap between those two numbers.</p>
+
+    <h2 class="sub">Why is this?</h2>
+
+    <p>They&rsquo;d rather not talk about it. Death is not a topic for after-dinner
+      conversation, or any other conversation. Most of the time we don&rsquo;t like
+      to talk about death, especially our own.</p>
+
+    <p>But of course, death is a very common thing.</p>
+
+    <p>Mark Twain, dictating his autobiography in his early seventies, said that
+      annihilation held no terrors for him, because he had already tried it before
+      he was born &mdash; a hundred million years of it &mdash; and he had suffered
+      more in a single hour of this life.</p>
+
+    <div class="note">
+      <span class="lab">A note on that line</span>
+      <p>Twain dictated it around 1907. It was left out of the 1924 autobiography
+        and not published until <em>Harper&rsquo;s Magazine</em> in December 1958,
+        in Charles Neider&rsquo;s article &ldquo;Mark Twain Speaks Out&rdquo;;
+        Neider then included it in his 1959 edition of the autobiography.</p>
+      <p>The version you will have seen &mdash; <em>I do not fear death. I had been
+        dead for billions and billions of years before I was born, and had not
+        suffered the slightest inconvenience from it</em> &mdash; is almost
+        certainly not Twain at all. It has never been traced to anything he wrote
+        or said, and it seems to enter wide circulation through Richard
+        Dawkins&rsquo;s <em>The God Delusion</em> in 2006, without a citation. It
+        is a good line. It is just not his, and the real one is better.</p>
+    </div>
+
+    <p>And so it will be for you and me. A day comes, and you are faced with the
+      reality. It&rsquo;s your time.</p>
+
+    <h2 class="sub">What is actually mine</h2>
+
+    <p>I like to think our reticence about death is related to our love of life. It
+      is so full of the things we love. And even the things we dislike are still
+      life.</p>
+
+    <p>My life is the people I love, the experiences I cherish, and the dreams I
+      harbour. That is me. Perhaps it is something similar for you.</p>
+
+    <p>The organs of my body are quite important to me right now. They are a part
+      of me, but they are not the essence of me. After I have died, I do not feel
+      the need to demand that they be destroyed or buried deep in the ground. I
+      also don&rsquo;t need my car or special trinkets to be buried. I&rsquo;ll be
+      dead.</p>
+
+    <h2 class="sub">What I am actually asking</h2>
+
+    <p>I have been encouraging people to register their donation choices. It takes
+      a few minutes. On any morning or evening. This evening.</p>
+
+    <p><strong>And I mean their choices, whichever way they go.</strong> To donate
+      all of your organs after death, or some of them, or none of them. A recorded
+      no is a complete answer and an entirely respectable one. What I am asking for
+      is not a yes. It is a decision, written down somewhere other than inside your
+      own head.</p>
+
+<div class="donate">
+      <div class="qr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 45" class="segno qrimg" role="img" aria-label="QR code to the Australian Organ Donor Register"><path class="qrline" stroke="#14312e" d="M2 2.5h7m1 0h1m3 0h2m1 0h2m3 0h2m2 0h1m4 0h2m1 0h1m1 0h7m-41 1h1m5 0h1m2 0h3m3 0h2m1 0h2m1 0h6m1 0h1m1 0h1m3 0h1m5 0h1m-41 1h1m1 0h3m1 0h1m1 0h1m3 0h2m1 0h2m3 0h1m3 0h2m2 0h1m2 0h1m2 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m2 0h1m4 0h1m1 0h2m3 0h3m3 0h1m2 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m1 0h2m4 0h3m1 0h2m1 0h2m1 0h1m3 0h1m2 0h2m1 0h1m1 0h3m1 0h1m-41 1h1m5 0h1m2 0h2m2 0h3m3 0h3m1 0h2m3 0h2m4 0h1m5 0h1m-41 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-33 1h1m1 0h3m1 0h3m1 0h5m2 0h1m5 0h2m-28 1h2m2 0h1m1 0h1m1 0h1m5 0h1m1 0h4m1 0h2m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m-41 1h1m1 0h2m1 0h1m1 0h4m2 0h2m3 0h2m1 0h1m1 0h2m1 0h2m3 0h1m1 0h1m1 0h2m2 0h1m-40 1h2m3 0h4m1 0h1m2 0h2m2 0h5m1 0h3m1 0h1m1 0h1m2 0h2m1 0h2m-36 1h3m1 0h1m1 0h2m3 0h1m1 0h3m1 0h1m1 0h2m1 0h2m3 0h1m2 0h3m3 0h1m1 0h1m-38 1h1m1 0h8m2 0h1m1 0h2m2 0h2m4 0h2m4 0h1m1 0h2m-36 1h2m1 0h2m2 0h1m1 0h1m2 0h1m1 0h1m3 0h1m1 0h2m2 0h1m4 0h2m1 0h5m2 0h2m-41 1h3m2 0h3m1 0h2m1 0h1m1 0h1m1 0h1m5 0h1m1 0h2m1 0h2m2 0h1m1 0h1m2 0h2m-38 1h2m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m1 0h2m1 0h4m1 0h3m2 0h1m2 0h1m1 0h1m1 0h1m1 0h3m-40 1h1m1 0h1m3 0h2m3 0h2m1 0h2m2 0h2m2 0h1m1 0h4m1 0h1m1 0h3m1 0h1m1 0h2m1 0h1m-38 1h1m3 0h2m2 0h4m1 0h1m1 0h2m4 0h2m1 0h10m3 0h1m-41 1h3m2 0h2m5 0h2m1 0h1m1 0h1m1 0h2m1 0h1m2 0h4m2 0h1m1 0h1m1 0h3m2 0h1m-39 1h2m3 0h3m4 0h1m1 0h3m2 0h1m4 0h5m1 0h2m2 0h2m2 0h1m-41 1h2m1 0h1m1 0h2m3 0h2m1 0h3m3 0h2m1 0h5m11 0h1m1 0h1m-41 1h1m3 0h1m2 0h2m1 0h1m2 0h1m1 0h2m2 0h3m1 0h5m2 0h3m2 0h4m-37 1h1m3 0h1m1 0h1m3 0h2m1 0h2m2 0h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h2m2 0h1m-37 1h1m1 0h2m1 0h1m2 0h1m2 0h1m1 0h1m4 0h5m1 0h1m1 0h3m3 0h6m2 0h1m-40 1h2m3 0h1m2 0h5m3 0h2m4 0h2m3 0h1m2 0h2m1 0h2m1 0h1m1 0h2m-34 1h2m1 0h1m2 0h2m1 0h1m1 0h2m3 0h1m2 0h4m1 0h1m1 0h5m2 0h1m-41 1h1m1 0h2m1 0h2m1 0h2m1 0h1m1 0h2m1 0h2m2 0h2m3 0h1m1 0h1m1 0h1m2 0h4m3 0h1m-39 1h1m3 0h1m1 0h2m1 0h1m1 0h1m1 0h4m1 0h1m1 0h7m3 0h1m1 0h6m-38 1h3m2 0h5m1 0h4m2 0h1m1 0h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m3 0h3m-40 1h1m1 0h1m2 0h1m1 0h4m1 0h1m1 0h4m2 0h1m1 0h2m1 0h1m2 0h1m6 0h3m2 0h1m-41 1h2m3 0h2m1 0h2m2 0h4m3 0h1m1 0h2m3 0h1m1 0h2m1 0h3m2 0h5m-41 1h1m1 0h3m4 0h5m1 0h3m1 0h10m1 0h1m3 0h4m1 0h1m-40 1h1m1 0h3m1 0h1m1 0h2m3 0h1m3 0h1m1 0h1m1 0h1m1 0h1m1 0h2m2 0h1m2 0h5m1 0h1m-31 1h1m1 0h2m2 0h1m2 0h1m1 0h3m2 0h2m1 0h1m2 0h1m1 0h1m3 0h3m-39 1h7m2 0h2m1 0h3m1 0h1m1 0h2m1 0h4m2 0h2m1 0h3m1 0h1m1 0h2m-38 1h1m5 0h1m1 0h1m1 0h1m1 0h3m1 0h1m2 0h4m1 0h2m1 0h2m2 0h2m3 0h2m1 0h2m-41 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h4m2 0h1m1 0h1m3 0h1m2 0h10m-38 1h1m1 0h3m1 0h1m2 0h1m2 0h1m1 0h4m5 0h1m1 0h3m7 0h1m1 0h4m-41 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h5m1 0h1m1 0h1m1 0h7m-40 1h1m5 0h1m2 0h1m2 0h1m3 0h1m1 0h3m2 0h5m5 0h2m1 0h3m1 0h1m-41 1h7m2 0h1m1 0h2m3 0h1m4 0h3m3 0h1m1 0h3m1 0h4m1 0h1"/></svg></div>
+      <div class="dt">
+        <span class="dk">Two minutes, this evening</span>
+        <p>Scan to register your decision on the Australian Organ Donor Register,
+          or go to <a href="https://www.donatelife.gov.au/register-donor-today">donatelife.gov.au</a>.
+          You can also reach it from the front page of this site, which carries the
+          same link.</p>
+        <p class="fine">Anyone in Australia aged 16 or over can register, and it
+          takes about a minute with a Medicare card. It can also be done through
+          myGov, in your Medicare account. You can record that you do not wish to
+          donate, and you can change what you have recorded at any time.</p>
+      </div>
+    </div>
+
+    <p>Because not making a decision is itself a decision. It means your relatives
+      will decide for you, at the worst hour of their lives, with no idea what you
+      would have wanted. And they may well decide no &mdash; not out of conviction,
+      but because nobody says yes on behalf of somebody else without being sure.</p>
+
+    <p>And yet so much life can be brought to humanity. So many extra chances. So
+      many wonderful experiences to be shared. And it does not require special
+      knowledge, large amounts of money, intense training courses, or a huge
+      investment in time. It asks almost nothing of you, and it affirms almost
+      everything about you.</p>
+
+    <h2 class="sub">In the end</h2>
+
+    <p>I have discovered that it is not all about death and dying; it is about life
+      and living. It is not, after all, &ldquo;nothing to do with me
+      personally&rdquo; &mdash; it has everything to do with me, and with everyone
+      else. It tells us who we are and what we value in life and in death.</p>
+
+    <p>And it comes down to something small enough to hold in one hand. After I
+      have gone, my organs can be used to help someone else have a day in the sun,
+      a night under the moon, and a dream to pursue.</p>
+
+    <p>I like that.</p>
+
+    <div class="challenge">
+      <h2>Ask me anything</h2>
+      <p class="ask">Really &mdash; anything. There is no such thing as a question
+        that is too basic, and this is a subject where the questions people are
+        embarrassed to ask are usually the good ones.</p>
+      <p>What happens to the body afterwards. Whether being registered changes how
+        hard anybody works to save you. Whether your religion permits it. Whether
+        age or illness rules you out. Whether your family can override you. I would
+        rather answer those than have somebody quietly decide, on the strength of
+        something half-heard, that it is not for them.</p>
+      <p>And if you have been on the other side of this &mdash; waiting, or
+        receiving, or sitting in the room where the question was asked &mdash; I
+        would like to hear from you, on whatever terms you choose.</p>
+      <p>I cannot give advice about a particular person or a particular illness, and
+        I will say so plainly if that is what is being asked. Everything else is
+        fair game.</p>
+      <p><a class="btn" href="mailto:icuandyou@icloud.com?subject=For%20the%20general%20public%207%20-%20a%20question&body=My%20question%3A%0D%0A%0D%0A%0D%0AIf%20you%20have%20been%20on%20the%20other%20side%20of%20this%20%E2%80%94%20waiting%2C%20receiving%2C%20or%20in%20the%20room%20when%20the%20question%20was%20asked%3A%0D%0A%0D%0A%0D%0A---%0D%0A%0D%0AName%20%28optional%29%3A%0D%0A%0D%0A---%0D%0A%0D%0AThinking%20about%20this%20ICU%20AND%20YOU%20post%20overall%20%E2%80%94%20was%20it%20useful%20to%20you%2C%20or%20would%20it%20be%20useful%20to%20others%3F%0D%0A">Send me a question</a></p>
+      <p class="fallback" style="margin-bottom:9px">How you are credited is entirely your call &mdash; by name, by initials, or not at all &mdash; whether you write the piece or I do, and whether I quote you or simply say who sent something in; nothing of yours goes up with your name on it unless you have said yes.</p>
+      <p class="fallback">The button opens a reply straight to me. If your device blocks it, write to
+        <a href="mailto:icuandyou@icloud.com">icuandyou@icloud.com</a> instead.</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <span class="firstpub">First published December 2026</span>
+    <p class="subline">Two emails a week &mdash; the Friday newsletter for all subscribers, and, for clinical subscribers,
+      the mind map and puzzles the moment they go up on Tuesday. Occasional announcements of new
+      features as they arrive. What went up and why it mattered, the best of your replies, and
+      original feature stories, news and views. <a href="https://joinlist.com/f/5adad2d6">Come and join us</a>.</p>
+    <a class="home" href="./">&larr; &nbsp;All of ICU AND YOU</a><br>
+    ICU AND YOU &nbsp;&#183;&nbsp; For the general public No. 7<br>
+    <span class="srcs">The donation figures are the
+      <a href="https://www.donatelife.gov.au/all-about-donation/statistics-in-australia">2024
+      Australian Donation and Transplantation Activity Report</a>, published by the
+      Organ and Tissue Authority through DonateLife: around two per cent of people
+      who die in Australian hospitals meet the criteria; about 1,630 of some 89,000
+      hospital deaths in 2024 died in a way where donation could be considered;
+      1,450 families were asked and 767 agreed, a national consent rate of 53 per
+      cent against 55 per cent in 2023, with 527 people becoming donors. Around
+      eight in ten families agree when their family member is registered and around
+      four in ten when they are not and the family does not know; four in five
+      Australians support donation and one in three are registered. The target of
+      70 per cent is the Authority&rsquo;s own, from its Corporate Plan. The Twain
+      passage is from the autobiography he dictated around 1907, first published in
+      <em>Harper&rsquo;s Magazine</em> in December 1958 in Charles Neider&rsquo;s
+      &ldquo;Mark Twain Speaks Out&rdquo; and collected in Neider&rsquo;s 1959
+      edition; the &ldquo;billions and billions&rdquo; version has never been traced
+      to Twain.</span><br>
+        General information only. This is not medical advice and cannot take account of any individual person
+    or illness. If you are worried about yourself or somebody else now, ring your doctor, healthdirect on
+    1800&nbsp;022&nbsp;222, or 000.<br>
+    <span class="mine">Views my own, not those of NSW Health or any other organisation. No identifiable
+    patients &mdash; scenarios are constructed or combined for teaching. <a href="about.html">More</a>.</span>
+  </footer>
+
+</div>
+<script src="glossary.js" defer></script>
+<script data-goatcounter="https://icuandyou.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
