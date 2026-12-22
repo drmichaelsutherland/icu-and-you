@@ -82,6 +82,14 @@
   .tn{margin-top:5px;padding-top:6px;border-top:1px solid #E4DCCE;max-width:44ch;
     font:400 12.5px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);line-height:1.5}
   .tn b{color:var(--rust);font-weight:600}
+  /* Temporary pointer to the year in review, while the landing page still
+     leads with Christmas. Alignment comes from .jumpcol, which flips to the
+     left in the narrow layout. */
+  .yrbtn{display:none;margin:0 0 3px;padding:8px 18px;border-radius:20px;
+    background:var(--mulberry);color:#FBF9F5;text-decoration:none;
+    font:600 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.11em;
+    text-transform:uppercase;white-space:nowrap;transition:background .12s ease}
+  .yrbtn:hover{background:var(--mulberryink)}
   .svybar{display:none;margin:0;padding:17px 40px;background:var(--rusttint);
     border-bottom:1px solid #E7D6CC}
   .svybar p{margin:0;font:400 15.5px 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
@@ -507,7 +515,7 @@
   .arab{font-family:'SF Arabic','Geeza Pro','Noto Naskh Arabic','Traditional Arabic','Segoe UI',serif;
     font-size:1.08em;unicode-bidi:isolate;direction:rtl}
 </style>
-<!-- BUILD-STAMP 2026-12-22 05:43 UTC | pages:169 -->
+<!-- BUILD-STAMP 2026-12-22 06:00 UTC | pages:169 -->
 </head>
 <body>
 <div class="sheet" id="top">
@@ -544,6 +552,7 @@
       </p>
 <!-- /BUILD:TEASER -->
         <div class="jumpcol">
+      <a class="yrbtn" id="yrbtn" href="looking-back-01-2026-the-trials.html">The ICU year in review 2026 &nbsp;&rarr;</a>
       <p class="jump">
         New here? <a href="#about">About this site</a>
         &nbsp;·&nbsp; <a href="#subscribe">Subscribe to the weekly newsletter</a>
@@ -1571,6 +1580,14 @@
       var b = document.getElementById("svybar");
       if (b) { b.style.display = "block"; }
     }
+  })();
+
+  /* The temporary pointer to the year in review. Goes when the block itself
+     rolls over to the year in review and the button becomes redundant. */
+  (function () {
+    var OVER = new Date("2026-12-29T13:00:00Z");
+    var y = document.getElementById("yrbtn");
+    if (y && new Date() < OVER) { y.style.display = "inline-block"; }
   })();
 
   /* The holly on the masthead. Shows until the end of Twelfth Night, Sydney
