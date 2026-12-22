@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICU AND YOU &middot; Looking Back to Look Forward No. 1 &mdash; The ICU year in review, 2026, part one</title>
+<meta name="description" content="The first of two parts on the intensive care year. 2026 was a year of subtraction: flucloxacillin displaced for MSSA bacteraemia on safety rather than mortality, mucoactives shown to do harm, oseltamivir stopped for inferiority in critical influenza, six hours of cooling as good as seventy-two. Two neutral Australasian trials that are worth more than they look. And two guidelines from the same society, three days apart, reaching opposite conclusions on the same question.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="theme-color" content="#1B2A33">
+<meta property="og:site_name" content="ICU AND YOU">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ICU AND YOU &middot; Looking Back to Look Forward No. 1 &mdash; The ICU year in review, 2026, part one">
+<meta property="og:description" content="The year of subtraction: what we stopped doing in 2026, and what we learned by finding nothing.">
+<meta property="og:image" content="https://icuandyou.com/share-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --paper:#FCFAFA; --ink:#211A1E; --muted:#6B5F64; --rule:#E2D6DA;
+    --claret:#6A2A3C; --claretint:#F5ECEF; --claretink:#4C1B2A;
+    --slate:#3E4A52; --slatetint:#EDEFF1;
+    --rust:#A8442A; --rusttint:#F9EDE7;
+    --moss:#4C6B4A; --mosstint:#EAF1E9;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#EDE6E8;color:var(--ink);
+    font:400 17px/1.66 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    -webkit-text-size-adjust:100%;}
+  .sheet{max-width:800px;margin:0 auto;background:var(--paper);
+    box-shadow:0 1px 40px rgba(33,26,30,.10);}
+
+  header.top{padding:42px 40px 28px;border-bottom:2px solid var(--claret)}
+  .tophome,.topseries{display:inline-block;margin:0 0 16px;padding:7px 16px;border-radius:20px;
+    border:1px solid currentColor;opacity:.62;text-decoration:none;color:inherit;
+    font:600 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.09em;
+    text-transform:uppercase;transition:opacity .12s ease}
+  .topseries{margin-left:9px}
+  .tophome:hover,.topseries:hover{opacity:1}
+  .eyebrow{font:500 11.5px/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+  .eyebrow a.mast,.eyebrow a.serlink{color:inherit;text-decoration:none;
+    border-bottom:1px solid transparent}
+  .eyebrow a.mast:hover,.eyebrow a.serlink:hover{border-bottom-color:currentColor}
+  h1{font-size:35px;line-height:1.14;margin:0 0 8px;font-weight:400;letter-spacing:-.012em}
+  .kicker{color:var(--muted);margin:0;font-size:16.5px;font-style:italic}
+
+  .pad{padding:34px 40px}
+  p{margin:0 0 17px}
+  .checked{font:400 13.5px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);
+    border-top:1px solid var(--rule);padding-top:11px;margin-top:14px;line-height:1.5}
+  ul.brief{margin:0 0 22px;padding:0 0 0 2px;list-style:none}
+  ul.brief li{position:relative;padding:0 0 0 20px;margin:0 0 14px;line-height:1.62}
+  ul.brief li:before{content:"";position:absolute;left:0;top:.66em;width:7px;height:2px;
+    background:var(--claret)}
+  .lede{font-size:20px;line-height:1.52;margin:0 0 22px}
+
+  h2.sub{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--claret);margin:34px 0 15px;
+    padding-bottom:8px;border-bottom:1px solid var(--rule)}
+
+  .preamble{margin:0 0 24px;padding:20px 24px;background:var(--claretint);
+    border-left:4px solid var(--claret);border-radius:0 8px 8px 0}
+  .preamble .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--claret);margin:0 0 9px}
+  .preamble p:last-child{margin:0}
+
+  /* The three guideline texts, set as what they are: quotations whose exact
+     words are the argument. */
+  .wording{margin:0 0 22px;padding:0;list-style:none}
+  .wording li{padding:17px 0 17px 0;border-bottom:1px solid var(--rule)}
+  .wording li:last-child{border-bottom:0}
+  .wording .who{display:block;font:600 11.5px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.13em;text-transform:uppercase;color:var(--claret);margin:0 0 8px}
+  .wording q{display:block;font-size:17.5px;line-height:1.58;quotes:none}
+  .wording q::before,.wording q::after{content:""}
+  .wording .gloss{display:block;margin:8px 0 0;font:400 14.5px/1.55 'Helvetica Neue',Arial,sans-serif;
+    color:var(--muted)}
+  .wording ins{text-decoration:none;background:#F3DCE3;box-shadow:0 0 0 2px #F3DCE3;
+    border-radius:2px;font-weight:600}
+
+  .box{margin:0 0 20px;padding:21px 25px;border-radius:0 8px 8px 0}
+  .box .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;margin:0 0 9px}
+  .box p:last-child{margin:0}
+  .case{background:var(--slatetint);border-left:4px solid var(--slate)}
+  .case .lab{color:var(--slate)}
+  .own{background:var(--rusttint);border-left:4px solid var(--rust)}
+  .own .lab{color:var(--rust)}
+  .fair{background:var(--mosstint);border-left:4px solid var(--moss)}
+  .fair .lab{color:var(--moss)}
+
+  ul.pts{list-style:none;margin:0 0 18px;padding:0}
+  ul.pts li{display:flex;gap:13px;padding:11px 0;border-bottom:1px solid #EFE7EA;
+    font-size:16.5px;line-height:1.5}
+  ul.pts li:last-child{border-bottom:0}
+  ul.pts b{flex:0 0 168px;font:600 14.5px 'Helvetica Neue',Arial,sans-serif;
+    color:var(--claret);line-height:1.4}
+
+  .floor{margin:0;padding:28px 32px;background:var(--claretint);border-left:5px solid var(--claret)}
+  .floor h2{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--claret);margin:0 0 13px}
+  .ask{font-size:19.5px;line-height:1.5;margin:0 0 14px;font-style:italic}
+  .floor ol{margin:0 0 16px;padding:0 0 0 22px}
+  .floor li{margin:0 0 9px;font-size:16.5px;line-height:1.52}
+  .btn{display:inline-block;margin:6px 0 12px;padding:15px 30px;background:var(--claret);
+    color:#FBF5F7;text-decoration:none;border-radius:30px;font-style:normal;
+    font:600 15px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.03em}
+  .btn:hover{background:#4C1B2A}
+  .btn:focus-visible{outline:3px solid var(--slate);outline-offset:3px}
+  .fallback{font:400 13.5px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);margin:0}
+  .fallback a{color:var(--claret)}
+
+  footer{padding:24px 40px 42px;border-top:1px solid var(--rule);
+    font:400 13px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);
+    text-align:center;line-height:1.7}
+  .subline{margin:0 0 14px;padding:0 0 13px;border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 14.5px/1.55 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    max-width:56ch;margin-left:auto;margin-right:auto}
+  .subline a{font-weight:500;border-bottom:1px solid currentColor;
+    text-decoration:none;color:inherit}
+  .firstpub{display:block;margin:0 0 10px;padding-bottom:9px;
+    border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.06em;opacity:.72}
+  .home{display:inline-block;margin:0 0 14px;padding:8px 18px;border-radius:20px;
+    border:1px solid var(--rule);background:#F4EEF0;color:var(--claret);text-decoration:none;
+    font:600 12.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.05em}
+  .home:hover{background:var(--claret);border-color:var(--claret);color:#FBF5F7}
+  .mine{display:inline-block;margin:9px 0 0;opacity:.78;font-size:.94em}
+  .srcs{display:inline-block;margin:4px 0 6px;font-size:12.5px;line-height:1.6;text-align:left}
+  .srcs a{color:inherit}
+
+  @media (max-width:640px){
+    header.top,.pad,footer{padding-left:20px;padding-right:20px}
+    .floor{padding:22px 20px}
+    h1{font-size:27px} body{font-size:16.5px} .lede{font-size:18.5px} .ask{font-size:18px}
+    ul.pts li{flex-direction:column;gap:3px} ul.pts b{flex:none}
+  }
+  @media print{ body{background:#fff} .sheet{box-shadow:none;max-width:none} }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="top">
+    <a class="tophome" href="./">&larr;&nbsp; Home</a>
+    <a class="topseries" href="./?s=lookback">More from this series</a>
+    <p class="eyebrow"><a class="mast" href="./">ICU and You</a> &nbsp;&#183;&nbsp;
+      <a class="serlink" href="./?s=lookback">Looking Back to Look Forward</a> &nbsp;&#183;&nbsp; Number 1</p>
+    <h1>The ICU year in review, 2026</h1>
+    <p class="kicker">Part one &mdash; the trials, and the year we took things away</p>
+  </header>
+
+  <div class="pad">
+    <div class="preamble">
+      <span class="lab">About this series</span>
+      <p>Once a year I will try to say what happened. What changed, what did not, what we
+        stopped believing, who we lost, and what is coming. This is the first edition, and
+        it runs in two parts: this one, and the second next Tuesday.</p>
+      <p>It is written for colleagues, so it assumes you know the territory. It is also
+        written to be read in a year&rsquo;s time, when some of it will look wrong, which
+        is rather the point of writing it down.</p>
+      <p class="checked">Content checked as at 22 December 2026. Where a trial is named, the finding is
+        the published one; where I am relying on a summary rather than the paper, or on a
+        result that is not yet peer reviewed, the text says so.</p>
+    </div>
+
+    <p class="lede">Somebody asks you at a Christmas party what happened in intensive care this year, and you find yourself reaching for the new thing. The new drug, the new machine, the new score. It is a reflex, and this year it is the wrong one.</p>
+
+    <p>This is the first of two parts, the second next Tuesday. Between them they are my attempt at the year.</p>
+
+    <p>Because 2026 was a year of subtraction. The things that will actually change what you do on a Tuesday morning are nearly all things we stopped doing.</p>
+
+    <h2 class="sub">What we stopped</h2>
+
+    <p><strong>Flucloxacillin lost.</strong> The SNAP trial&rsquo;s cefazolin domain unseated a fifty-year default for methicillin-susceptible <em>Staphylococcus aureus</em> bacteraemia, and it did not do it on mortality. Mortality did not separate the two drugs &mdash; if anything cefazolin looked a little better, but not by enough to be sure of it. It did it on harm: less acute kidney injury, far fewer serious drug reactions, and a sixfold difference in the proportion of patients who had to be taken off the drug because of an adverse event. It was stopped early on the kidney signal. A trial that changes practice without changing the primary outcome is worth pausing over &mdash; it is the kind of result we say we want and then struggle to act on.</p>
+
+    <p><strong>Mucoactives turned out to be harmful.</strong> MARCH tested carbocisteine and nebulised hypertonic saline in ventilated patients, nearly two thousand of them across seventy-one UK units. Neither shortened ventilation. Both hurt: upper gastrointestinal bleeding with carbocisteine, and with hypertonic saline, bronchoconstriction and hypoxaemia <em>during the nebulisation itself</em>, more than ten times as often as in the control arm. We have been giving these for secretions on the reasoning that they could not do much harm. That reasoning is now empirically wrong.</p>
+
+    <p><strong>Oseltamivir in critically ill influenza, probably.</strong> REMAP-CAP&rsquo;s influenza domain stopped both oseltamivir arms for prespecified inferiority, with a probability of harm above ninety-eight per cent. I am putting &ldquo;probably&rdquo; in that sentence deliberately, because the result was announced from a conference and a preprint, and the investigators&rsquo; own site is already telling clinicians that ICU patients with severe influenza should not receive it. The finding may well be right. The way it reached us is its own story, and for a site that puts ticks on checked claims, the more interesting one.</p>
+
+    <p><strong>Longer cooling.</strong> ICECAP ran a Bayesian duration&ndash;response across six to seventy-two hours after cardiac arrest and the curve came out flat. Six hours is as good as seventy-two. Not &ldquo;no difference between 33 and 36&rdquo; &mdash; a different question, already settled &mdash; but no difference between a short run and three days of it.</p>
+
+    <p><strong>High-dose vitamin C in severe burns</strong>, where the primary outcome missed significance and the mortality signal went the wrong way. <strong>Routine gastric residual volume checks in PICU</strong>, which turn out to cost you calories and buy you nothing. Each is a small subtraction. Together they are the shape of the year.</p>
+
+    <h2 class="sub">What we found out by not finding anything</h2>
+
+    <p>Two big Australasian trials reported and both were neutral, and I want to argue that this is a good year&rsquo;s work rather than a disappointing one.</p>
+
+    <p><strong>ARISE FLUIDS</strong> asked whether starting vasopressors early beats giving more fluid in septic shock. Across fifty-one sites in Australia, New Zealand and Ireland &mdash; metropolitan, regional and rural, which matters &mdash; days alive and out of hospital to day ninety were identical. Not similar. Identical, with a difference of zero. And yet the two arms were genuinely different in what they did: roughly a litre less fluid in the first twenty-four hours. A real difference in treatment producing no difference in outcome is information. It tells you the decision you have been agonising over at three in the morning is not the decision that is determining what happens to your patient.</p>
+
+    <p><strong>LOGICAL</strong> found nothing to support conservative oxygen as neuroprotection after cardiac arrest, across fifty-three units, nested inside Mega-ROX. The same answer: no difference.</p>
+
+    <p>Which brings me to the thing I find genuinely exciting and cannot yet tell you about. <strong>Mega-ROX has finished.</strong> Forty thousand and three patients, a hundred and thirty-seven ICUs, fourteen countries &mdash; the largest trial intensive care has ever run. As far as I can establish, the main result has not been published. So the single biggest piece of evidence about the single most-used treatment in our specialty is sitting somewhere, written up, and we are all waiting. Watch for it early next year.</p>
+
+    <h2 class="sub">The guidelines, and the best teaching moment of the year</h2>
+
+    <p>The Surviving Sepsis Campaign updated in March: one hundred and twenty-nine statements, forty-six of them new, and only seventeen strong. Hold that ratio in your head.</p>
+
+    <p>The headline changes are worth knowing &mdash; high-flow nasal oxygen preferred over conventional oxygen below a threshold and ahead of non-invasive ventilation as initial therapy; peripheral vasopressors rather than waiting for central access; active fluid removal once the resuscitation phase is over; and a new suggestion of a mean arterial pressure target of 60 to 65 for patients aged sixty-five and over.</p>
+
+    <p>Now the pearl. <strong>Three days before that, the same society published a guideline on caring for older adults in the ICU, and on exactly that question &mdash; MAP 60 to 65 versus usual care above 65, in adults over sixty-five with vasodilatory shock &mdash; it made no recommendation at all</strong>, on the grounds that the evidence was insufficient. Same society. Same month. Same intervention. Same patients.</p>
+
+    <p>This is not a scandal and I do not want to write it up as one. It is the most honest illustration I have seen of what &ldquo;conditional recommendation, very low certainty evidence&rdquo; actually means. Two expert panels looked at the same thin evidence and one of them was willing to say something and the other was not. If you are teaching a trainee to read guidelines rather than obey them, this is the example to use.</p>
+
+    <p><strong>Closer to the bedside, and Australian:</strong> ANZCOR rewrote the paediatric advanced life support guidelines in April. The fluid bolus comes down from 10&ndash;20 mL/kg to <strong>10 mL/kg</strong>. Cuffed tubes are now suggested for infants over twenty-eight days and three kilos. There are new intra-arrest diastolic blood pressure targets. And the ten-second pulse check is gone. The adult guidelines were not touched all year; everything happened in the paediatric suite.</p>
+
+    <h2 class="sub">Also on the record</h2>
+
+    <p>Shorter notes on the rest of the clinical year, each worth a look if it touches what you do.</p>
+
+    <ul class="brief">
+      <li><strong>RATE</strong> &mdash; lower-intensity anticoagulation on ECMO was non-inferior with no excess thrombosis, including an arm given twice-daily subcutaneous low molecular weight heparin. The subcutaneous arm is the quietly radical part.</li>
+      <li><strong>ICRAKI</strong> &mdash; intermittent renal replacement therapy failed to demonstrate non-inferiority against continuous, with a mortality signal the authors themselves call unexpected. Stopped early. Treat the effect size with caution; they do.</li>
+      <li><strong>TIGRIS</strong> &mdash; polymyxin B haemadsorption crossed its Bayesian threshold for benefit only by borrowing a heavily weighted prior from an earlier trial. On its own data it did not come close. The 2026 sepsis guideline still suggests against haemoperfusion as a class. The best worked example I have seen all year of a prior doing the heavy lifting.</li>
+      <li><strong>Paediatric sepsis</strong> &mdash; a strong recommendation, on high-certainty evidence, against bolus fluid in sepsis without hypotension where there is no ICU access. Maintenance only. The clearest bedside behaviour change in that document.</li>
+      <li><strong>The ESC abolished mid-range heart failure.</strong> Two phenotypes now, and the cut-off for &ldquo;reduced&rdquo; moves up. &ldquo;Acute&rdquo; heart failure is renamed &ldquo;decompensated&rdquo;.</li>
+      <li><strong>GINA lowered the oxygen threshold in acute asthma</strong> &mdash; not recommended unless saturations are below 92 per cent, and where anaphylaxis and asthma coexist, adrenaline comes first.</li>
+    </ul>
+
+    <h2 class="sub">Next Tuesday</h2>
+
+    <p>That is the evidence. Next week is everything the evidence sits inside: the regulation that arrived in November with nobody watching, what the year said about systems rather than treatments, the people we lost and the people we honoured, and what 2027 is already carrying towards us. Plus my own answer to the question at the foot of this page, which I am asking you first because it is only fair.</p>
+
+    <div class="floor">
+      <h2>Challenge for you</h2>
+      <p class="ask">What did you stop doing this year?</p>
+    <p class="lede">Not what you started. This year rewarded subtraction, and I suspect most of us have quietly dropped something &mdash; a drug we no longer reach for, a test we no longer send, a step in a protocol that we worked out was doing nothing.</p>
+
+    <p>What was yours, and what made you stop? Evidence, or a bad outcome, or somebody simply asking you why you were doing it?</p>
+      <p>Replies may be published, in whole or in part, in a follow-up page. How you are
+        credited is entirely your call.</p>
+      <p><a class="btn" href="mailto:icuandyou@icloud.com?subject=Looking%20Back%20to%20Look%20Forward%201%20-%20what%20I%20stopped%20doing&body=What%20I%20stopped%20doing%20this%20year%3A%0D%0A%0D%0A%0D%0AWhat%20made%20me%20stop%20%E2%80%94%20evidence%2C%20an%20outcome%2C%20or%20somebody%20asking%20why%3A%0D%0A%0D%0A%0D%0A---%0D%0A%0D%0AName%20%28optional%29%3A%0D%0A%0D%0A---%0D%0A%0D%0AThinking%20about%20this%20ICU%20AND%20YOU%20post%20overall%20%E2%80%94%20was%20it%20useful%20to%20you%2C%20or%20would%20it%20be%20useful%20to%20others%3F%0D%0A">Send me yours</a></p>
+      <p class="fallback" style="margin-bottom:9px">How you are credited is entirely your call &mdash; by name, by initials, or not at all &mdash; whether you write the piece or I do, and whether I quote you or simply say who sent something in; nothing of yours goes up with your name on it unless you have said yes.</p>
+      <p class="fallback">The button opens a reply straight to me. If your device blocks it, write to
+        <a href="mailto:icuandyou@icloud.com">icuandyou@icloud.com</a> instead.</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <span class="firstpub">First published December 2026</span>
+    <p class="subline">Two emails a week &mdash; the Friday newsletter for all subscribers, and, for clinical subscribers,
+      the mind map and puzzles the moment they go up on Tuesday. Occasional announcements of new
+      features as they arrive. What went up and why it mattered, the best of your replies, and
+      original feature stories, news and views. <a href="https://joinlist.com/f/5adad2d6">Come and join us</a>.</p>
+    <a class="home" href="./">&larr; &nbsp;All of ICU AND YOU</a><br>
+    ICU AND YOU &nbsp;&#183;&nbsp; Looking Back to Look Forward No. 1<br>
+    <span class="srcs">A note on where this comes from, because a year in review is
+    only as good as its sourcing. The trials named here were read in summary — principally
+    <a href="https://criticalcarereviews.com/">Critical Care Reviews</a> and
+    <a href="https://www.thebottomline.org.uk/">The Bottom Line</a>, both written from the
+    papers and carrying full numbers — except where stated otherwise. Read directly: the
+    ICECAP abstract in <em>JAMA</em>; the Surviving Sepsis Campaign 2026 recommendation
+    listings, adult and paediatric, on the Society of Critical Care Medicine&rsquo;s own
+    site; ANZCOR Guidelines 12.2 and 12.5 with their summaries of changes, approved April
+    2026; and the REMAP-CAP investigators&rsquo; own statement on the influenza domain,
+    whose result is presented and not yet peer reviewed, as the text says. Mega-ROX was
+    checked for publication on 22 December 2026 and had not appeared. Figures are
+    deliberately few: where a number would have to be exact to be worth printing, I have
+    described the finding instead and left the number in the paper.</span><br>
+    Educational use within the ICU education programme. Not a clinical protocol &mdash;
+    local policy, current guidance and your own judgement always take precedence. A year in
+    review dates by design: read the date above before you act on anything here.<br>
+    <span class="mine">Views my own, not those of NSW Health or any other organisation. No identifiable
+    patients &mdash; scenarios are constructed or combined for teaching. <a href="about.html">More</a>.</span>
+  </footer>
+
+</div>
+<script src="glossary.js"></script>
+<script src="verification.js"></script>
+<script data-goatcounter="https://icuandyou.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

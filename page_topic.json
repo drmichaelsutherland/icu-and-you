@@ -236,6 +236,11 @@
    "heather striped",
    "registrars"
   ],
+  "lookback": [
+   "Looking Back to Look Forward",
+   "mulberry striped",
+   "lookback"
+  ],
   "anecdote": [
    "Anecdote City",
    "indigo striped",
@@ -2380,9 +2385,29 @@
    "badge": "For the general public",
    "link_label": "Open",
    "blurb": "An essay. Organ donation looks for years like somebody else’s subject — interesting, important, and nothing much to do with you. Then you learn that transplants do not simply happen, and then you think about the waiting list. Availability is limited: only about two per cent of people who die in an Australian hospital can become organ donors. That scarcity is exactly why the next number matters, and the next number is a consent rate of 53 per cent against a national target of 70. Four in five Australians support donation and one in three have registered, and this piece lives in the gap between those two figures. On death, on Mark Twain, on what is actually yours, and on why not deciding is itself a decision — with the register, and a note that a recorded no is a complete answer."
+  },
+  {
+   "file": "looking-back-01-2026-the-trials.html",
+   "series": "lookback",
+   "colour": "mulberry striped",
+   "number": "1",
+   "title": "The ICU year in review 2026, part one",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "Looking Back to Look Forward",
+   "link_label": "Open",
+   "keywords": "year in review 2026 snap cefazolin flucloxacillin march mucoactives oseltamivir remap-cap icecap cooling vitamin c burns gastric residual arise fluids logical mega-rox surviving sepsis campaign anzcor paediatric advanced life support rate icraki tigris esc gina",
+   "blurb": "The first of two parts on the intensive care year, and an argument: 2026 was a year of subtraction. The things most likely to change what you do were nearly all things we stopped doing — flucloxacillin displaced for MSSA bacteraemia on safety rather than mortality, mucoactives shown to cause harm rather than merely fail, oseltamivir stopped for inferiority in critical influenza, six hours of cooling as good as seventy-two. Then two neutral Australasian trials that are worth more than they look, the largest trial the specialty has ever run sitting finished and unpublished, and two guidelines from the same society, three days apart, reaching opposite conclusions on the same question in the same patients."
   }
  ],
  "latest": [
+  {
+   "file": "looking-back-01-2026-the-trials.html",
+   "colour": "mulberry striped",
+   "label": "Looking Back to Look Forward 1 · The ICU year in review 2026"
+  },
   {
    "file": "public-07-nothing-to-do-with-me.html",
    "colour": "ocean",
@@ -2392,11 +2417,6 @@
    "file": "public-06-the-indigestion-that-started-at-lunch.html",
    "colour": "ocean",
    "label": "For the general public 6 · The indigestion that started at lunch"
-  },
-  {
-   "file": "anecdote-city-13-idiopathic.html",
-   "colour": "indigo striped",
-   "label": "Anecdote City 13 · Idiopathic"
   },
   {
    "file": "in-the-news-01-the-other-diagnosis.html",
