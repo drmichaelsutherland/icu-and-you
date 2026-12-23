@@ -515,7 +515,7 @@
   .arab{font-family:'SF Arabic','Geeza Pro','Noto Naskh Arabic','Traditional Arabic','Segoe UI',serif;
     font-size:1.08em;unicode-bidi:isolate;direction:rtl}
 </style>
-<!-- BUILD-STAMP 2026-12-23 06:01 UTC | pages:170 -->
+<!-- BUILD-STAMP 2026-12-23 06:42 UTC | pages:170 -->
 </head>
 <body>
 <div class="sheet" id="top">
@@ -1312,6 +1312,24 @@
     week.style.display = wk ? "" : "none";
     shown += wk;
 
+    // Under a filter the reader is not browsing the block, so the block's own
+    // preamble is noise — and where the only hit is a guest piece carried in
+    // the extras, that preamble is about something else entirely. Keep the
+    // heading, which still says usefully where the piece sits; drop the prose.
+    var wkb = week.querySelector(".wk-b");
+    if(wkb) wkb.style.display = active ? "none" : "";
+
+    // And do not leave the extras label standing over nothing.
+    var also = week.querySelector(".wk-also");
+    if(also){
+      var lists = week.querySelectorAll("ul.list");
+      var extras = lists.length > 1 ? lists[lists.length - 1] : null;
+      var e = extras ? Array.prototype.filter.call(
+                extras.querySelectorAll(".item"),
+                function(el){ return el.style.display !== "none"; }).length : 0;
+      also.style.display = e ? "" : "none";
+    }
+
     Array.prototype.forEach.call(document.querySelectorAll("details.group"), function(g){
       var n = 0;
       Array.prototype.forEach.call(g.querySelectorAll("li.row"), function(el){
@@ -1370,6 +1388,16 @@
       }
     });
   }
+  // Picking a topic has always landed the reader on it. Picking a SERIES did
+  // not: the view filtered in place and left them at the top of the page,
+  // above the masthead, the teaser and the control bar, with the first hit
+  // off-screen — so "All of Anecdote City" looked like it had opened This
+  // week. Land on the status bar, which sits directly above the results and
+  // names what is being shown.
+  function landFilter(){
+    landUnder(document.getElementById("status"));
+  }
+
   function clearAll(){
     Array.prototype.forEach.call(chips, function(x){ x.classList.remove("on"); });
     items.forEach(function(x){ x.classList.remove("on"); });
@@ -1478,6 +1506,7 @@
       c.classList.add("on");
       filter = c.dataset.f;
       apply();
+      landFilter();
     });
   });
 
@@ -1500,6 +1529,7 @@
       filter = m.dataset.f;
       alldrops.forEach(function(x){ x.open = false; });
       apply();
+      landFilter();
     });
   });
 
