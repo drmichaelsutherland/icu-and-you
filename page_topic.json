@@ -2374,6 +2374,9 @@
   },
   {
    "file": "public-07-nothing-to-do-with-me.html",
+   "guest_topics": [
+    "organ-donation"
+   ],
    "series": "public",
    "colour": "ocean",
    "number": "7",
@@ -2400,9 +2403,32 @@
    "link_label": "Open",
    "keywords": "year in review 2026 snap cefazolin flucloxacillin march mucoactives oseltamivir remap-cap icecap cooling vitamin c burns gastric residual arise fluids logical mega-rox surviving sepsis campaign anzcor paediatric advanced life support rate icraki tigris esc gina",
    "blurb": "The first of two parts on the intensive care year, and an argument: 2026 was a year of subtraction. The things most likely to change what you do were nearly all things we stopped doing — flucloxacillin displaced for MSSA bacteraemia on safety rather than mortality, mucoactives shown to cause harm rather than merely fail, oseltamivir stopped for inferiority in critical influenza, six hours of cooling as good as seventy-two. Then two neutral Australasian trials that are worth more than they look, the largest trial the specialty has ever run sitting finished and unpublished, and two guidelines from the same society, three days apart, reaching opposite conclusions on the same question in the same patients."
+  },
+  {
+   "file": "anecdote-city-14-the-mutilation.html",
+   "series": "anecdote",
+   "colour": "indigo striped",
+   "number": "14",
+   "title": "The Mutilation",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "guest_topics": [
+    "organ-donation"
+   ],
+   "badge": "Anecdote City",
+   "link_label": "Read",
+   "keywords": "organ donation consent brain death next of kin family refusal register australian organ donor register donatelife retrieval mutilation shinto itai religion grief donation conversation",
+   "blurb": "A young woman is brain dead and her mother has a day to decide. On organ donation, and the difference between knowing somebody and knowing their answer."
   }
  ],
  "latest": [
+  {
+   "file": "anecdote-city-14-the-mutilation.html",
+   "colour": "indigo striped",
+   "label": "Anecdote City 14 \u00b7 The Mutilation"
+  },
   {
    "file": "looking-back-01-2026-the-trials.html",
    "colour": "mulberry striped",

@@ -271,7 +271,9 @@ def build_previous(m):
     out = []
     for slug, topic in order:
         pages = [p for p in m["pages"]
-                 if p["slug"] == slug and not p.get("week") and not p.get("standing")]
+                 if (p["slug"] == slug
+                     and not p.get("week") and not p.get("standing"))
+                 or (slug in p.get("guest_topics", []) and p["slug"] != slug)]
         pages.sort(key=lambda p: series_sort_key(m, p))
 
         dots = "".join(
@@ -630,6 +632,13 @@ def build_topics(m):
             seen.append(slug)
             labels[slug] = pg["topic"]
         counts[slug] = counts.get(slug, 0) + 1
+    # guest listings, counted after the home pass so a guest cannot invent a
+    # topic that no page of its own lives in
+    for pg in m["pages"]:
+        for slug in pg.get("guest_topics", []):
+            if slug in counts and pg["slug"] != slug:
+                counts[slug] += 1
+
     declared = m.get("topic_order", [])
     rank = {slug: i for i, slug in enumerate(declared)}
     order = sorted(seen, key=lambda k: (rank.get(k, len(declared)), seen.index(k)))
