@@ -2436,9 +2436,27 @@
    "link_label": "Open",
    "keywords": "clinical decision support software tga cdss exemption item 2.15 ai scribes virtual icu prognosticate waitakere trubuhovich lancashire venkatesh austin yastrebov fraser mega-rox revolution kdigo aki alrc human tissue",
    "blurb": "The second half, and the half about the things the trials sit inside. A change to the rules for clinical decision support software that went almost unreported; what a virtual ICU, a demand model to 2040 and an empty six-bed unit say together about where capacity actually comes from; the people we lost; what is owed to us next year; and one clinician\u2019s impressions of his own twelve months, offered as nothing more than that."
+  },
+  {
+   "file": "mind-map-40-the-icu-year-in-review.html",
+   "series": "mind-map",
+   "colour": "teal",
+   "number": "40",
+   "title": "The ICU year in review 2026",
+   "topic": "2026 year in review",
+   "slug": "year-in-review-2026",
+   "week": true,
+   "pos": 3,
+   "keywords": "year in review 2026 subtraction snap cefazolin flucloxacillin march mucoactives oseltamivir remap-cap icecap cooling arise fluids logical mega-rox revolution surviving sepsis virtual icu prognosticate waitakere clinical decision support cdss trubuhovich lancashire venkatesh austin kdigo alrc",
+   "blurb": "Six claims about the intensive care year, on one map, and half the length of the last one on purpose. What we stopped doing and what we shortened; what two neutral Australasian trials were worth; where the same society gave opposite answers three days apart; what a virtual ICU, a demand model and an empty six-bed unit say together about capacity; the rule change that went almost unreported; and who we lost. The stations are claims rather than categories, so you should be able to argue with any of them."
   }
  ],
  "latest": [
+  {
+   "file": "mind-map-40-the-icu-year-in-review.html",
+   "colour": "teal",
+   "label": "Mind Map 40 \u00b7 The ICU year in review 2026"
+  },
   {
    "file": "looking-back-02-2026-the-system.html",
    "colour": "mulberry striped",
@@ -2555,7 +2573,7 @@
     }
    }
   ],
-  "note_lead": "Holiday pace through December.",
+  "note_lead": "Holiday pace through December and January.",
   "note": "New material keeps arriving, just a little further apart \u2014 and the full fortnightly programme resumes on Tuesday 5th January."
  },
  "donation_promo": true,
