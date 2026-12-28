@@ -1,8 +1,8 @@
 {
  "this_week": {
-  "topic": "Christmas and ICU",
-  "slug": "christmas",
-  "blurb": "Christmas Day is not a quiet day, and the reason is more interesting than the one everybody assumes. A fortnight of seasonal material \u2014 some of it proper work in a party hat, some of it not work at all \u2014 built around what actually comes through the door on the day, and what it is about the day rather than the weather that does it.",
+  "topic": "2026 year in review",
+  "slug": "year-in-review-2026",
+  "blurb": "The year the specialty spent taking things away. A fortnight on what 2026 actually changed \u2014 the trials that stopped something rather than started it, two guidelines from the same society three days apart reaching opposite conclusions in the same patients, and the largest trial intensive care has ever run, finished and still unpublished. The essay runs in two parts.",
   "extras_label": "Also fitting the season, from elsewhere on the site",
   "extras": [
    {
@@ -2235,7 +2235,7 @@
    "title": "Christmas and ICU",
    "topic": "Christmas and ICU",
    "slug": "christmas",
-   "week": true,
+   "week": false,
    "pos": 2,
    "keywords": "christmas holiday seasonal coronary fibrillation drowning melioidosis heat hypothermia carbon monoxide button battery santa climate tropics desert",
    "blurb": "Seven stations and a joke at the end. What comes through the door on Christmas Day, starting with the part that travels \u2014 the coronary, the fibrillation, the delay, and whatever came out of the wrapping \u2014 then, new in this revision, what the day does to an illness somebody already had, which is the same delay arriving as sepsis, as a bleed, as a ketoacidosis, and as the thing almost everybody believes about this date and has wrong. Then three climates, because a Christmas in Darwin and a Christmas in the snow fill a unit with different people. Phillips went through fifty-three million death certificates and could not pin the Christmas peak on cold, or food, or grief; what was left was people putting off coming in and a hospital running thin. Ends at the North Pole, with a pre-flight checklist for a 1,700-year-old man who does one night shift a year."
@@ -2248,7 +2248,7 @@
    "title": "Home for Christmas",
    "topic": "Christmas and ICU",
    "slug": "christmas",
-   "week": true,
+   "week": false,
    "pos": 4,
    "keywords": "christmas discharge home holiday readmission follow-up loneliness lonely social admission bed pressure deadline song",
    "blurb": "A goal everybody shares and a promise nobody should make. The phrase comes from a 1943 song written from the point of view of a soldier overseas, which spends its whole length saying he is coming and then admits in the last line that he is not \u2014 the BBC banned it for exactly that reason. Ontario counted what happens to people discharged in the Christmas fortnight: 26 extra deaths per hundred thousand within a week, 188 extra readmissions, 483 extra emergency visits, and a follow-up appointment the calendar had already cancelled. And the part that is almost never written down \u2014 the patient who does not want to go, because the house is empty and nobody is going to knock."
@@ -2265,7 +2265,7 @@
    "title": "Christmas and ICU",
    "topic": "Christmas and ICU",
    "slug": "christmas",
-   "week": true,
+   "week": false,
    "pos": 3,
    "badge": "Superpuzzle",
    "link_label": "Open the puzzle",
@@ -2294,7 +2294,7 @@
    "title": "Once upon a time",
    "topic": "Christmas and ICU",
    "slug": "christmas",
-   "week": true,
+   "week": false,
    "pos": 5,
    "keywords": "dialysis renal replacement therapy crrt indications oliguria anuria urea acidosis temperature neuropathy oedema creatinine potassium hyperkalaemia pericarditis overdose lithium methanol salicylate encephalopathy myopathy sodium hypernatraemia hyponatraemia christmas bellomo ronco starrt-aki",
    "blurb": "A Christmas sentence carrying the potential indications for dialysis, first sent to the trainees by email in December 2024 with one letter left blank and an invitation to guess it. Once upon a time there were no Christmas princess poems: oliguria, urea, acidosis, temperature, then neuropathy and oedema, then creatinine, then the P you still have to guess, then pericarditis, overdose, encephalopathy, myopathy and sodium. The thresholds are Bellomo’s, from Oh’s Intensive Care Manual, and they move with the source — an earlier list with Ronco put urea at 30 rather than 35. Creatinine is micromoles, not millimoles, which the widely copied summary gets wrong. And why “potential” is in the title: a list of indications says when the kidneys have run out of time, not that the machine should start the moment a number crosses a line."
@@ -2307,7 +2307,7 @@
    "title": "Christmas and ICU",
    "topic": "Christmas and ICU",
    "slug": "christmas",
-   "week": true,
+   "week": false,
    "pos": 6,
    "badge": "Superquiz",
    "link_label": "Take the quiz",
@@ -2366,7 +2366,7 @@
    "title": "The indigestion that started at lunch",
    "topic": "Christmas and ICU",
    "slug": "christmas",
-   "week": true,
+   "week": false,
    "pos": 10,
    "badge": "For the general public",
    "link_label": "Open",
@@ -2395,10 +2395,10 @@
    "colour": "mulberry striped",
    "number": "1",
    "title": "The ICU year in review 2026, part one",
-   "topic": "Any time",
-   "slug": "standing",
-   "week": false,
-   "standing": true,
+   "topic": "2026 year in review",
+   "slug": "year-in-review-2026",
+   "week": true,
+   "pos": 1,
    "badge": "Looking Back to Look Forward",
    "link_label": "Open",
    "keywords": "year in review 2026 snap cefazolin flucloxacillin march mucoactives oseltamivir remap-cap icecap cooling vitamin c burns gastric residual arise fluids logical mega-rox surviving sepsis campaign anzcor paediatric advanced life support rate icraki tigris esc gina",
@@ -2421,9 +2421,47 @@
    "link_label": "Read",
    "keywords": "organ donation consent brain death next of kin family refusal register australian organ donor register donatelife retrieval mutilation shinto itai religion grief donation conversation",
    "blurb": "A young woman is brain dead and her mother has a day to decide. On organ donation, and the difference between knowing somebody and knowing their answer."
+  },
+  {
+   "file": "looking-back-02-2026-the-system.html",
+   "series": "lookback",
+   "colour": "mulberry striped",
+   "number": "2",
+   "title": "The ICU year in review 2026, part two",
+   "topic": "2026 year in review",
+   "slug": "year-in-review-2026",
+   "week": true,
+   "pos": 2,
+   "badge": "Looking Back to Look Forward",
+   "link_label": "Open",
+   "keywords": "clinical decision support software tga cdss exemption item 2.15 ai scribes virtual icu prognosticate waitakere trubuhovich lancashire venkatesh austin yastrebov fraser mega-rox revolution kdigo aki alrc human tissue",
+   "blurb": "The second half, and the half about the things the trials sit inside. A change to the rules for clinical decision support software that went almost unreported; what a virtual ICU, a demand model to 2040 and an empty six-bed unit say together about where capacity actually comes from; the people we lost; what is owed to us next year; and one clinician\u2019s impressions of his own twelve months, offered as nothing more than that."
+  },
+  {
+   "file": "mind-map-40-the-icu-year-in-review.html",
+   "series": "mind-map",
+   "colour": "teal",
+   "number": "40",
+   "title": "The ICU year in review 2026",
+   "topic": "2026 year in review",
+   "slug": "year-in-review-2026",
+   "week": true,
+   "pos": 3,
+   "keywords": "year in review 2026 subtraction snap cefazolin flucloxacillin march mucoactives oseltamivir remap-cap icecap cooling arise fluids logical mega-rox revolution surviving sepsis virtual icu prognosticate waitakere clinical decision support cdss trubuhovich lancashire venkatesh austin kdigo alrc",
+   "blurb": "Six claims about the intensive care year, on one map, and half the length of the last one on purpose. What we stopped doing and what we shortened; what two neutral Australasian trials were worth; where the same society gave opposite answers three days apart; what a virtual ICU, a demand model and an empty six-bed unit say together about capacity; the rule change that went almost unreported; and who we lost. The stations are claims rather than categories, so you should be able to argue with any of them."
   }
  ],
  "latest": [
+  {
+   "file": "mind-map-40-the-icu-year-in-review.html",
+   "colour": "teal",
+   "label": "Mind Map 40 \u00b7 The ICU year in review 2026"
+  },
+  {
+   "file": "looking-back-02-2026-the-system.html",
+   "colour": "mulberry striped",
+   "label": "Looking Back to Look Forward 2 \u00b7 The ICU year in review 2026"
+  },
   {
    "file": "anecdote-city-14-the-mutilation.html",
    "colour": "indigo striped",
@@ -2535,7 +2573,7 @@
     }
    }
   ],
-  "note_lead": "Holiday pace through December.",
+  "note_lead": "Holiday pace through December and January.",
   "note": "New material keeps arriving, just a little further apart \u2014 and the full fortnightly programme resumes on Tuesday 5th January."
  },
  "donation_promo": true,

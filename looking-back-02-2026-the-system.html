@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICU AND YOU &middot; Looking Back to Look Forward No. 2 &mdash; The ICU year in review, 2026, part one</title>
+<meta name="description" content="The first of two parts on the intensive care year. 2026 was a year of subtraction: flucloxacillin displaced for MSSA bacteraemia on safety rather than mortality, mucoactives shown to do harm, oseltamivir stopped for inferiority in critical influenza, six hours of cooling as good as seventy-two. Two neutral Australasian trials that are worth more than they look. And two guidelines from the same society, three days apart, reaching opposite conclusions on the same question.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="theme-color" content="#1B2A33">
+<meta property="og:site_name" content="ICU AND YOU">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ICU AND YOU &middot; Looking Back to Look Forward No. 2 &mdash; The ICU year in review, 2026, part one">
+<meta property="og:description" content="The year of subtraction: what we stopped doing in 2026, and what we learned by finding nothing.">
+<meta property="og:image" content="https://icuandyou.com/share-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --paper:#FCFAFA; --ink:#211A1E; --muted:#6B5F64; --rule:#E2D6DA;
+    --claret:#6A2A3C; --claretint:#F5ECEF; --claretink:#4C1B2A;
+    --slate:#3E4A52; --slatetint:#EDEFF1;
+    --rust:#A8442A; --rusttint:#F9EDE7;
+    --moss:#4C6B4A; --mosstint:#EAF1E9;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#EDE6E8;color:var(--ink);
+    font:400 17px/1.66 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    -webkit-text-size-adjust:100%;}
+  .sheet{max-width:800px;margin:0 auto;background:var(--paper);
+    box-shadow:0 1px 40px rgba(33,26,30,.10);}
+
+  header.top{padding:42px 40px 28px;border-bottom:2px solid var(--claret)}
+  .tophome,.topseries,.toptopic{display:inline-block;margin:0 0 16px;padding:7px 16px;border-radius:20px;
+    border:1px solid currentColor;opacity:.62;text-decoration:none;color:inherit;
+    font:600 11.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.09em;
+    text-transform:uppercase;transition:opacity .12s ease}
+  .topseries,.toptopic{margin-left:9px}
+  .tophome:hover,.topseries:hover,.toptopic:hover{opacity:1}
+  .eyebrow{font:500 11.5px/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+  .eyebrow a.mast,.eyebrow a.serlink{color:inherit;text-decoration:none;
+    border-bottom:1px solid transparent}
+  .eyebrow a.mast:hover,.eyebrow a.serlink:hover{border-bottom-color:currentColor}
+  h1{font-size:35px;line-height:1.14;margin:0 0 8px;font-weight:400;letter-spacing:-.012em}
+  .kicker{color:var(--muted);margin:0;font-size:16.5px;font-style:italic}
+
+  .pad{padding:34px 40px}
+  p{margin:0 0 17px}
+  .checked{font:400 13.5px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);
+    border-top:1px solid var(--rule);padding-top:11px;margin-top:14px;line-height:1.5}
+  ul.brief{margin:0 0 22px;padding:0 0 0 2px;list-style:none}
+  ul.brief li{position:relative;padding:0 0 0 20px;margin:0 0 14px;line-height:1.62}
+  ul.brief li:before{content:"";position:absolute;left:0;top:.66em;width:7px;height:2px;
+    background:var(--claret)}
+  .lede{font-size:20px;line-height:1.52;margin:0 0 22px}
+
+  h2.sub{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--claret);margin:34px 0 15px;
+    padding-bottom:8px;border-bottom:1px solid var(--rule)}
+
+  .preamble{margin:0 0 24px;padding:20px 24px;background:var(--claretint);
+    border-left:4px solid var(--claret);border-radius:0 8px 8px 0}
+  .preamble .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--claret);margin:0 0 9px}
+  .preamble p:last-child{margin:0}
+
+  /* The three guideline texts, set as what they are: quotations whose exact
+     words are the argument. */
+  .wording{margin:0 0 22px;padding:0;list-style:none}
+  .wording li{padding:17px 0 17px 0;border-bottom:1px solid var(--rule)}
+  .wording li:last-child{border-bottom:0}
+  .wording .who{display:block;font:600 11.5px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.13em;text-transform:uppercase;color:var(--claret);margin:0 0 8px}
+  .wording q{display:block;font-size:17.5px;line-height:1.58;quotes:none}
+  .wording q::before,.wording q::after{content:""}
+  .wording .gloss{display:block;margin:8px 0 0;font:400 14.5px/1.55 'Helvetica Neue',Arial,sans-serif;
+    color:var(--muted)}
+  .wording ins{text-decoration:none;background:#F3DCE3;box-shadow:0 0 0 2px #F3DCE3;
+    border-radius:2px;font-weight:600}
+
+  .box{margin:0 0 20px;padding:21px 25px;border-radius:0 8px 8px 0}
+  .box .lab{display:block;font:600 11px 'Helvetica Neue',Arial,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;margin:0 0 9px}
+  .box p:last-child{margin:0}
+  .case{background:var(--slatetint);border-left:4px solid var(--slate)}
+  .case .lab{color:var(--slate)}
+  .own{background:var(--rusttint);border-left:4px solid var(--rust)}
+  .own .lab{color:var(--rust)}
+  .fair{background:var(--mosstint);border-left:4px solid var(--moss)}
+  .fair .lab{color:var(--moss)}
+
+  ul.pts{list-style:none;margin:0 0 18px;padding:0}
+  ul.pts li{display:flex;gap:13px;padding:11px 0;border-bottom:1px solid #EFE7EA;
+    font-size:16.5px;line-height:1.5}
+  ul.pts li:last-child{border-bottom:0}
+  ul.pts b{flex:0 0 168px;font:600 14.5px 'Helvetica Neue',Arial,sans-serif;
+    color:var(--claret);line-height:1.4}
+
+  .floor{margin:0;padding:28px 32px;background:var(--claretint);border-left:5px solid var(--claret)}
+  .floor h2{font:600 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--claret);margin:0 0 13px}
+  .ask{font-size:19.5px;line-height:1.5;margin:0 0 14px;font-style:italic}
+  .floor ol{margin:0 0 16px;padding:0 0 0 22px}
+  .floor li{margin:0 0 9px;font-size:16.5px;line-height:1.52}
+  .btn{display:inline-block;margin:6px 0 12px;padding:15px 30px;background:var(--claret);
+    color:#FBF5F7;text-decoration:none;border-radius:30px;font-style:normal;
+    font:600 15px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.03em}
+  .btn:hover{background:#4C1B2A}
+  .btn:focus-visible{outline:3px solid var(--slate);outline-offset:3px}
+  .fallback{font:400 13.5px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);margin:0}
+  .fallback a{color:var(--claret)}
+
+  footer{padding:24px 40px 42px;border-top:1px solid var(--rule);
+    font:400 13px 'Helvetica Neue',Arial,sans-serif;color:var(--muted);
+    text-align:center;line-height:1.7}
+  .subline{margin:0 0 14px;padding:0 0 13px;border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 14.5px/1.55 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    max-width:56ch;margin-left:auto;margin-right:auto}
+  .subline a{font-weight:500;border-bottom:1px solid currentColor;
+    text-decoration:none;color:inherit}
+  .firstpub{display:block;margin:0 0 10px;padding-bottom:9px;
+    border-bottom:1px solid rgba(0,0,0,.09);
+    font:400 12px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.06em;opacity:.72}
+  .home{display:inline-block;margin:0 0 14px;padding:8px 18px;border-radius:20px;
+    border:1px solid var(--rule);background:#F4EEF0;color:var(--claret);text-decoration:none;
+    font:600 12.5px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.05em}
+  .home:hover{background:var(--claret);border-color:var(--claret);color:#FBF5F7}
+  .mine{display:inline-block;margin:9px 0 0;opacity:.78;font-size:.94em}
+  .srcs{display:inline-block;margin:4px 0 6px;font-size:12.5px;line-height:1.6;text-align:left}
+  .srcs a{color:inherit}
+
+  @media (max-width:640px){
+    header.top,.pad,footer{padding-left:20px;padding-right:20px}
+    .floor{padding:22px 20px}
+    h1{font-size:27px} body{font-size:16.5px} .lede{font-size:18.5px} .ask{font-size:18px}
+    ul.pts li{flex-direction:column;gap:3px} ul.pts b{flex:none}
+  }
+  @media print{ body{background:#fff} .sheet{box-shadow:none;max-width:none} }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="top">
+    <a class="tophome" href="./">&larr;&nbsp; Home</a>
+    <a class="topseries" href="./?s=lookback">More from this series</a>
+    <a class="toptopic" href="./?t=year-in-review-2026" title="Everything on 2026 year in review">All on this topic</a>
+    <p class="eyebrow"><a class="mast" href="./">ICU and You</a> &nbsp;&#183;&nbsp;
+      <a class="serlink" href="./?s=lookback">Looking Back to Look Forward</a> &nbsp;&#183;&nbsp; Number 2</p>
+    <h1>The ICU year in review, 2026</h1>
+    <p class="kicker">Part two &mdash; the system, the people, and what comes next</p>
+  </header>
+
+  <div class="pad">
+    <div class="preamble">
+      <span class="lab">About this series</span>
+      <p>Once a year I will try to say what happened. What changed, what did not, what we
+        stopped believing, who we lost, and what is coming. This is the first edition, and it runs
+        in two parts. <a href="looking-back-01-2026-the-trials.html">Part one, on the
+        trials</a>, went up last Tuesday. This is the second half.</p>
+      <p>It is written for colleagues, so it assumes you know the territory. It is also
+        written to be read in a year&rsquo;s time, when some of it will look wrong, which
+        is rather the point of writing it down.</p>
+      <p class="checked">Content checked as at 29 December 2026. Where a trial is named, the finding is
+        the published one; where I am relying on a summary rather than the paper, or on a
+        result that is not yet peer reviewed, the text says so.</p>
+    </div>
+
+    <p class="lede">Last week I argued that 2026 was a year of subtraction &mdash; that the things most likely to change what you do were nearly all things we stopped doing. Flucloxacillin, mucoactives, oseltamivir in critical influenza, three days of cooling, routine gastric residuals. If you missed it, that half stands on its own and is still there.</p>
+
+    <p>This is the other half. Not the trials, but the things they sit inside: what the law did while we were reading them, what the year said about systems rather than treatments, who we lost, and what is already on its way.</p>
+
+    <h2 class="sub">The thing nobody covered</h2>
+
+    <p>On 1 November, the exemption that lets clinical decision support software run in Australian hospitals without being listed as a medical device was rewritten.</p>
+
+    <p>It now has five limbs where it had three. The two new ones are the interesting ones. Software falls outside the exemption, and so becomes a medical device requiring listing, if it is intended by its manufacturer to make a clinical diagnosis or a decision about the treatment of patients. And to stay inside it, software must display &ldquo;details of the clinical practice guidelines, calculations or logic used by the software, in a way that enables a health professional to readily interpret and verify any recommendations&rdquo;. A model that cannot show its working cannot satisfy that second condition.</p>
+
+    <p>It reaches backwards as well as forwards. A new regulation applies the test both to software manufactured on or after 1 November and to software manufactured before it that the manufacturer intends to be used after it. Tools already running in our hospitals are in scope.</p>
+
+    <p>Now the part that is more interesting than the change itself. The Therapeutic Goods Administration&rsquo;s own announcement, the day after the instrument was registered, says the amendments clarify when the exemption applies and &ldquo;do not change the scope of the CDSS exemption or introduce new regulatory requirements&rdquo;. A good deal of the compliance commentary has read exactly the same words as a tightening that catches a great many tools currently in use.</p>
+
+    <p>The regulator has the better of the legal argument, and the instrument supports it: this arrived inside a miscellaneous measures regulation whose other business included the classification of pre-filled saline flush syringes, which is not how a government re-regulates clinical artificial intelligence. The previous wording already required that the software not replace the clinician&rsquo;s judgement, and you cannot exercise judgement over a recommendation whose basis you cannot see. On that reading the display condition adds nothing; it writes down the test by which the old words were always meant to be read.</p>
+
+    <p>But writing down a test that was previously unstated changes who fails it. A product that got by because nobody had articulated the requirement cannot do that now. The regulator is describing the law, which has not moved. The compliance industry is describing what happens to a tool that was relying on the ambiguity, which has gone. Those are two different questions, and the second one is ours.</p>
+
+    <p>Either way the practical question is the same, and it does not go away by being ignored. If your deterioration score, your sepsis alert or your scribe cannot show a clinician the logic behind the thing it has just recommended, somebody in your organisation ought to be able to say which limb of the exemption it sits inside. Meanwhile health services are investing in exactly these tools &mdash; NSW alone has committed $38.7 million to AI scribes for up to six thousand clinicians.</p>
+
+    <p>Which leaves a good many purchasers with a question to answer, and a date that has already passed.</p>
+
+    <h2 class="sub">What the year said about systems</h2>
+
+    <p>Three items, and they are better together than separately.</p>
+
+    <ul class="brief">
+      <li><strong>A virtual ICU works in regional Australia, and it is now published.</strong> Two level 4 units supported by a metropolitan level 5 unit: transfers fell, the cost&ndash;benefit was strongly positive, safety was unchanged. The cautionary half is in the same paper &mdash; round-the-clock remote monitoring was the first thing cut when workforce pressure came.</li>
+      <li><strong>PrognostICate</strong> &mdash; ICU demand modelled to 2040 from three million admissions. Australian bed numbers grow but density per head of population stays flat; New Zealand&rsquo;s falls. There is no rural or regional breakdown at all, which is the gap worth naming out loud.</li>
+      <li><strong>Waitākere&rsquo;s new six-bed ICU has been sitting empty.</strong> Fully equipped, with no staff, no operating budget and no opening date, inside a ninety-six million dollar build. The staffing-not-beds argument demonstrated in the most literal way available.</li>
+    </ul>
+
+    <p>Put them in a row and the year says something fairly plain. Capacity is not beds. It is staff, and increasingly it is networks &mdash; and if that is right, the thing a regional unit most needs may not be built on its own site at all.</p>
+
+    <h2 class="sub">The people</h2>
+
+    <p>We have been burying our giants, though not all of them this year. Luciano Gattinoni died in December 2024 and Rinaldo Bellomo in May 2025. Both feel more recent than they are, which may be its own kind of tribute. What 2026 brought was the first award given in Bellomo&rsquo;s name, to Dr Ahmad Nasser.</p>
+
+    <p>The loss that belongs to this year is ours in a more local sense.</p>
+
+    <p><strong>Dr Ronald Trubuhovich ONZM</strong> died in July, in Auckland, aged ninety-seven. He founded intensive care in New Zealand, ran Auckland&rsquo;s unit for twenty-six years, and was ANZICS President and the inaugural Vice-Dean of the Faculty of Intensive Care. Then he became our historian. He took an MD in medical history <strong>at the age of ninety</strong>, and the monograph that came out of it was published in March &mdash; four months before he died. I met him once. You could only be impressed by the passion and the intellect.</p>
+
+    <p>And closer to home, we have lost <strong>Dr Bill Lancashire</strong>, for many years the Director of Intensive Care at Port Macquarie. What he gave to regional intensive care, on this coast, will not be forgotten by those of us still doing it.</p>
+
+    <p><strong>Professor Bala Venkatesh</strong> was made a Member of the Order of Australia in the King&rsquo;s Birthday list, for significant service to critical and intensive care medicine, to infection control, and to tertiary education. So was <strong>Associate Professor David Austin</strong>, for service to intensive care medicine, medical education and sport.</p>
+
+    <p>Which continues a decent run for the specialty. Konstantin Yastrebov in 2024, for significant service to intensive and critical care medicine, and to tertiary education &mdash; the work underneath that citation being critical care echocardiography, and his own summary of it worth more than mine: &ldquo;we have played a role in making echocardiography available to all Australians&rdquo;. John Fraser in 2025, for distinguished service to medicine as an intensive care physician and surgeon, and to global critical care research. And now these two.</p>
+
+    <p>And the Nobel, since somebody always asks: the 2026 prize in Physiology or Medicine went to Karl Deisseroth, Peter Hegemann and Georg Nagel for light-gated ion channels and optogenetics. It is beautiful work and it has nothing to do with us. The award worth knowing about this year was a Lasker, to Mignot and Yanagisawa for orexin &mdash; the biology underneath the orexin receptor antagonists now being looked at for sleep and delirium in the ICU. Give it a decade.</p>
+
+    <h2 class="sub">And forward</h2>
+
+    <p>Which is the other half of the title, so let me earn it. Three things did not arrive in 2026 and are owed to us; one large thing begins.</p>
+
+    <p><strong>Mega-ROX will publish</strong>, and when it does it will be the largest body of evidence we have ever had about the most-used treatment in the specialty.</p>
+
+    <p><strong>REVOLUTION starts.</strong> A five million dollar New Zealand programme grant to Paul Young, taking machine learning trained on the Mega-ROX data and using it to personalise oxygen targets &mdash; across fifty ICUs in New Zealand and Australia, aiming at more than twenty-four thousand patients. Note the order of operations, because it is the whole point: this is a <em>trial</em> of an AI-guided treatment, not a product being sold into hospitals and evaluated afterwards. Set it beside the regulation that arrived in November and you can see two different theories of how this technology should enter medicine, running at the same time.</p>
+
+    <p><strong>KDIGO&rsquo;s acute kidney injury update</strong> should land, and if the draft survives review it will change the definition of AKI itself for the first time since 2012.</p>
+
+    <p><strong>Module 4 of the national blood guidelines</strong> is still the 2012 document, and has been for fourteen years.</p>
+
+    <p><strong>And the ALRC report on human tissue laws</strong>, which may reshape how death is determined and how donation is governed in this country. That one I will be reading the day it appears.</p>
+
+    <h2 class="sub">And my own year</h2>
+
+    <p>That is the literature. Here is the other thing, which is not evidence and should not be read as any &mdash; what I think I have noticed, standing in one regional unit, over twelve months.</p>
+
+    <p>I do not reach for a proton pump inhibitor the way I used to. It does not need to be given routinely, all the time, to everyone.</p>
+
+    <p>I seem to be seeing more complications arrive on the unit after anticoagulants. More agents, more indications, more people on them, and more of the consequences turning up in our beds.</p>
+
+    <p>The fluid limitation mantra feels as though it has reached its zenith. Underfilled patients are arriving more often than they were.</p>
+
+    <p>Microbiology advice is good and I take it. But in our practice patients still need treatment for the worst case before the culture evidence is in, and somebody standing at the bed has to make that call. And then we narrow, hard and early, which is the half of stewardship that actually costs you something.</p>
+
+    <p>And we still have to be discerning about who we intubate and ventilate, and about what the treatment goals actually are. Nothing in this year&rsquo;s literature touches that, and I do not expect much to change on that subject in the foreseeable future.</p>
+
+    <p>And the march of AI, which is palpable on a daily basis, and which is affecting our domain every bit as much as every other. That is exciting and it is of course also frightening, and it is here to stay &mdash; to go on amazing, challenging and intriguing all of us.</p>
+
+    <p>None of the above would survive a methods section. I offer it as one clinician&rsquo;s impression of a year, which is exactly what I am about to ask you for.</p>
+
+    <div class="floor">
+      <h2>Challenge for you</h2>
+      <p class="ask">What did 2026 mean in your own ICU practice?</p>
+    <p class="lede">Not what you read. What you actually changed, or did not change, and why. A drug you stopped reaching for. A guideline you decided not to follow. Something you were taught this year by somebody more junior than you. Or the honest answer, which for most of us most years is that the shift goes on much as it did.</p>
+
+    <p>I would like to put a selection in the first newsletter of next year.</p>
+
+    <p>---</p>
+      <p>Replies may be published, in whole or in part, in a follow-up page. How you are
+        credited is entirely your call.</p>
+      <p><a class="btn" href="mailto:icuandyou@icloud.com?subject=Looking%20Back%20to%20Look%20Forward%202%20-%20what%202026%20meant%20in%20my%20practice&body=What%202026%20meant%20in%20my%20own%20ICU%20practice%3A%0D%0A%0D%0A%0D%0AWhat%20I%20actually%20changed%2C%20or%20did%20not%20change%2C%20and%20why%3A%0D%0A%0D%0A%0D%0A---%0D%0A%0D%0AName%20%28optional%29%3A%0D%0A%0D%0A---%0D%0A%0D%0AThinking%20about%20this%20ICU%20AND%20YOU%20post%20overall%20%E2%80%94%20was%20it%20useful%20to%20you%2C%20or%20would%20it%20be%20useful%20to%20others%3F%0D%0A">Send me yours</a></p>
+      <p class="fallback" style="margin-bottom:9px">How you are credited is entirely your call &mdash; by name, by initials, or not at all &mdash; whether you write the piece or I do, and whether I quote you or simply say who sent something in; nothing of yours goes up with your name on it unless you have said yes.</p>
+      <p class="fallback">The button opens a reply straight to me. If your device blocks it, write to
+        <a href="mailto:icuandyou@icloud.com">icuandyou@icloud.com</a> instead.</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <span class="firstpub">First published December 2026</span>
+    <p class="subline">Two emails a week &mdash; the Friday newsletter for all subscribers, and, for clinical subscribers,
+      the mind map and puzzles the moment they go up on Tuesday. Occasional announcements of new
+      features as they arrive. What went up and why it mattered, the best of your replies, and
+      original feature stories, news and views. <a href="https://joinlist.com/f/5adad2d6">Come and join us</a>.</p>
+    <a class="home" href="./">&larr; &nbsp;All of ICU AND YOU</a><br>
+    ICU AND YOU &nbsp;&#183;&nbsp; Looking Back to Look Forward No. 2<br>
+    <span class="srcs">Where this comes from. The regulation section rests on the
+    instrument itself &mdash; the Therapeutic Goods Legislation Amendment (2026 Measures
+    No. 1) Regulations 2026, read as made &mdash; and on the Therapeutic Goods
+    Administration&rsquo;s own announcement of it. The amending instrument is spent, its
+    amendments now sitting in the principal regulations, so the provision to cite is item
+    2.15 of Schedule 4 to the <em>Therapeutic Goods (Medical Devices) Regulations 2002</em>,
+    together with regulation 11.90. The honours citations are taken from the Governor-General&rsquo;s
+    own lists as worded, rather than from recollection or from press summaries, after two of
+    them turned out to be wrong in draft. The trials and programmes named are read in summary,
+    principally <a href="https://criticalcarereviews.com/">Critical Care Reviews</a> and
+    <a href="https://www.thebottomline.org.uk/">The Bottom Line</a>. Mega-ROX was checked for
+    publication on 29 December 2026 and had not appeared. The last section is not evidence and
+    says so.</span><br>
+    Educational use within the ICU education programme. Not a clinical protocol &mdash;
+    local policy, current guidance and your own judgement always take precedence. A year in
+    review dates by design: read the date above before you act on anything here.<br>
+    <span class="mine">Views my own, not those of NSW Health or any other organisation. No identifiable
+    patients &mdash; scenarios are constructed or combined for teaching. <a href="about.html">More</a>.</span>
+  </footer>
+
+</div>
+<script src="glossary.js"></script>
+<script src="verification.js"></script>
+<script data-goatcounter="https://icuandyou.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
