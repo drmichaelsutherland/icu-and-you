@@ -2509,6 +2509,21 @@
  },
  "topten": [
   {
+   "file": "top-ten-2026-the-year.html",
+   "colour": "brass",
+   "label": "2026 — the year"
+  },
+  {
+   "file": "top-ten-2026-other-things.html",
+   "colour": "brass",
+   "label": "2026 — ten other things"
+  },
+  {
+   "file": "top-ten-2026-12-december.html",
+   "colour": "brass",
+   "label": "December 2026"
+  },
+  {
    "file": "top-ten-2026-11-november.html",
    "colour": "brass",
    "label": "November 2026"
