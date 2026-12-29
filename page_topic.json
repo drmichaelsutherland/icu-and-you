@@ -2464,6 +2464,21 @@
    "link_label": "Read",
    "keywords": "rural intensive care regional icu solo intensivist locum vocation recognition city colleagues balloon pump pacing wire prognosticate virtual icu workforce isolation",
    "blurb": "A young Intensivist finishes a weekend locum in a rural unit and says, on the way out of the door, that he has decided against the life. He became one anyway, and a very good one. On rural intensive care, the advice that only ever flows one way, and colleagues who are blissfully unaware of their own unawareness \u2014 ending where it began, at a doorway that turns out to have been literal."
+  },
+  {
+   "file": "anecdote-city-16-this-beautiful-game-we-play.html",
+   "series": "anecdote",
+   "colour": "indigo striped",
+   "number": "16",
+   "title": "This Beautiful Game We Play",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "Anecdote City",
+   "link_label": "Read",
+   "keywords": "football soccer world cup 2026 fifa luka modric croatia real madrid ac milan ballon dor golden ball referee var spain argentina final beautiful game observation human types joy pessimisters",
+   "blurb": "A friend takes a block of leave every World Cup because he has to watch live \u2014 otherwise he cannot influence the results. On referees under siege, a midfielder with an invisible string, and the game this one turns out to be a mirror of. No medicine in it to speak of, and that is the point."
   }
  ],
  "latest": [
@@ -2476,6 +2491,11 @@
    "file": "top-ten-2026-other-things.html",
    "colour": "brass",
    "label": "The Top Ten \u00b7 2026, ten other things"
+  },
+  {
+   "file": "anecdote-city-16-this-beautiful-game-we-play.html",
+   "colour": "indigo striped",
+   "label": "Anecdote City 16 \u00b7 This Beautiful Game We Play"
   },
   {
    "file": "anecdote-city-15-the-doorway.html",
@@ -2496,11 +2516,6 @@
    "file": "anecdote-city-14-the-mutilation.html",
    "colour": "indigo striped",
    "label": "Anecdote City 14 \u00b7 The Mutilation"
-  },
-  {
-   "file": "looking-back-01-2026-the-trials.html",
-   "colour": "mulberry striped",
-   "label": "Looking Back to Look Forward 1 \u00b7 The ICU year in review 2026"
   }
  ],
  "topten": [
