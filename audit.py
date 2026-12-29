@@ -1218,7 +1218,14 @@ def main():
     # would cry wolf fifteen times. If a page is ever inserted into the middle
     # of "pages" rather than appended, this check will misread which are newest.
     listed = {x["file"] for x in m.get("latest", [])}
-    n_slots = len(m.get("latest", []))
+    # "latest" may also carry PROMOTED entries that are not pages at all - a Top
+    # Ten edition, say, which lives in "topten" and never in "pages". Those are
+    # extra lines in the control, not extra slots: counting them would pull an
+    # unrelated page into the set this check polices and demand it be listed
+    # too, so one promotion would silently cost two. Count only the entries
+    # that correspond to a page.
+    page_files = {p["file"] for p in m["pages"]}
+    n_slots = len([x for x in m.get("latest", []) if x["file"] in page_files])
     newest = m["pages"][-n_slots:] if n_slots else []
     # A "latest_hold" keeps a named page in this control past its turn, so a
     # seasonal piece is not pushed out by whatever went up next. While it is in

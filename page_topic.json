@@ -2468,6 +2468,16 @@
  ],
  "latest": [
   {
+   "file": "top-ten-2026-the-year.html",
+   "colour": "brass",
+   "label": "The Top Ten \u00b7 2026, the year"
+  },
+  {
+   "file": "top-ten-2026-other-things.html",
+   "colour": "brass",
+   "label": "The Top Ten \u00b7 2026, ten other things"
+  },
+  {
    "file": "anecdote-city-15-the-doorway.html",
    "colour": "indigo striped",
    "label": "Anecdote City 15 \u00b7 The Doorway"
@@ -2490,43 +2500,9 @@
   {
    "file": "looking-back-01-2026-the-trials.html",
    "colour": "mulberry striped",
-   "label": "Looking Back to Look Forward 1 · The ICU year in review 2026"
-  },
-  {
-   "file": "public-07-nothing-to-do-with-me.html",
-   "colour": "ocean",
-   "label": "For the general public 7 · I thought it had nothing to do with me"
-  },
-  {
-   "file": "public-06-the-indigestion-that-started-at-lunch.html",
-   "colour": "ocean",
-   "label": "For the general public 6 · The indigestion that started at lunch"
-  },
-  {
-   "file": "in-the-news-01-the-other-diagnosis.html",
-   "colour": "nero striped",
-   "label": "In The News 1 · The other diagnosis"
-  },
-  {
-   "file": "mind-map-39-christmas-and-icu.html",
-   "colour": "teal",
-   "label": "Mind map 39 · Christmas and ICU"
-  },
-  {
-   "file": "the-first-child.html",
-   "colour": "falu striped",
-   "label": "Fiction · The first child"
+   "label": "Looking Back to Look Forward 1 \u00b7 The ICU year in review 2026"
   }
  ],
- "latest_hold": {
-  "until": "2026-12-31",
-  "keep": [
-   "mind-map-39-christmas-and-icu.html",
-   "the-first-child.html",
-   "in-the-news-01-the-other-diagnosis.html"
-  ],
-  "why": "Mind Map 39 and The first child stay under Latest posts while the Christmas block runs. In The News No. 1 is held too: it went live on 10 December but its manifest entry was lost, so it appeared in no list on the site until 15 December and has had no proper turn. Latest posts runs to six rather than five while this is in force, and goes back to five, newest first, when it lapses."
- },
  "topten": [
   {
    "file": "top-ten-2026-the-year.html",
