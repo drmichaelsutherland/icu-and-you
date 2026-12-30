@@ -2479,6 +2479,21 @@
    "link_label": "Read",
    "keywords": "football soccer world cup 2026 fifa luka modric croatia real madrid ac milan ballon dor golden ball referee var spain argentina final beautiful game observation human types joy pessimisters",
    "blurb": "A friend takes a block of leave every World Cup because he has to watch live \u2014 otherwise he cannot influence the results. On referees under siege, a midfielder with an invisible string, and the game this one turns out to be a mirror of. No medicine in it to speak of, and that is the point."
+  },
+  {
+   "file": "anecdote-city-17-the-bull-fight.html",
+   "series": "anecdote",
+   "colour": "indigo striped",
+   "number": "17",
+   "title": "The Bull Fight",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "Anecdote City",
+   "link_label": "Read",
+   "keywords": "bullying workplace bullying harassment unacceptable workplace behaviour operating theatre surgeon junior resident doctors in training culture respect mandatory notification notifiable conduct ahpra national law section 140 pd2025_022 nsw health misconduct drs4drs nurse midwife support lifeline psychosocial safety",
+   "blurb": "A junior Resident is assisting in theatre when the surgeon \u2014 a woman he admired, a trailblazer in a specialty that had few \u2014 headbutts him for more room. Nobody says a word. On the many subspecies of bullying, what NSW actually requires you to report, and why mostly it is just bull."
   }
  ],
  "latest": [
@@ -2491,6 +2506,11 @@
    "file": "top-ten-2026-other-things.html",
    "colour": "brass",
    "label": "The Top Ten \u00b7 2026, ten other things"
+  },
+  {
+   "file": "anecdote-city-17-the-bull-fight.html",
+   "colour": "indigo striped",
+   "label": "Anecdote City 17 \u00b7 The Bull Fight"
   },
   {
    "file": "anecdote-city-16-this-beautiful-game-we-play.html",
@@ -2511,11 +2531,6 @@
    "file": "looking-back-02-2026-the-system.html",
    "colour": "mulberry striped",
    "label": "Looking Back to Look Forward 2 \u00b7 The ICU year in review 2026"
-  },
-  {
-   "file": "anecdote-city-14-the-mutilation.html",
-   "colour": "indigo striped",
-   "label": "Anecdote City 14 \u00b7 The Mutilation"
   }
  ],
  "topten": [
