@@ -3,8 +3,26 @@
   "topic": "2026 year in review",
   "slug": "year-in-review-2026",
   "blurb": "The year the specialty spent taking things away. A fortnight on what 2026 actually changed \u2014 the trials that stopped something rather than started it, two guidelines from the same society three days apart reaching opposite conclusions in the same patients, and the largest trial intensive care has ever run, finished and still unpublished. The essay runs in two parts.",
-  "extras_label": "Also fitting the season, from elsewhere on the site",
+  "extras_label": "Also from elsewhere on the site",
   "extras": [
+   {
+    "file": "top-ten-2026-the-year.html",
+    "series": "topten",
+    "colour": "brass",
+    "badge": "The Top Ten",
+    "label": "Open",
+    "title": "2026 the year",
+    "note": "Five months of material reduced to the ten things worth carrying \u2014 the year in list form rather than in essay form, chosen for spread across a life as well as for merit."
+   },
+   {
+    "file": "top-ten-2026-other-things.html",
+    "series": "topten",
+    "colour": "brass",
+    "badge": "The Top Ten",
+    "label": "Open",
+    "title": "2026 ten other things",
+    "note": "The companion ten, and a narrower net: the things a good many of us believed this year that turned out not to be so. The same argument as part one \u2014 that a year is better measured by what it took away than by what it added."
+   },
    {
     "file": "the-first-child.html",
     "series": "fiction",
