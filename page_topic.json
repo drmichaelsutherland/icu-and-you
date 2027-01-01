@@ -3,7 +3,7 @@
   "topic": "2026 year in review",
   "slug": "year-in-review-2026",
   "blurb": "The year the specialty spent taking things away. A fortnight on what 2026 actually changed \u2014 the trials that stopped something rather than started it, two guidelines from the same society three days apart reaching opposite conclusions in the same patients, and the largest trial intensive care has ever run, finished and still unpublished. The essay runs in two parts.",
-  "extras_label": "Also from elsewhere on the site",
+  "extras_label": "Also looking back, from elsewhere on the site",
   "extras": [
    {
     "file": "top-ten-2026-the-year.html",
@@ -22,24 +22,6 @@
     "label": "Open",
     "title": "2026 ten other things",
     "note": "The companion ten, and a narrower net: the things a good many of us believed this year that turned out not to be so. The same argument as part one \u2014 that a year is better measured by what it took away than by what it added."
-   },
-   {
-    "file": "the-first-child.html",
-    "series": "fiction",
-    "colour": "falu striped",
-    "badge": "Fiction",
-    "label": "Read",
-    "title": "The first child",
-    "note": "A Christmas story. Christmas Eve 1960, a father with his head in his hands, and an appointment nobody should have scheduled for Christmas Eve. First published in Medical Observer in 1997 and not seen anywhere since."
-   },
-   {
-    "file": "anecdote-city-07-the-kids-were-kings.html",
-    "series": "anecdote",
-    "colour": "indigo striped",
-    "badge": "Anecdote City",
-    "number": "7",
-    "title": "The Kids Were Kings",
-    "note": "A Port Adelaide factory shuts for a day and hands itself over to the workers\u2019 children. Humphrey B Bear, the Twist, and Santa at dusk."
    }
   ]
  },
@@ -2510,8 +2492,27 @@
    "standing": true,
    "badge": "Anecdote City",
    "link_label": "Read",
+   "themes": ["what the work costs", "the thing nobody says", "this medical life"],
+   "related": [{"file": "anecdote-city-18-taking-care-of-ourselves.html", "reason": "two things the profession does to its own people and does not talk about"}],
    "keywords": "bullying workplace bullying harassment unacceptable workplace behaviour operating theatre surgeon junior resident doctors in training culture respect mandatory notification notifiable conduct ahpra national law section 140 pd2025_022 nsw health misconduct drs4drs nurse midwife support lifeline psychosocial safety",
    "blurb": "A junior Resident is assisting in theatre when the surgeon \u2014 a woman he admired, a trailblazer in a specialty that had few \u2014 headbutts him for more room. Nobody says a word. On the many subspecies of bullying, what NSW actually requires you to report, and why mostly it is just bull."
+  },
+  {
+   "file": "anecdote-city-18-taking-care-of-ourselves.html",
+   "series": "anecdote",
+   "colour": "indigo striped",
+   "number": "18",
+   "title": "Taking Care of Ourselves",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "Anecdote City",
+   "link_label": "Read",
+   "themes": ["what the work costs", "the thing nobody says", "this medical life", "work and conditions"],
+   "related": [{"file": "anecdote-city-17-the-bull-fight.html", "reason": "two things the profession does to its own people and does not talk about"}],
+   "keywords": "working hours fatigue safe hours locum night shift burnout work life balance roster heavy vehicle national law truck driver chain of responsibility ama safe hours audit cicm regulation self regulation doctor wellbeing workforce",
+   "blurb": "A locum hands over at seven in the morning looking half past dead, and walks back in twelve hours later for his third block in a row. On the hours we work, the harm they do, and why a truck driver is better protected by law than an intensivist is."
   }
  ],
  "latest": [
@@ -2524,6 +2525,11 @@
    "file": "top-ten-2026-other-things.html",
    "colour": "brass",
    "label": "The Top Ten \u00b7 2026, ten other things"
+  },
+  {
+   "file": "anecdote-city-18-taking-care-of-ourselves.html",
+   "colour": "indigo striped",
+   "label": "Anecdote City 18 \u00b7 Taking Care of Ourselves"
   },
   {
    "file": "anecdote-city-17-the-bull-fight.html",
@@ -2544,11 +2550,6 @@
    "file": "mind-map-40-the-icu-year-in-review.html",
    "colour": "teal",
    "label": "Mind Map 40 \u00b7 The ICU year in review 2026"
-  },
-  {
-   "file": "looking-back-02-2026-the-system.html",
-   "colour": "mulberry striped",
-   "label": "Looking Back to Look Forward 2 \u00b7 The ICU year in review 2026"
   }
  ],
  "topten": [
