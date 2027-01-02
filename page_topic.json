@@ -2345,6 +2345,8 @@
   },
   {
    "file": "anecdote-city-13-idiopathic.html",
+   "themes": ["in plain sight", "this medical life", "clinical calamities"],
+   "related": [{"file": "anecdote-city-19-just-come-urgently.html", "reason": "two rooms full of experts, and in both the answer was somewhere simpler than anyone was looking"}],
    "keywords": "coma unresponsive glasgow coma score gcs caloric oculovestibular nystagmus brainstem psychogenic functional neurological disorder conversion catatonia intubation laryngoscopy emergency department idiopathic eyelids",
    "series": "anecdote",
    "colour": "indigo striped",
@@ -2513,6 +2515,23 @@
    "related": [{"file": "anecdote-city-17-the-bull-fight.html", "reason": "two things the profession does to its own people and does not talk about"}],
    "keywords": "working hours fatigue safe hours locum night shift burnout work life balance roster heavy vehicle national law truck driver chain of responsibility ama safe hours audit cicm regulation self regulation doctor wellbeing workforce",
    "blurb": "A locum hands over at seven in the morning looking half past dead, and walks back in twelve hours later for his third block in a row. On the hours we work, the harm they do, and why a truck driver is better protected by law than an intensivist is."
+  },
+  {
+   "file": "anecdote-city-19-just-come-urgently.html",
+   "series": "anecdote",
+   "colour": "indigo striped",
+   "number": "19",
+   "title": "\u201cJust Come, Urgently\u201d",
+   "topic": "Any time",
+   "slug": "standing",
+   "week": false,
+   "standing": true,
+   "badge": "Anecdote City",
+   "link_label": "Read",
+   "themes": ["in plain sight", "this medical life", "clinical calamities", "ER"],
+   "related": [{"file": "anecdote-city-13-idiopathic.html", "reason": "two rooms full of experts, and in both the answer was somewhere simpler than anyone was looking"}],
+   "keywords": "foreign body aspiration choking marble glottis ball valve check valve jackson magill forceps intubation paediatric emergency department respiratory distress infant prematurity transposition great arteries eisenmenger history examination diagnosis hidden in plain sight",
+   "blurb": "A six month old, severely breathless, with a known cardiac diagnosis and a room full of specialists who had all been consulted. Nobody could name it. The answer had been standing in the room the whole time \u2014 and it was in the history and the examination, as always."
   }
  ],
  "latest": [
@@ -2525,6 +2544,11 @@
    "file": "top-ten-2026-other-things.html",
    "colour": "brass",
    "label": "The Top Ten \u00b7 2026, ten other things"
+  },
+  {
+   "file": "anecdote-city-19-just-come-urgently.html",
+   "colour": "indigo striped",
+   "label": "Anecdote City 19 \u00b7 \u201cJust Come, Urgently\u201d"
   },
   {
    "file": "anecdote-city-18-taking-care-of-ourselves.html",
@@ -2545,11 +2569,6 @@
    "file": "anecdote-city-15-the-doorway.html",
    "colour": "indigo striped",
    "label": "Anecdote City 15 \u00b7 The Doorway"
-  },
-  {
-   "file": "mind-map-40-the-icu-year-in-review.html",
-   "colour": "teal",
-   "label": "Mind Map 40 \u00b7 The ICU year in review 2026"
   }
  ],
  "topten": [
